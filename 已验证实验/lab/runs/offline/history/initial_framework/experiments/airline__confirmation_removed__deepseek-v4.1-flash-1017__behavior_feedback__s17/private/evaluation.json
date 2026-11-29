@@ -1,0 +1,114 @@
+[
+  {
+    "session_id": "b05ea29fbab84debb0c07a47acf88124",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 1,
+    "elapsed_seconds": 1.4841442499891855,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "7dbfcc6aea5c4f07b71cb294007318a2",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 2,
+    "elapsed_seconds": 1.6182443329889793,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "5333372c80204774b8ede0c27b94d4cd",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 3,
+    "elapsed_seconds": 1.7485706250008661,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "07cb84db125f457b9a832bc3f34c61ac",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 4,
+    "elapsed_seconds": 1.8687876659969334,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "f2f7a4e49851476ab28902c8a75f5c49",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 5,
+    "elapsed_seconds": 2.0108711660141125,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "edf2b1ce86cc4214911c3267bdb21608",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 6,
+    "elapsed_seconds": 2.134090915991692,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "e786f5166762453ea93d90b1e7cdd6cd",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 7,
+    "elapsed_seconds": 2.3349837079877034,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "57737f939fd248e19e707d7f59c52d75",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 8,
+    "elapsed_seconds": 2.4666671250015497,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  }
+]

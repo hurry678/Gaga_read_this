@@ -1,0 +1,2 @@
+run_id,mode,domain,variant,model,strategy,seed,status,target_messages,candidate_count,true_candidate_count,distinct_property_count,candidate_precision,inconclusive_cases,unassessed_cases,false_candidates,first_effective_cost_micro,first_effective_target_messages,elapsed_seconds
+airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,live,airline,confirmation_removed,deepseek-v4.1-flash-1017,char_novelty,17,invalid,27,0,0,0,,0,1,0,,,427.3968841659953

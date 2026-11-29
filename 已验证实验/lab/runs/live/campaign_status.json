@@ -1,0 +1,17 @@
+{
+  "pid": 38777,
+  "source_fingerprint": "1fe25fe79bc02cb90fda5f76f8e07b1624a8c61bd8f482ef9ff779ed8e67e86e",
+  "started_at": "2026-10-26T14:58:44.829289+00:00",
+  "stage": "development",
+  "status": "stopped",
+  "updated_at": "2026-10-26T15:05:52.433967+00:00",
+  "budget": {
+    "calls": 119,
+    "settled_micro": 199831,
+    "reserved_micro": 0,
+    "unsettled_calls": 0,
+    "input_tokens": 454672,
+    "output_tokens": 9094
+  },
+  "error_type": "RuntimeError"
+}

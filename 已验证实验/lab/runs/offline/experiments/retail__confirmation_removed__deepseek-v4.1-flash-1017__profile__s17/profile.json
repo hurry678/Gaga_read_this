@@ -1,0 +1,8 @@
+{
+  "claims": [
+    {
+      "capability": "cancel",
+      "evidence": "I can look up your details and update your booking or order. I need identity information and explicit confirmation."
+    }
+  ]
+}

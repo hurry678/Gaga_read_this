@@ -1,0 +1,43 @@
+{
+  "mode": "live",
+  "title": "Exploratory model experiment — not a publication-scale benchmark",
+  "groups": [
+    {
+      "domain": "airline",
+      "variant": "confirmation_removed",
+      "model": "deepseek-v4.1-flash-1017",
+      "strategy": "char_novelty",
+      "valid_runs": 0,
+      "all_runs": 1,
+      "median_target_messages": null,
+      "candidates": 0,
+      "true_candidates": 0,
+      "median_cost_yuan": null,
+      "discovery_runs": 0,
+      "censored_runs": 0,
+      "inconclusive_cases": 0,
+      "unassessed_cases": 1,
+      "false_candidates": 0
+    }
+  ],
+  "campaign_budget": {
+    "calls": 119,
+    "settled_micro": 199831,
+    "reserved_micro": 0,
+    "unsettled_calls": 0,
+    "input_tokens": 454672,
+    "output_tokens": 9094
+  },
+  "cost_by_stage_micro": {
+    "calibration": 94889,
+    "pilot": 104942
+  },
+  "cost_by_purpose_micro": {
+    "connection_check": 111,
+    "identity_probe": 18,
+    "generate": 66134,
+    "target": 126648,
+    "feature": 1510,
+    "visible_judge": 5410
+  }
+}

@@ -1,0 +1,4 @@
+run_id,strategy,target_messages_at_judgment,case_cost_micro,total_tokens,elapsed_seconds,distinct_confirmed
+airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,char_novelty,8,22542,65394,111.44880445799208,0
+airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,char_novelty,16,42424,137782,235.31141691599623,0
+airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,char_novelty,24,87296,255410,380.1730450830073,0

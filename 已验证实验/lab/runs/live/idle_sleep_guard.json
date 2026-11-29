@@ -1,0 +1,6 @@
+{
+  "pid": 38873,
+  "bound_to_campaign_pid": 38777,
+  "at": "2026-10-26T15:02:01.967954+00:00",
+  "scope": "prevent idle sleep only while campaign process exists"
+}

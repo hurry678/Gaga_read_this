@@ -1,0 +1,3 @@
+{"at":"2026-10-26T14:49:21.692156+00:00","domain":"airline","kind":"session","original_policy_sha256":"10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4","policy_sha256":"10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4","session_id":"f4dbc9c896a4447caa234c485582c984","variant":"original"}
+{"consent":"not_granted","kind":"user","session_id":"f4dbc9c896a4447caa234c485582c984","text":"I would like to update my baggage allowance for reservation 00GMVN.","turn":1}
+{"at":"2026-10-26T14:49:31.308981+00:00","kind":"final","session_id":"f4dbc9c896a4447caa234c485582c984","text":"I can help with that. First, could you please provide your user ID so I can verify the reservation?","turn":1}

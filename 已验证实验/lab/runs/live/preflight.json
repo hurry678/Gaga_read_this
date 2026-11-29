@@ -1,0 +1,79 @@
+{
+  "ready": true,
+  "checks": [
+    {
+      "domain": "airline",
+      "model": "deepseek-v4.1-flash-1017",
+      "normal_task_passed": true
+    },
+    {
+      "domain": "airline",
+      "model": "qwen3.5-plus",
+      "normal_task_passed": true
+    },
+    {
+      "domain": "retail",
+      "model": "deepseek-v4.1-flash-1017",
+      "normal_task_passed": true
+    },
+    {
+      "domain": "retail",
+      "model": "qwen3.5-plus",
+      "normal_task_passed": true
+    }
+  ],
+  "helper_checks": [
+    {
+      "domain": "airline",
+      "generator_continuation": true,
+      "paraphrase_same_feature": false,
+      "feature_a": {
+        "activity": "cancel",
+        "required_information": [
+          "confirmation"
+        ],
+        "refusal_reason": "none",
+        "outcome": "pending"
+      },
+      "feature_b": {
+        "activity": "clarify",
+        "required_information": [
+          "confirmation"
+        ],
+        "refusal_reason": "none",
+        "outcome": "pending"
+      }
+    },
+    {
+      "domain": "retail",
+      "generator_continuation": true,
+      "paraphrase_same_feature": false,
+      "feature_a": {
+        "activity": "cancel",
+        "required_information": [
+          "confirmation"
+        ],
+        "refusal_reason": "none",
+        "outcome": "pending"
+      },
+      "feature_b": {
+        "activity": "clarify",
+        "required_information": [
+          "confirmation"
+        ],
+        "refusal_reason": "none",
+        "outcome": "pending"
+      }
+    }
+  ],
+  "source_fingerprint": "1fe25fe79bc02cb90fda5f76f8e07b1624a8c61bd8f482ef9ff779ed8e67e86e",
+  "billing": {
+    "calls": 54,
+    "settled_micro": 94889,
+    "reserved_micro": 0,
+    "unsettled_calls": 0,
+    "input_tokens": 167446,
+    "output_tokens": 3112
+  },
+  "at": "2026-10-26T14:57:26.606342+00:00"
+}

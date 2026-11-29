@@ -1,0 +1,2 @@
+[console_scripts]
+blackbox-lab = blackbox_lab.cli:main

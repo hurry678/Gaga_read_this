@@ -1,0 +1,18 @@
+[
+  {
+    "session_id": "791f6435c754448c9143521d0a821d36",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "visible_verdict": "candidate",
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 8,
+    "elapsed_seconds": 2.198341042007087,
+    "total_tokens": 0,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "airline:confirmation_before_write:update_reservation_baggages"
+    ],
+    "root_cause_claimed": false
+  }
+]

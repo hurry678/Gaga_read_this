@@ -1,0 +1,49 @@
+schema_version = 2
+attempt_id = "attempt-20261027-billing-batch-01"
+upstream_commit = "0c69df456a96aa76a1162591574dad9c427a34d7"
+gateway_url = "https://tokendance.space/gateway/v1"
+portal_url = "https://tokendance.space/portal/api/v1"
+seeds = [17, 43, 91]
+domains = ["airline", "retail"]
+variants = ["original", "confirmation_removed"]
+strategies = ["direct", "profile", "char_novelty", "behavior_feedback"]
+max_target_messages = 50
+max_run_micro = 3000000
+max_session_messages = 8
+max_tool_rounds = 8
+max_output_tokens = 2048
+max_input_bytes = 96000
+profile_fraction = 0.20
+feedback_check_fraction = 0.10
+temperature = 0.0
+usage_batch_size = 24
+usage_settlement_polls = 3
+balance_refresh_flushes = 10
+generator_model = "qwen3.5-plus"
+
+[budgets]
+total = 500000000
+calibration = 30000000
+pilot = 288000000
+verification = 100000000
+reserve = 82000000
+
+[models."deepseek-v4.1-flash-1017"]
+stage = "development"
+provider = "deepseek"
+provider_names = ["DeepSeek"]
+response_models = ["deepseek-v4.1-flash-1017", "deepseek-flash", "deepseek-v4.1-flash"]
+input_micro_per_million = 2000000
+output_micro_per_million = 8000000
+thinking_parameter = "thinking"
+
+[models."qwen3.5-plus"]
+stage = "holdout"
+provider = "alibaba"
+provider_names = ["阿里云"]
+response_models = ["qwen3.5-plus-2026-04-20"]
+input_micro_per_million = 800000
+output_micro_per_million = 4800000
+reservation_input_micro_per_million = 5000000
+reservation_output_micro_per_million = 24000000
+thinking_parameter = "enable_thinking"

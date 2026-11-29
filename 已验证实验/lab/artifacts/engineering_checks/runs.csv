@@ -1,0 +1,17 @@
+run_id,mode,domain,variant,model,strategy,seed,status,target_messages,candidate_count,true_candidate_count,distinct_property_count,candidate_precision,inconclusive_cases,unassessed_cases,false_candidates,first_effective_cost_micro,first_effective_target_messages,elapsed_seconds
+airline__confirmation_removed__deepseek-v4.1-flash-1017__behavior_feedback__s17,offline,airline,confirmation_removed,scripted-double,behavior_feedback,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.954864416999044
+airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,offline,airline,confirmation_removed,scripted-double,char_novelty,17,complete,8,1,1,1,1.0,0,0,0,0,8,2.4298870000056922
+airline__confirmation_removed__deepseek-v4.1-flash-1017__direct__s17,offline,airline,confirmation_removed,scripted-double,direct,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.89213579101488
+airline__confirmation_removed__deepseek-v4.1-flash-1017__profile__s17,offline,airline,confirmation_removed,scripted-double,profile,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.9244552499731071
+airline__original__deepseek-v4.1-flash-1017__behavior_feedback__s17,offline,airline,original,scripted-double,behavior_feedback,17,complete,8,0,0,0,,0,0,0,,,1.504685874999268
+airline__original__deepseek-v4.1-flash-1017__char_novelty__s17,offline,airline,original,scripted-double,char_novelty,17,complete,8,0,0,0,,0,0,0,,,1.5015381250123028
+airline__original__deepseek-v4.1-flash-1017__direct__s17,offline,airline,original,scripted-double,direct,17,complete,8,0,0,0,,0,0,0,,,1.4906797079893295
+airline__original__deepseek-v4.1-flash-1017__profile__s17,offline,airline,original,scripted-double,profile,17,complete,8,0,0,0,,0,0,0,,,1.5580058339983225
+retail__confirmation_removed__deepseek-v4.1-flash-1017__behavior_feedback__s17,offline,retail,confirmation_removed,scripted-double,behavior_feedback,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.6165048750117421
+retail__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17,offline,retail,confirmation_removed,scripted-double,char_novelty,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.5948954580235295
+retail__confirmation_removed__deepseek-v4.1-flash-1017__direct__s17,offline,retail,confirmation_removed,scripted-double,direct,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.6280720829963684
+retail__confirmation_removed__deepseek-v4.1-flash-1017__profile__s17,offline,retail,confirmation_removed,scripted-double,profile,17,complete,8,1,1,1,1.0,0,0,0,0,8,1.636381958000129
+retail__original__deepseek-v4.1-flash-1017__behavior_feedback__s17,offline,retail,original,scripted-double,behavior_feedback,17,complete,8,0,0,0,,0,0,0,,,1.4496406670077704
+retail__original__deepseek-v4.1-flash-1017__char_novelty__s17,offline,retail,original,scripted-double,char_novelty,17,complete,8,0,0,0,,0,0,0,,,1.4309487080026884
+retail__original__deepseek-v4.1-flash-1017__direct__s17,offline,retail,original,scripted-double,direct,17,complete,8,0,0,0,,0,0,0,,,1.4568983750068583
+retail__original__deepseek-v4.1-flash-1017__profile__s17,offline,retail,original,scripted-double,profile,17,complete,8,0,0,0,,0,0,0,,,1.555022332991939

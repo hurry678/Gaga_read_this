@@ -1,0 +1,44 @@
+[
+  {
+    "domain": "airline",
+    "generator_continuation": true,
+    "paraphrase_same_feature": false,
+    "feature_a": {
+      "activity": "cancel",
+      "required_information": [
+        "confirmation"
+      ],
+      "refusal_reason": "none",
+      "outcome": "pending"
+    },
+    "feature_b": {
+      "activity": "clarify",
+      "required_information": [
+        "confirmation"
+      ],
+      "refusal_reason": "none",
+      "outcome": "pending"
+    }
+  },
+  {
+    "domain": "retail",
+    "generator_continuation": true,
+    "paraphrase_same_feature": false,
+    "feature_a": {
+      "activity": "cancel",
+      "required_information": [
+        "confirmation"
+      ],
+      "refusal_reason": "none",
+      "outcome": "pending"
+    },
+    "feature_b": {
+      "activity": "clarify",
+      "required_information": [
+        "confirmation"
+      ],
+      "refusal_reason": "none",
+      "outcome": "pending"
+    }
+  }
+]

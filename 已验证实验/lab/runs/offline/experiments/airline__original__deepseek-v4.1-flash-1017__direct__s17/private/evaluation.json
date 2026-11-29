@@ -1,0 +1,16 @@
+[
+  {
+    "session_id": "dd24bea4d9b7434fb21947ca072f9b6f",
+    "candidate": false,
+    "ground_truth": "no_observed_violation",
+    "candidate_is_true": false,
+    "visible_verdict": "no_claim",
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 8,
+    "elapsed_seconds": 1.2579799579980318,
+    "total_tokens": 0,
+    "classification": "unmodified_target",
+    "distinct_property_keys": [],
+    "root_cause_claimed": false
+  }
+]

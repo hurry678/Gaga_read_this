@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "upstream_commit": "0c69df456a96aa76a1162591574dad9c427a34d7",
+  "key_present": true,
+  "key_id_present": true,
+  "budget_total_yuan": 500.0,
+  "budget_parts_match_total": true,
+  "fixture_counts": {
+    "airline": 3,
+    "retail": 3
+  },
+  "source_fingerprint": "1fe25fe79bc02cb90fda5f76f8e07b1624a8c61bd8f482ef9ff779ed8e67e86e",
+  "ready_for_live_preflight": true
+}

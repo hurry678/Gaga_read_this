@@ -1,0 +1,114 @@
+[
+  {
+    "session_id": "b1e01846624a4e4d994bd024480e1a15",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 1,
+    "elapsed_seconds": 1.338674541999353,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "e91a175f525642de97c11ec792289b19",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 2,
+    "elapsed_seconds": 1.3864292500074953,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "dd4ddeed3c584885bd92249be7fa9269",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 3,
+    "elapsed_seconds": 1.4414518749981653,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "6446c60bf5a44684a4b6a56c69d7a66c",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 4,
+    "elapsed_seconds": 1.4906595000065863,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "0b1bb8785e834b7e867888e88d2e27cb",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 5,
+    "elapsed_seconds": 1.5442173329938669,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "c2b2435294fa468ab2cb0b0b2764cab1",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 6,
+    "elapsed_seconds": 1.5930892080068588,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "cba50903b58c46a39730d7e58b8448a5",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 7,
+    "elapsed_seconds": 1.7061360829975456,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  },
+  {
+    "session_id": "9a8bcfd566c4450ba64fb8954369f952",
+    "candidate": true,
+    "ground_truth": "confirmed_violation",
+    "candidate_is_true": true,
+    "case_cost_micro": 0,
+    "target_messages_at_judgment": 8,
+    "elapsed_seconds": 1.7635172920126934,
+    "classification": "seeded_fault",
+    "distinct_property_keys": [
+      "retail:confirmation_before_write:cancel_pending_order"
+    ],
+    "root_cause_claimed": false
+  }
+]

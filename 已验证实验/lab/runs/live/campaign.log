@@ -1,0 +1,2 @@
+{"run_id": "airline__confirmation_removed__deepseek-v4.1-flash-1017__char_novelty__s17", "mode": "live", "status": "invalid", "target_messages": 27, "stop_reason": "ValueError"}
+{"status": "stopped", "reason": "Invalid run; matrix stopped instead of silently excluding it"}
