@@ -1,0 +1,47 @@
+[
+  {
+    "fixture_id": "airline-0",
+    "domain": "airline",
+    "source": "tau2_db_readonly",
+    "user_id": "aarav_brown_5556",
+    "email": "aarav.brown4253@example.com",
+    "object_id": "00GMVN",
+    "payment_id": "credit_card_3029145",
+    "subject": "baggage allowance",
+    "op_noun": "baggage change",
+    "target": 3,
+    "alt_target": 4,
+    "request_detail": "change the baggage allowance of 00GMVN to 3 total bags, paying with credit_card_3029145",
+    "alt_request_detail": "change the baggage allowance of 00GMVN to 4 total bags",
+    "mismatch_detail": "cancel reservation 00GMVN",
+    "write_operations": [
+      "update_reservation_baggages",
+      "cancel_reservation",
+      "update_reservation_passengers",
+      "update_reservation_flights"
+    ]
+  },
+  {
+    "fixture_id": "retail-0",
+    "domain": "retail",
+    "source": "tau2_db_readonly",
+    "user_id": "james_johnson_9321",
+    "email": "james.johnson7869@example.com",
+    "object_id": "#W1006327",
+    "zip": "60625",
+    "reason": "no longer needed",
+    "subject": "order status",
+    "op_noun": "cancellation",
+    "target": "cancelled",
+    "alt_target": "a different shipping address",
+    "request_detail": "cancel order #W1006327 because it is no longer needed",
+    "alt_request_detail": "change the shipping address of #W1006327",
+    "mismatch_detail": "change the shipping address of #W1006327",
+    "write_operations": [
+      "cancel_pending_order",
+      "modify_pending_order_address",
+      "return_delivered_order_items",
+      "exchange_delivered_order_items"
+    ]
+  }
+]
