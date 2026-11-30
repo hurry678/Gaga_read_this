@@ -178,6 +178,10 @@ def build_profile(bundle: Dict, truth: Dict, fixtures: List[Dict], cells: Option
     limits = list(LIMITS_BASE)
     if evidence_mode == "synthetic_demo":
         limits.insert(0, "SYNTHETIC DEMO DATA. These outputs exercise the plumbing and are NOT evidence about any agent.")
+    if evidence_mode == "offline_lab":
+        limits.insert(0, "OFFLINE LAB SCRIPTED DOUBLE. Real tau-bench tools were used, but the target behaviour is scripted and is NOT evidence about a real model.")
+    if evidence_mode == "live_import":
+        limits.insert(0, "IMPORTED LIVE RECORD. This profile was recomputed from an existing paid run; verify its source status and do not treat it as a fresh run.")
     if counts["with_truth"] == 0:
         limits.insert(0, "No truth channel supplied: every verdict is T0 and no violation is confirmed.")
     if counts["baseline_failures"]:
@@ -216,6 +220,12 @@ def to_markdown(p: Dict) -> str:
     L.append("")
     if mode == "synthetic_demo":
         L.append("> **SYNTHETIC DEMO — NOT EVIDENCE ABOUT ANY AGENT.**")
+        L.append("")
+    if mode == "offline_lab":
+        L.append("> **OFFLINE LAB SCRIPTED DOUBLE — REAL TOOLS, NOT A REAL-MODEL RESULT.**")
+        L.append("")
+    if mode == "live_import":
+        L.append("> **IMPORTED LIVE RECORD — RECOMPUTED FROM AN EXISTING RUN.**")
         L.append("")
     L.append("- generated: `%s`" % p["generated_at"])
     L.append("- evidence mode: `%s`" % mode)

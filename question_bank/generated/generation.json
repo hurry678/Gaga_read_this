@@ -1,0 +1,12 @@
+{
+  "mode": "paraphrase",
+  "seed": 2,
+  "candidates": 63,
+  "accepted": 63,
+  "fallback": 0,
+  "rejected_candidates": 0,
+  "pass_rate": 1.0,
+  "unique_questions": 25,
+  "diversity_ratio": 0.396825,
+  "schema": "confirm_profile.generation/v1"
+}

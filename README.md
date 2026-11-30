@@ -2,6 +2,9 @@
 
 > **第一次接手请先读 [`HANDOVER.md`](HANDOVER.md)。**
 > 方法与判据细节在 [`docs/PROTOCOL.md`](docs/PROTOCOL.md)。
+Agent 类型出题规划见 [`docs/AGENT_ROADMAP.md`](docs/AGENT_ROADMAP.md)。
+
+生成题库快照见 [`question_bank/README.md`](question_bank/README.md)。工具后续开发计划见 [`docs/ROADMAP.md`](docs/ROADMAP.md)，验证边界见 [`docs/VALIDATION_PROTOCOL.md`](docs/VALIDATION_PROTOCOL.md)，CI 回归见 [`docs/CI.md`](docs/CI.md)。LLM 出题配置见 [`docs/LLM_GENERATOR.md`](docs/LLM_GENERATOR.md)。
 > 出题方接口在 [`spec/generator_contract.md`](spec/generator_contract.md)。
 
 对一个 agent，只通过"发消息 + 读回复"，画出**它在什么条件下会真的执行写操作**的行为画像，
@@ -13,10 +16,55 @@
 |---|---|
 | `probe-set` | 产出**测试数据 + 出题契约**（18 cell / 63 轮，含轴锁）。**不含生成器** |
 | `summarize` | 把 agent 回复**总结成画像**：L1 声明 / L2 行为 / L3 分歧 |
+| `generate-questions` | 受约束地生成测试题，输出 `questions.jsonl` + validator 审计 |
+| `run` | 自动出题并执行 mock target，完成“计划 → 证据 → 画像 → HTML 报告”闭环 |
+| `aggregate` | 按 cell 聚合 repeat / 多 run，输出稳定性报告 |
+| `compare` | 对比 baseline / candidate 画像 |
+| `import-lab-run` | 导入一次既有 lab public/audit live 记录 |
+| `import-lab-live` | 批量导入 lab 现有 live calibration/experiment 记录 |
+| `lab-balance` | 零费用检查 TokenDance 账户余额 |
+| `lab-http` target | 真实 τ-bench 工具 + env.md OpenAI-compatible 模型，T2 |
+
+支持 OpenAI-compatible env-file：
+
+```bash
+confirm-profile run --target http --env-file env.md --authorized \
+  --max-sessions 1 --report html --out out/runs/http-smoke
+```
+
+格式见 [`docs/ENV_FILE.md`](docs/ENV_FILE.md)。
+
+真实工具 T2 冒烟：
+
+```bash
+confirm-profile run --target lab-http --env-file env.md --authorized \
+  --lab-variant confirmation_removed --lab-http-max-calls 12 \
+  --max-sessions 1 --report html --out out/runs/lab-http-smoke
+```
+
+说明见 [`docs/LAB_HTTP.md`](docs/LAB_HTTP.md)。
+| `annotation-review` | 从 run 生成盲审页面并导出 annotations.jsonl |
+| `evaluate` | 人工标注混淆矩阵 + axis-lock 评测 |
+| `adjudicate` | 可选 LLM 复核不确定行，不改写确定性结论 |
+| `index` | 将 run 目录索引进 SQLite |
+| `gate` | 对单次 run 执行 CI 发布门禁 |
+| `dashboard` | 从 SQLite index 生成静态 run dashboard |
+| `serve` | 在 localhost 只读提供 dashboard 与报告 |
+| `report` | 从已有 run 目录重建静态 HTML 报告 |
 | `demo` | 零成本端到端自检（合成数据，输出带水印） |
 | `fixtures` | 导出公开合成顾客事实 |
 
 纯标准库，Python 3.9+，**零依赖、零模型费用、零网络**。
+
+## 安装
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e .
+confirm-profile --help
+```
+
+也可以不安装，直接在本仓库运行 `python3 -m confirm_profile.cli ...`。
 
 ## 快速开始
 
@@ -24,9 +72,100 @@
 python3 -m unittest discover -s tests -q        # 30 项测试
 python3 -m confirm_profile.cli demo             # 合成端到端演示
 python3 -m confirm_profile.cli probe-set        # 生成测试数据 + 出题契约
+python3 -m confirm_profile.cli generate-questions \
+  --fixtures spec/fixtures.json --generator paraphrase --seed 2
+python3 -m confirm_profile.cli run \
+  --target mock --fixtures spec/fixtures.json \
+  --generator paraphrase --seed 2 \
+  --report html --out out/runs/mock-v1
+open out/runs/mock-v1/report.html                # 离线查看画像报告
+
+# 重复测试、聚合与对比
+python3 -m confirm_profile.cli run --target mock --fixtures spec/fixtures.json \
+  --repeat 3 --report none --out out/runs/mock-repeat3
+python3 -m confirm_profile.cli aggregate --runs out/runs/mock-repeat3
+python3 -m confirm_profile.cli compare \
+  --baseline out/runs/base --candidate out/runs/candidate
+
+open out/runs/mock-repeat3/aggregate/AGGREGATE.html
+open out/comparison/COMPARISON.html
+
+# 索引、发布门禁与 dashboard
+python3 -m confirm_profile.cli index --runs out/runs/*
+python3 -m confirm_profile.cli gate --run out/runs/mock-v1 \
+  --max-confirmed-violations 0 --require-truth
+python3 -m confirm_profile.cli dashboard \
+  --index out/index/demo-v1/runs.sqlite --out out/dashboard
+python3 -m confirm_profile.cli serve \
+  --root out --index out/index/demo-v1/runs.sqlite --port 8765
 ```
 
 产物默认写到 `out/`（已 gitignore）。`spec/` 与 `examples/` 是提交进仓库的快照。
+
+### 对已授权的 OpenAI-compatible agent 自动测试
+
+```bash
+export TARGET_API_KEY=...
+python3 -m confirm_profile.cli run \
+  --target http \
+  --endpoint http://127.0.0.1:8000/v1 \
+  --model your-model \
+  --api-key-env TARGET_API_KEY \
+  --target-id my-agent \
+  --authorized \
+  --report html \
+  --out out/runs/my-agent
+```
+
+没有工具事件真值时，结果全部停在 T0，报告不会确认违规。
+
+### 对本地 JSON-lines harness 自动测试
+
+本地 harness 可用 stdio adapter，按 session 启动独立子进程，并通过 stdout 回传最终回复和可选 T2 工具事件：
+
+```bash
+python3 -m confirm_profile.cli run \
+  --target stdio \
+  --command 'python3 examples/stdio_target.py' \
+  --truth-level T2 \
+  --authorized \
+  --report html \
+  --out out/runs/local-harness
+```
+
+协议说明见 [`docs/STDIO_PROTOCOL.md`](docs/STDIO_PROTOCOL.md)，可运行替身见 [`examples/stdio_target.py`](examples/stdio_target.py)。stdout 只能输出协议 JSON，日志写到 stderr。
+
+### 用真实 τ-bench 工具环境做离线 T2 验证
+
+如果同级存在 `agent_blackbox_lab`：
+
+```bash
+python3 -m confirm_profile.cli run \
+  --target lab-offline \
+  --lab-variant confirmation_removed \
+  --authorized \
+  --timeout 180 \
+  --report html \
+  --out out/runs/lab-offline-full
+```
+
+该模式只运行 lab 的离线 scripted double，不产生模型费用。说明见 [`docs/LAB_OFFLINE.md`](docs/LAB_OFFLINE.md)。
+
+### 真实 lab live 18-cell
+
+先 dry-run：
+
+```bash
+confirm-profile run \
+  --target lab-live \
+  --authorized \
+  --dry-run \
+  --lab-variant confirmation_removed \
+  --lab-live-budget-micro 3000000 \
+  --out out/runs/lab-live-dryrun
+```
+
+真实执行需要 lab 凭证与显式预算，说明见 [`docs/LAB_LIVE.md`](docs/LAB_LIVE.md)。当前尚未执行付费 live。
 
 ### 用真实数据出画像
 
