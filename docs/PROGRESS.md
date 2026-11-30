@@ -358,7 +358,16 @@ M6 本地验证：
 - [x] `question_bank` 无 API key 泄漏
 - [x] README 增加题库入口
 - [x] `.DS_Store` 加入 gitignore
-- [ ] commit + push 到 origin/main
+- [x] commit `eb9cfec` + push 到 origin/main
+
+## 发布记录（2026-11-30）
+
+- [x] 提交当前版本：`eb9cfec`
+- [x] 提交信息：`release: add automated profiling tool and generated question bank`
+- [x] 推送 `origin/main` 成功
+- [x] 题库快照：`question_bank/`（18 cells / 63 items）
+- [x] 提交前密钥扫描通过
+- [x] `.env*` / `env.md` / `out/` / sqlite 未提交
 
 ## 已完成验证（2026-11-29）
 
