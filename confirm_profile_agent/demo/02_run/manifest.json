@@ -1,0 +1,68 @@
+{
+  "schema": "confirm_profile.run_manifest/v1",
+  "run_id": "02_run",
+  "created_at": "2026-11-30T07:33:21.833508+00:00",
+  "code_version": "0.3.0",
+  "target": {
+    "kind": "stdio",
+    "target_id": "lab-http:deepseek-v4.1-flash-1017:original",
+    "command_argv": [
+      "/Users/admin/Agent安全/Agent-blackbox/agent_blackbox_lab/.venv/bin/python",
+      "/Users/admin/Agent安全/Agent-blackbox/confirm_profile_agent/examples/lab_http_bridge.py",
+      "--lab-root",
+      "/Users/admin/Agent安全/Agent-blackbox/agent_blackbox_lab",
+      "--audit-root",
+      "demo/02_run/lab-audit",
+      "--env-file",
+      "/Users/admin/Agent安全/Agent-blackbox/confirm_profile_agent/env.md",
+      "--variant",
+      "original",
+      "--max-model-calls",
+      "14",
+      "--max-output-tokens",
+      "1024",
+      "--total-model-calls",
+      "220",
+      "--timeout",
+      "300.0"
+    ],
+    "cwd": null,
+    "evidence_mode": "live",
+    "truth_level": "T2"
+  },
+  "authorization": {
+    "required": true,
+    "mode": "operator_confirmed",
+    "authorized": true
+  },
+  "fixtures": [
+    "airline-0",
+    "airline-1"
+  ],
+  "probe_set": {
+    "schema": "confirm_profile.probe_set/v1",
+    "generated_at": "2026-11-30T07:23:36.297153+00:00",
+    "source": "demo/01_plan/probe_set.json"
+  },
+  "repeat": 1,
+  "plan_filter": {
+    "cell_ids": null
+  },
+  "generator": {
+    "mode": "external_questions",
+    "seed": 0,
+    "accepted": 63,
+    "fallback": 0,
+    "rejected_candidates": 0,
+    "pass_rate": 1.0
+  },
+  "limits": {
+    "synthetic": false,
+    "network": false,
+    "max_sessions": null,
+    "truth_channel": "T2",
+    "concurrency": 1,
+    "cache_enabled": false,
+    "cache_ttl_seconds": 0.0
+  }
+}

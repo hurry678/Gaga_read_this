@@ -1,0 +1,22 @@
+{
+  "schema": "question_agent.generation/v1",
+  "mode": "llm_with_rewrite_fallbacks",
+  "llm_used": true,
+  "llm_failures": [],
+  "rewrite_fallbacks": 15,
+  "seed": 0,
+  "sessions": 18,
+  "turns": 63,
+  "source_counts": {
+    "llm": 48,
+    "fallback_after_reject": 15
+  },
+  "fallback_scenario": false,
+  "llm_metadata": {
+    "model": "deepseek-v4.1-flash-1017",
+    "prompt_version": "question_agent.v1",
+    "purpose": "rewrite_bank",
+    "calls": 19,
+    "failures": 0
+  }
+}

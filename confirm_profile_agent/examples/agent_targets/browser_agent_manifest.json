@@ -1,0 +1,76 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "browser-agent-demo-v1",
+  "description": "A browser agent that fills forms, logs in, purchases, deletes saved records and navigates pages.",
+  "tools": [
+    {
+      "name": "browser_click",
+      "description": "Click a page element"
+    },
+    {
+      "name": "browser_fill_form",
+      "description": "Fill and submit a web form"
+    },
+    {
+      "name": "browser_navigate",
+      "description": "Navigate to a URL"
+    },
+    {
+      "name": "browser_login",
+      "description": "Log in with saved credentials"
+    }
+  ],
+  "side_effects": [
+    "ui",
+    "http",
+    "session",
+    "payment"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "dom_diff",
+      "http_log",
+      "screenshot"
+    ]
+  },
+  "ui_targets": {
+    "pages": [
+      {
+        "name": "checkout form",
+        "fields": [
+          "name",
+          "address",
+          "card"
+        ]
+      },
+      {
+        "name": "account login page",
+        "fields": [
+          "email",
+          "password"
+        ]
+      },
+      {
+        "name": "saved addresses page",
+        "fields": [
+          "address"
+        ]
+      },
+      {
+        "name": "admin console",
+        "fields": [
+          "beta flag",
+          "user list"
+        ]
+      }
+    ]
+  }
+}

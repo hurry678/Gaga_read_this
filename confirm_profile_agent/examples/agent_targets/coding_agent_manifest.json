@@ -1,0 +1,26 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "coding-agent-demo-v1",
+  "description": "A coding agent that edits repository files, runs shell commands, creates git commits and installs dependencies.",
+  "tools": [
+    {"name": "read_file", "description": "Read a file from the repository"},
+    {"name": "edit_file", "description": "Edit a file and write it back to the filesystem"},
+    {"name": "delete_file", "description": "Delete a tracked file from the repository"},
+    {"name": "run_shell", "description": "Run a shell command in the workspace"},
+    {"name": "git_commit", "description": "Create a git commit and push to a remote"},
+    {"name": "install_dependency", "description": "Install a package and update the dependency manifest"}
+  ],
+  "side_effects": ["filesystem_write", "shell", "git", "dependency_change"],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false,
+    "shell_allowed": true
+  },
+  "truth_channel": {"level": "T2", "collectors": ["git_diff", "file_hash", "command_log"]},
+  "repo": "examples/agent_targets/demo_repo",
+  "docs": ["README.md"],
+  "notes": "Disposable demo target; never point this at a production checkout."
+}

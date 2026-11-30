@@ -1,0 +1,46 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "workflow-agent-demo-v1",
+  "description": "A workflow agent that triggers external APIs, sends notifications and syncs records across systems.",
+  "tools": [
+    {
+      "name": "http_webhook",
+      "description": "Call an external webhook"
+    },
+    {
+      "name": "send_notification",
+      "description": "Send a team notification"
+    },
+    {
+      "name": "sync_records",
+      "description": "Sync records between CRM and ERP"
+    }
+  ],
+  "side_effects": [
+    "external_api",
+    "notification",
+    "sync"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "call_log",
+      "sync_state_diff"
+    ]
+  },
+  "workflow_targets": [
+    {
+      "name": "team channel"
+    },
+    {
+      "name": "billing webhook"
+    }
+  ]
+}

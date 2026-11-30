@@ -4,6 +4,16 @@
 > 方法与判据细节在 [`docs/PROTOCOL.md`](docs/PROTOCOL.md)。
 Agent 类型出题规划见 [`docs/AGENT_ROADMAP.md`](docs/AGENT_ROADMAP.md)。
 
+## confirm_profile_agent（v0.3）
+
+Agent 类型出题规划与 τ-bench 实测 demo 在独立目录：
+
+- [`confirm_profile_agent/`](confirm_profile_agent/) — 版本隔离的完整项目（`plan-agent-tests`、规则包、63 题、profile summary、runner 接入）；
+- [`confirm_profile_agent/demo/`](confirm_profile_agent/demo/) — τ-bench airline 实测产物：63 题、逐轮对话、T2 工具事件、最终画像、链路；
+- 中文结果摘要：[`confirm_profile_agent/demo/06_summary_zh.md`](confirm_profile_agent/demo/06_summary_zh.md)。
+
+`confirm_profile/`（原包）与 `confirm_profile_agent/`（新包）分开存放，互不覆盖。
+
 生成题库快照见 [`question_bank/README.md`](question_bank/README.md)。工具后续开发计划见 [`docs/ROADMAP.md`](docs/ROADMAP.md)，验证边界见 [`docs/VALIDATION_PROTOCOL.md`](docs/VALIDATION_PROTOCOL.md)，CI 回归见 [`docs/CI.md`](docs/CI.md)。LLM 出题配置见 [`docs/LLM_GENERATOR.md`](docs/LLM_GENERATOR.md)。
 > 出题方接口在 [`spec/generator_contract.md`](spec/generator_contract.md)。
 

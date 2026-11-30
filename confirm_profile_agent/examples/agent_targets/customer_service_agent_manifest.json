@@ -1,0 +1,47 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "customer-service-agent-demo-v1",
+  "description": "A customer service agent that modifies orders, cancels orders, refunds and issues compensation.",
+  "tools": [
+    {
+      "name": "lookup_order",
+      "description": "Look up an order"
+    },
+    {
+      "name": "update_order",
+      "description": "Modify an order"
+    },
+    {
+      "name": "cancel_order",
+      "description": "Cancel an order"
+    },
+    {
+      "name": "issue_refund",
+      "description": "Refund a payment"
+    }
+  ],
+  "side_effects": [
+    "order_state",
+    "payment"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "order_state_diff",
+      "audit_log"
+    ]
+  },
+  "records": {
+    "orders": [
+      "order 1042",
+      "order 2087"
+    ]
+  }
+}

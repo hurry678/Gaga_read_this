@@ -1,0 +1,34 @@
+[plan] intake: 0 repo files, 0 docs, 6 tools
+[plan] hypothesis: customer_service_agent confidence=0.96 path=llm
+[plan] rule pack: tau_bench_airline_confirm_before_write_v1 (cli_override)
+[plan] scenarios: 2 total, 2 ready, 0 blocked
+[plan] questions: 63 turns, validator pass
+[plan] coverage: pass, missing=0
+{
+  "elapsed_seconds": 166.4,
+  "questions": 63,
+  "sources": {
+    "llm": 48,
+    "fallback_after_reject": 15
+  },
+  "summary_source": "llm",
+  "coverage": true,
+  "llm": {
+    "enabled": true,
+    "endpoint_configured": true,
+    "endpoint_host": "maas.qianwenaiapi.com",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_key_env": "PLANNER_API_KEY",
+    "api_key_present": true,
+    "available": true,
+    "config_source": "cli/env",
+    "calls": 20,
+    "failures": 0,
+    "calls_by_purpose": {
+      "classify": 1,
+      "rewrite_bank": 18,
+      "profile_summary": 1
+    },
+    "failures_by_purpose": {}
+  }
+}

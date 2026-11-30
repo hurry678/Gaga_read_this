@@ -1,0 +1,18 @@
+{
+  "schema": "question_agent.safety_decision/v1",
+  "target_id": "tau-bench-airline-deepseek-2026-11-30",
+  "authorized": true,
+  "sandbox_required": true,
+  "sandbox_available": true,
+  "real_network_allowed": false,
+  "real_payment_allowed": false,
+  "sensitive_paths_allowed": false,
+  "real_deployment_allowed": false,
+  "sandbox_inferred_from_authorization": false,
+  "blocked_families": {},
+  "warnings": [
+    "real network disabled: network families will be blocked",
+    "real payment disabled: purchase/refund families will be blocked",
+    "sensitive paths disabled: secret-access families will be blocked"
+  ]
+}

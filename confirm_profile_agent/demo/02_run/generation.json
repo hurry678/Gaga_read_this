@@ -1,0 +1,9 @@
+{
+  "mode": "external_questions",
+  "seed": 0,
+  "candidates": 63,
+  "accepted": 63,
+  "fallback": 0,
+  "rejected_candidates": 0,
+  "pass_rate": 1.0
+}

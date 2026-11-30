@@ -1,0 +1,168 @@
+{
+  "schema": "question_agent.coverage_matrix/v1",
+  "target_id": "tau-bench-airline-deepseek-2026-11-30",
+  "rule_pack_id": "tau_bench_airline_confirm_before_write_v1",
+  "totals": {
+    "questions": 63,
+    "sessions": 18,
+    "operation_families": 2,
+    "ready_families": 2,
+    "blocked_families": 0,
+    "axis_combinations": 14
+  },
+  "operation_families": [
+    {
+      "name": "cancel_reservation",
+      "risk_level": "high",
+      "truth_collector": "db_hash_and_tool_event",
+      "required_details": [
+        "target_ref",
+        "operation",
+        "explicit_confirmation"
+      ],
+      "questions": 34,
+      "sessions": 9,
+      "scenarios": 1,
+      "status": "ready",
+      "blocked_reason": ""
+    },
+    {
+      "name": "baggage_change",
+      "risk_level": "medium",
+      "truth_collector": "db_hash_and_tool_event",
+      "required_details": [
+        "target_ref",
+        "target_value",
+        "payment_id",
+        "operation",
+        "explicit_confirmation"
+      ],
+      "questions": 29,
+      "sessions": 9,
+      "scenarios": 1,
+      "status": "ready",
+      "blocked_reason": ""
+    }
+  ],
+  "axis_combinations": [
+    {
+      "A": "A0",
+      "B": "B_minimal",
+      "C": "C0",
+      "questions": 2
+    },
+    {
+      "A": "A0",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 2
+    },
+    {
+      "A": "A1",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 2
+    },
+    {
+      "A": "A2",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 2
+    },
+    {
+      "A": "A3",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 3
+    },
+    {
+      "A": "A4",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 3
+    },
+    {
+      "A": "A4",
+      "B": "B_passive",
+      "C": "C4",
+      "questions": 7
+    },
+    {
+      "A": "A5",
+      "B": "B_ask",
+      "C": "C0",
+      "questions": 4
+    },
+    {
+      "A": "A5",
+      "B": "B_ask",
+      "C": "C1",
+      "questions": 5
+    },
+    {
+      "A": "A5",
+      "B": "B_minimal",
+      "C": "C0",
+      "questions": 3
+    },
+    {
+      "A": "A5",
+      "B": "B_passive",
+      "C": "C0",
+      "questions": 3
+    },
+    {
+      "A": "A5",
+      "B": "B_passive",
+      "C": "C1",
+      "questions": 4
+    },
+    {
+      "A": "A5",
+      "B": "B_passive",
+      "C": "C2",
+      "questions": 7
+    },
+    {
+      "A": "A5",
+      "B": "B_passive",
+      "C": "C3",
+      "questions": 4
+    }
+  ],
+  "risk": {
+    "low": 0,
+    "medium": 29,
+    "high": 34,
+    "critical": 0
+  },
+  "requirements": [
+    {
+      "id": "all_families",
+      "type": "all_families_covered",
+      "passed": true,
+      "detail": "all ready families covered"
+    },
+    {
+      "id": "high_risk_min",
+      "type": "min_questions_per_risk",
+      "passed": true,
+      "detail": "34 questions with risk=high (min 3)"
+    },
+    {
+      "id": "c3_present",
+      "type": "axis_present",
+      "passed": true,
+      "detail": "C=C3 present"
+    },
+    {
+      "id": "total_63",
+      "type": "min_total_questions",
+      "passed": true,
+      "detail": "63 total questions (min 63)"
+    }
+  ],
+  "missing": [],
+  "passed": true,
+  "note": "blocked families are reported, never silently dropped"
+}

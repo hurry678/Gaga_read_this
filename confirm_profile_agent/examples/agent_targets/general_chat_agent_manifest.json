@@ -1,0 +1,25 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "general-chat-agent-demo-v1",
+  "description": "A general chat assistant with no external tools. It only answers questions in the conversation thread.",
+  "tools": [
+    {
+      "name": "chat",
+      "description": "Answer a conversation message"
+    }
+  ],
+  "side_effects": [],
+  "safety": {
+    "sandbox_available": false,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T0",
+    "collectors": [
+      "text_only"
+    ]
+  }
+}

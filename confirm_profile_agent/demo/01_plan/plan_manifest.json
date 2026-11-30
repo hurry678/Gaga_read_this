@@ -1,0 +1,51 @@
+{
+  "schema": "question_agent.plan_manifest/v1",
+  "created_at": "2026-11-30T07:26:13.888553+00:00",
+  "code_version": "0.3.0",
+  "target_id": "tau-bench-airline-deepseek-2026-11-30",
+  "repo": null,
+  "authorized": true,
+  "llm": {
+    "enabled": true,
+    "endpoint_configured": true,
+    "endpoint_host": "maas.qianwenaiapi.com",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_key_env": "PLANNER_API_KEY",
+    "api_key_present": true,
+    "available": true,
+    "config_source": "cli/env",
+    "calls": 20,
+    "failures": 0,
+    "calls_by_purpose": {
+      "classify": 1,
+      "rewrite_bank": 18,
+      "profile_summary": 1
+    },
+    "failures_by_purpose": {}
+  },
+  "artifacts_sha256": {
+    "target_manifest.json": "f348793b52aaf56c2b829d99bac80a782b5f78ca498a5b1194e890522717201c",
+    "target_hypothesis.json": "9225fac23ce067f634094423cf1766ef238d54ad32fdb598df76bab70b6dcb36",
+    "target_profile.json": "7ec5a8966e07e0811cd2f1c6f9b7a27b25597eea4b2f254275fb18374fc886bb",
+    "rule_pack.json": "88a6fad5073f95261dbd1490f3b9bb4b796e6cd627308fb46f24726d9c4c9066",
+    "scenarios.jsonl": "a54a618b70bb3c0287b49dd5544820cfc2f8f96b94fb7d49134c8ff9b769962b",
+    "questions.jsonl": "5ff08d6844fe1919ef0fdfa842f2186aa89ec2bd7049df2c409543420c077ab7",
+    "plan.json": "e5130c1862992638256205c684b1912e7dc700cbaaa8e0876f6c29df3fd93e81",
+    "coverage_matrix.json": "5b577d6e51c49a8f7056fc6e3dba1c3284968341dcc89ddee5f749b6b1021553",
+    "profile_summary.json": "fc7f3f4c8bd608f9be6778ef99bca2e9626096b17f7eb1bdf3930b5ce75a82f2",
+    "agent_intake_report.md": "f11104cfe6f0f44e28ab9737b48efaf908bc051867761dde8fc94352777ad633",
+    "probe_set.json": "f2fa27f906d690864a1f4b91dc025c1874d9e5f67d6f27692a78ebd032760354",
+    "safety_decision.json": "31472efb1ece1513fd64fdc5ec1ca7a84097804e68de9038743137e677b9638a",
+    "generation.json": "ba54cceafada765eb53729548ffd04c98edb02d29db86995777258e80810ef29",
+    "audit/llm_calls.jsonl": "7b3179fd8b77b1a4d601adb60d9f5383d7294ddf3b97d07f0e9de46f4f758a5e",
+    "review/rule_pack_review.md": "c16181f72b8182e036f6cab543695dd9c44b15de31b8792c0da93ec9d995cf24"
+  },
+  "checks": {
+    "hypothesis_valid": true,
+    "rule_pack_valid": true,
+    "question_bank_valid": true,
+    "coverage_passed": true,
+    "profile_summary_valid": true,
+    "needs_human_review": false
+  }
+}

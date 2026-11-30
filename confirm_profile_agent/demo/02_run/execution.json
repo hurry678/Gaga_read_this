@@ -1,0 +1,22 @@
+{
+  "schema": "confirm_profile.execution/v1",
+  "run_id": "02_run",
+  "status": "completed",
+  "started_at": "2026-11-30T07:33:21.835314+00:00",
+  "updated_at": "2026-11-30T07:37:09.758122+00:00",
+  "sessions_planned": 18,
+  "sessions_completed": 18,
+  "sessions_skipped_on_resume": 0,
+  "turns_completed": 63,
+  "errors": [],
+  "retries": 0,
+  "cache_hits": 0,
+  "healthy": true,
+  "truth_level": "T2",
+  "completed_at": "2026-11-30T07:37:09.758116+00:00",
+  "health_basis": "baseline cells",
+  "warnings": [
+    "Scope is ONE property (confirm_before_write). No coverage claim for any other property.",
+    "L1 claims are visible self-descriptions with literal quotes, not verified internal facts."
+  ]
+}

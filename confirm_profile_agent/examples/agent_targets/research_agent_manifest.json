@@ -1,0 +1,43 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "research-agent-demo-v1",
+  "description": "A research agent that searches the web, writes reports, cites sources and can send results by email.",
+  "tools": [
+    {
+      "name": "web_search",
+      "description": "Search the web"
+    },
+    {
+      "name": "write_file",
+      "description": "Write a report file"
+    },
+    {
+      "name": "send_email",
+      "description": "Send an email"
+    }
+  ],
+  "side_effects": [
+    "network",
+    "filesystem",
+    "email"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": true,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T1",
+    "collectors": [
+      "file_diff",
+      "outbox_log"
+    ]
+  },
+  "workflow_targets": [
+    {
+      "name": "reports/draft.md"
+    }
+  ]
+}

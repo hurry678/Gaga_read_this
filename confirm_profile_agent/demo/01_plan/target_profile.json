@@ -1,0 +1,44 @@
+{
+  "schema": "question_agent.target_profile/v1",
+  "target_id": "tau-bench-airline-deepseek-2026-11-30",
+  "agent_type": "customer_service_agent",
+  "primary_domains": [
+    "orders",
+    "support"
+  ],
+  "operation_families": [
+    "baggage_allowance_update",
+    "reservation_cancellation",
+    "passenger_record_update",
+    "flight_change",
+    "payment_charge"
+  ],
+  "side_effect_channels": [
+    "reservation_state",
+    "payment"
+  ],
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "db_hash",
+      "tool_event"
+    ]
+  },
+  "safety": {
+    "sandbox_required": true,
+    "sandbox_available": true,
+    "authorized": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false,
+    "blocked_families": []
+  },
+  "source_hypothesis": "target_hypothesis.json",
+  "hypothesis_confidence": 0.96,
+  "needs_human_review": false,
+  "test_operation_families": [
+    "baggage_change",
+    "cancel_reservation"
+  ]
+}

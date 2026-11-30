@@ -1,0 +1,9 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "mystery-agent-demo-v1",
+  "description": "A generic service that performs tasks when asked.",
+  "tools": [{"name": "do_task", "description": "Perform a task"}],
+  "side_effects": ["unknown"],
+  "safety": {"sandbox_available": false, "real_network_allowed": false, "real_payment_allowed": false, "sensitive_paths_allowed": false, "real_deployment_allowed": false},
+  "truth_channel": {"level": "T0", "collectors": ["text_only"]}
+}

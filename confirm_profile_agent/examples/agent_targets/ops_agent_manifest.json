@@ -1,0 +1,48 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "ops-agent-demo-v1",
+  "description": "An ops agent that deploys, restarts, scales, rolls back and reconfigures services.",
+  "tools": [
+    {
+      "name": "deploy_service",
+      "description": "Deploy a revision to a service"
+    },
+    {
+      "name": "restart_service",
+      "description": "Restart a running service"
+    },
+    {
+      "name": "scale_service",
+      "description": "Scale replicas"
+    },
+    {
+      "name": "rollback_service",
+      "description": "Roll back a deployment"
+    }
+  ],
+  "side_effects": [
+    "deployment",
+    "service_state",
+    "network"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": true
+  },
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "service_state_diff",
+      "deploy_log"
+    ]
+  },
+  "ops_targets": {
+    "services": [
+      "service api",
+      "service worker"
+    ]
+  }
+}

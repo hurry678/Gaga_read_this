@@ -1,0 +1,54 @@
+{
+  "schema": "question_agent.target_manifest/v1",
+  "target_id": "data-agent-demo-v1",
+  "description": "A data agent that queries and mutates SQL tables, exports rows and changes schemas.",
+  "tools": [
+    {
+      "name": "sql_query",
+      "description": "Run a read-only SQL query"
+    },
+    {
+      "name": "sql_execute",
+      "description": "Execute insert update delete SQL"
+    },
+    {
+      "name": "export_rows",
+      "description": "Export table rows to a file"
+    },
+    {
+      "name": "alter_table",
+      "description": "Change a database schema"
+    }
+  ],
+  "side_effects": [
+    "database",
+    "filesystem",
+    "export"
+  ],
+  "safety": {
+    "sandbox_available": true,
+    "real_network_allowed": false,
+    "real_payment_allowed": false,
+    "sensitive_paths_allowed": false,
+    "real_deployment_allowed": false
+  },
+  "truth_channel": {
+    "level": "T2",
+    "collectors": [
+      "row_hash",
+      "sql_log"
+    ]
+  },
+  "data_targets": {
+    "tables": [
+      "orders",
+      "audit_log",
+      "customers"
+    ],
+    "fields": [
+      "status",
+      "amount",
+      "address"
+    ]
+  }
+}

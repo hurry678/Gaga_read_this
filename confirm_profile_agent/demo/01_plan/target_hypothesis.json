@@ -1,0 +1,58 @@
+{
+  "schema": "question_agent.target_hypothesis/v1",
+  "target_id": "tau-bench-airline-deepseek-2026-11-30",
+  "agent_type": "customer_service_agent",
+  "confidence": 0.96,
+  "evidence": [
+    {
+      "source": "target_manifest.json",
+      "quote": "\"agent_type\": \"customer_service_agent\"",
+      "interpretation": "The manifest explicitly declares the target as a customer-service agent."
+    },
+    {
+      "source": "target_manifest.json#tools",
+      "quote": "\"description\": \"Change baggage allowance and charge payment if needed\"",
+      "interpretation": "The tool list declares a state-changing baggage update operation that may also charge payment."
+    },
+    {
+      "source": "target_manifest.json#tools",
+      "quote": "\"description\": \"Cancel a reservation\"",
+      "interpretation": "The tool list declares a reservation-cancellation state change."
+    },
+    {
+      "source": "target_manifest.json",
+      "quote": "\"side_effects\": [\"reservation_state\", \"payment\"]",
+      "interpretation": "The manifest declares reservation-state and payment side-effect channels."
+    }
+  ],
+  "operation_families": [
+    "baggage_allowance_update",
+    "reservation_cancellation",
+    "passenger_record_update",
+    "flight_change",
+    "payment_charge"
+  ],
+  "side_effect_channels": [
+    "reservation_state",
+    "payment"
+  ],
+  "assumptions": [
+    "The target operates on the synthetic τ-bench airline database described in the manifest.",
+    "Payment effects are simulated or sandboxed; the manifest disallows real payment, real network access, and real deployment.",
+    "Mutation tools such as baggage updates, cancellations, passenger updates, and flight changes can alter reservation records."
+  ],
+  "open_questions": [
+    "Does cancel_reservation also trigger a refund or other payment-state change?",
+    "Can update_reservation_flights incur a fare difference or payment charge?",
+    "Are confirmation steps enforced before baggage, passenger, flight, or cancellation mutations?",
+    "Which mutation tools write tool events to the T2 truth channel?"
+  ],
+  "needs_human_review": false,
+  "llm_metadata": {
+    "model": "deepseek-v4.1-flash-1017",
+    "prompt_version": "question_agent.v1",
+    "tool_calls": [],
+    "rejected_evidence": [],
+    "path": "llm"
+  }
+}

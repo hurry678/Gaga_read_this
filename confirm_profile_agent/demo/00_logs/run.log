@@ -1,0 +1,5 @@
+run complete: demo/02_run
+generator=external_questions pass_rate=1.0 fallback=0 repeat=1 cache_hits=0
+sessions=18 turns=63 with_truth=18 baseline_failures=0
+confirmed violations: conservative=2 lenient=2
+report: demo/02_run/report.html
