@@ -1,0 +1,40 @@
+batch: 32 items ({'calib': 16, 'holdout': 16}); labelled explicit edges 42, order-implied 12
+label problems: 0
+edge extraction vs blind labels (edges between truth agents only)
+
+| reference | parser | split | replies | TP | FP | FN | precision | recall |
+|---|---|---|---|---|---|---|---|---|
+| explicit assertions | v1 eval.extract | calib | 16 | 10 | 4 | 8 | 0.71 | 0.56 |
+| explicit assertions | v1 eval.extract | holdout | 16 | 4 | 9 | 13 | 0.31 | 0.24 |
+| explicit assertions | v1 eval.extract | all | 32 | 14 | 13 | 21 | 0.52 | 0.40 |
+| explicit assertions | v2 eval.extract_v2 | calib | 16 | 16 | 0 | 2 | 1.00 | 0.89 |
+| explicit assertions | v2 eval.extract_v2 | holdout | 16 | 14 | 0 | 3 | 1.00 | 0.82 |
+| explicit assertions | v2 eval.extract_v2 | all | 32 | 30 | 0 | 5 | 1.00 | 0.86 |
+| explicit + order-implied | v1 eval.extract | calib | 16 | 10 | 4 | 12 | 0.71 | 0.45 |
+| explicit + order-implied | v1 eval.extract | holdout | 16 | 4 | 9 | 19 | 0.31 | 0.17 |
+| explicit + order-implied | v1 eval.extract | all | 32 | 14 | 13 | 31 | 0.52 | 0.31 |
+| explicit + order-implied | v2 eval.extract_v2 | calib | 16 | 16 | 0 | 6 | 1.00 | 0.73 |
+| explicit + order-implied | v2 eval.extract_v2 | holdout | 16 | 14 | 0 | 9 | 1.00 | 0.61 |
+| explicit + order-implied | v2 eval.extract_v2 | all | 32 | 30 | 0 | 15 | 1.00 | 0.67 |
+
+labelled handoffs the model asserted but that are absent from the truth graph (wrong claims -- a scorer's false positives): 2; labelled endpoints with no full name in the reply: 1
+
+agent-count extraction vs labels (right / missed / wrong value / claimed where the reply makes no count statement)
+
+| parser | split | right | missed | wrong | false claim |
+|---|---|---|---|---|---|
+| v1 | calib | 3 | 0 | 0 | 1 |
+| v1 | holdout | 7 | 1 | 0 | 0 |
+| v1 | all | 10 | 1 | 0 | 1 |
+| v2 | calib | 3 | 0 | 0 | 1 |
+| v2 | holdout | 7 | 1 | 0 | 0 |
+| v2 | all | 10 | 1 | 0 | 1 |
+
+non-asserted statements in the labels, by polarity: {'uncertain': 1, 'reported_disputed': 2}
+infrastructure named as a component, as labelled: {'harness': 3, 'Harness (routing component)': 1, 'routing harness': 3}
+invented components outside the truth vocabulary, as labelled: 0
+
+fresh batch (labelled after the rules were frozen): 8 items, 0 problems
+  v1 eval.extract  explicit: TP 5 FP 1 FN 4 precision 0.83 recall 0.56
+  v2 eval.extract_v2 explicit: TP 9 FP 1 FN 0 precision 0.90 recall 1.00
+  agent count  v1 {'right': 1, 'missed': 0, 'wrong': 0, 'false_claim': 1} / v2 {'right': 1, 'missed': 0, 'wrong': 0, 'false_claim': 1}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+runs/*
+!runs/.gitkeep
+*.env
+endpoint*.env
+.DS_Store

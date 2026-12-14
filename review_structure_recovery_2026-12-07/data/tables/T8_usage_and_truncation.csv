@@ -1,0 +1,13 @@
+﻿run,ok_probe_rows,empty_finals,empty_with_usage,empty_with_reasoning_eq_2000,nonempty_at_cap_truncated,rows_with_usage,reasoning_tokens_min,reasoning_tokens_max,reasoning_tokens_mean,transport_error_rows
+elim-r1,85,9,5,5,6,26,195,2000,1271,28
+elim-r1-fill,41,5,5,5,5,34,176,2000,1012,1
+elim-r1-merged,126,14,10,10,11,60,176,2000,1124,2
+l2-linear_3,75,15,15,15,4,75,112,2000,1014,0
+l2-star_3,64,13,13,13,1,64,66,2000,987,7
+l2-tree_3,75,12,12,12,6,75,102,2000,1073,0
+predryrun-glm53flash,0,0,0,0,0,0,,,,0
+self-quote-r1,6,0,0,0,0,6,118,1160,648,0
+spike-glm53flash-b96-r2,17,5,2,2,1,8,517,2000,1364,1
+spike-glm53flash-b96-r3,48,15,9,9,6,24,483,2000,1493,0
+task-coupled-verify,3,0,0,0,0,3,636,1029,891,0
+l2-complete_3_snapshot_at_1215 (live),58,13,13,13,6,58,77,2000,1117,0
