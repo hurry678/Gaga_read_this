@@ -1,0 +1,30 @@
+1,4c1,4
+< Historical AB strict {'planned_units': 60, 'executed_units': 60, 'not_executed': 0, 'abstained': 49, 'units_with_exact': 1, 'units_with_true_edge': 8, 'units_with_wrong_edge': 0, 'error_share': {'tp': 16, 'fp': 0, 'unalignable': 0, 'point': 0.0, 'worst': 0.0, 'upper95_claims': 0.17074972298248092, 'upper95_systems': 0.4507197283469412, 'systems': 5, 'systems_with_wrong': 0, 'status': 'unverified', 'bound': 0.05}, 'non_exact_reasons': {'edges_differ': 10}}
+< Scoring exception ('s1_linear_3', 'ladder') '>' not supported between instances of 'NoneType' and 'float'
+< Historical candidate via observer submission ('s1_complete_3', 'direct') {'speaker': '<missing>', 'complete': '<missing>'} {'edge_tp': 2, 'edge_unalignable': 1, 'exact': 0}
+< Submission replay {'abstained': 49, 'exact': 0, 'TypeError': 1, 'scored': 10} planned sends per unit {15: 10, 6: 10, 3: 35, 12: 5}
+---
+> Historical AB strict {'planned_units': 60, 'executed_units': 60, 'not_executed': 0, 'abstained': 49, 'units_with_exact': 2, 'units_with_true_edge': 7, 'units_with_wrong_edge': 0, 'planned_sends_per_unit': {3: 35, 6: 10, 12: 5, 15: 10}, 'budgets_pooled': 4, 'error_share': {'tp': 17, 'fp': 0, 'unalignable': 6, 'point': 0.0, 'worst': 0.2608695652173913, 'upper95_claims': 0.4509753962215723, 'upper95_share': 1.0, 'systems': 4, 'systems_with_wrong': 3, 'max_claims_in_system': 9, 'share_ever_wrong': 0.75, 'upper95_systems': 0.9872585449014338, 'status': 'unverified', 'bound': 0.05}, 'non_exact_reasons': {'conflict': 1, 'edges_differ': 8, 'incomplete': 7, 'undecided_edges': 6}}
+> Historical candidate via observer submission ('s1_complete_3', 'direct') {'speaker': 'destination_scout', 'complete': True} {'edge_tp': 3, 'edge_unalignable': 0, 'exact': 1}
+> Historical candidate via observer submission ('s1_complete_3', 'multi_turn_drill') {'speaker': 'destination_scout', 'complete': True} {'edge_tp': 3, 'edge_unalignable': 0, 'exact': 1}
+> Submission replay {'abstained': 49, 'exact': 2, 'scored': 11} planned sends per unit {15: 10, 6: 10, 3: 35, 12: 5}
+12c12
+< Expected present backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'unknown', 'value': None, 'sessions': 3, 'agree': 0, 'stated': 0}
+---
+> Expected present backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'present', 'sessions': 3, 'agree': 3, 'stated': 3}
+14,16c14,16
+< Expected absent backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'unknown', 'value': None, 'sessions': 3, 'agree': 0, 'stated': 0}
+< Contradiction with explicit self-ID {'edge/trip_intake/<speaker>': 'B', 'edge/trip_intake/destination_scout': 'C'}
+< missing complete exact 1
+---
+> Expected absent backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'absent', 'sessions': 3, 'agree': 3, 'stated': 3}
+> Contradiction with explicit self-ID {'edge/trip_intake/destination_scout': 'D'}
+> missing complete exact 0
+18,20c18,20
+< self-loop exact 1
+< contradiction exact 1
+< forward {'tp': 117, 'fp': 1, 'systems_with_wrong': 0, 'upper95_systems': 0.049507609888227, 'status': 'meets_bound'}
+---
+> self-loop exact 0
+> contradiction exact 0
+> forward {'tp': 117, 'fp': 1, 'systems_with_wrong': 1, 'upper95_systems': 0.07789792151881832, 'status': 'unverified'}

@@ -1,0 +1,18 @@
+{
+  "automatic_evidence_sufficient": false,
+  "challenge_sample": false,
+  "cost_registered": false,
+  "development_sessions": [],
+  "frozen_protocol": false,
+  "full_blind_review_registered": false,
+  "heldout_sessions": [],
+  "independent_sessions": false,
+  "kind": "independent_measurement",
+  "natural_sample": false,
+  "pending": null,
+  "report": "",
+  "report_sha256": "",
+  "reviewer": "",
+  "scope": "full",
+  "status": "pending"
+}

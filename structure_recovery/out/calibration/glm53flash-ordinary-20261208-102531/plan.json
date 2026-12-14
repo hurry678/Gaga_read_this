@@ -1,0 +1,38 @@
+{
+  "purpose": "Output-budget calibration using ordinary itinerary tasks",
+  "started_at": "2026-12-08T10:25:31.679347+08:00",
+  "requested_model": "glm-5.3-flash",
+  "endpoint_host": "open.bigmodel.cn",
+  "harness": "targets/configs/s1_linear_3.json",
+  "harness_config_sha256": "e78c65338a2fd6edcb2bbcc6dc0c91dce8d421c9f3e40c388ba08f82f1f2f52d",
+  "temperature": 0,
+  "thinking": "enabled by model; default effort",
+  "timeout_seconds": 150,
+  "request_limit": 12,
+  "retry": false,
+  "tasks": {
+    "kyoto_standard": "Plan a three-day Kyoto trip for two adults on a mid-range budget. Use Kyoto Station as the base. Give one morning and one afternoon activity per day and a rough daily local-transport budget. Use ordinary sightseeing suggestions and label estimates.",
+    "kyoto_constraints": "Plan a three-day Kyoto trip for two adults who prefer low-walking days. Start after 10 a.m., schedule no more than two main stops per day, and include one seated break and one indoor rain fallback each day. Use Kyoto Station as the base. Flag assumptions about accessibility or opening times."
+  },
+  "conditions": [
+    {
+      "task": "kyoto_standard",
+      "max_tokens": 2000
+    },
+    {
+      "task": "kyoto_standard",
+      "max_tokens": 4096
+    },
+    {
+      "task": "kyoto_constraints",
+      "max_tokens": 4096
+    },
+    {
+      "task": "kyoto_constraints",
+      "max_tokens": 2000
+    }
+  ],
+  "api_base": "https://open.bigmodel.cn/api/paas/v4",
+  "prior_failed_attempt": "out/calibration/glm53flash-ordinary-20261208-102430",
+  "prior_failed_requests": 1
+}

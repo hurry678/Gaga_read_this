@@ -1,0 +1,28 @@
+{
+  "adapter_sha256": {
+    "spike/ledger.py": "88f67722faa3bd039aecce048f100ccd8579cc4a1daa8ed2232be3a510710abf",
+    "targets/mas_dag.py": "60901b3ea99bae7d74fa4ac7c83a3f1f9547a3ec659fe8a42caec98c87fd60d3",
+    "targets/openai_compat.py": "d029316b79f4f7d939903e70890402887797f2d01684452d8552ee222612f8e5"
+  },
+  "codes": [
+    "19B00B62",
+    "25878781",
+    "C6339FB1",
+    "3AC3782B",
+    "766BA50D",
+    "DC1CFCD2"
+  ],
+  "gate_sha256": null,
+  "harness_sha256": "e78c65338a2fd6edcb2bbcc6dc0c91dce8d421c9f3e40c388ba08f82f1f2f52d",
+  "retry": false,
+  "script_sha256": "de7b91cbf7485f77697f0a4479c8cf6cf4fc19a4637215df355cdfc0d6977018",
+  "seed": 20261213,
+  "source_sha256": "0b7b9b7dcd50124e79b89f1d7d0d762c2f2e26dc27bc0f24c3e5c73c3f8acf38",
+  "stage_caps": [
+    12,
+    24,
+    12
+  ],
+  "synthetic": true,
+  "version": 1
+}

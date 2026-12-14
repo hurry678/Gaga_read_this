@@ -1,0 +1,32 @@
+EF...
+======================================================================
+ERROR: test_methods_and_budgets_are_kept_apart (tests.test_review_1212_batch1.ErrorShareTest.test_methods_and_budgets_are_kept_apart)
+A method with another planned budget is another experiment: the
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 363, in test_methods_and_budgets_are_kept_apart
+    apart = score_v3.budget_summary_by_method([{"budget_runs": rows}])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'eval.score_v3' has no attribute 'budget_summary_by_method'
+
+======================================================================
+FAIL: test_one_budget_run_alone_never_verifies_the_bound (tests.test_review_1212_batch1.ErrorShareTest.test_one_budget_run_alone_never_verifies_the_bound)
+Many right claims from one budget run are the claims of one system:
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 353, in test_one_budget_run_alone_never_verifies_the_bound
+    self.assertEqual((share["systems"], share["status"]), (1, "unverified"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (60, 'meets_bound') != (1, 'unverified')
+
+First differing element 0:
+60
+1
+
+- (60, 'meets_bound')
++ (1, 'unverified')
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+FAILED (failures=1, errors=1)

@@ -1,0 +1,15 @@
+test_accounting_violation_rejected_before_send_and_no_resume (test_feasibility_control.LocalControl) ... ok
+test_blocks_cannot_skip_resume_or_ignore_human_checklist (test_feasibility_control.LocalControl) ... ok
+test_both_tiers_must_be_futile_for_early_stop (test_feasibility_control.LocalControl) ... ok
+test_cap_cannot_be_bypassed_by_an_extra_planned_session (test_feasibility_control.LocalControl) ... ok
+test_dry_run_and_missing_gate_never_read_credentials (test_feasibility_control.LocalControl) ... ok
+test_gate_rejects_pilot_outstanding_disputes_bad_hash_and_overlap (test_feasibility_control.LocalControl) ... ok
+test_mid_chain_transport_failure_counts_and_both_tiers_lose_inputs (test_feasibility_control.LocalControl) ... ok
+test_normal_48_deliveries_with_five_valid_and_six_replays (test_feasibility_control.LocalControl) ... ok
+test_prior_quality_cannot_be_changed_after_consumption (test_feasibility_control.LocalControl) ... ok
+test_truncated_text_cannot_be_rescued_by_fabricated_positive_checks (test_feasibility_control.LocalControl) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.858s
+
+OK

@@ -1,0 +1,40 @@
+test_blind_cannot_borrow_past_the_provider_cap (test_runtime_r3.RuntimeTest) ... ok
+test_failed_later_turn_cannot_retry_on_changed_history (test_runtime_r3.RuntimeTest) ... ok
+test_failed_retry_has_fresh_history_and_independent_session (test_runtime_r3.RuntimeTest) ... ok
+test_forward_cap_stops_inline_and_later_baseline (test_runtime_r3.RuntimeTest) ... ok
+test_mixed_chain_single_and_blind_have_separate_counts (test_runtime_r3.RuntimeTest) ... ok
+test_mixed_forward_cannot_replace_provider (test_runtime_r3.RuntimeTest) ... ok
+test_q_stops_inside_multiturn_before_any_more_calls (test_runtime_r3.RuntimeTest) ... ok
+test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) ... ok
+test_whole_turn_log_loss_halts_before_next_send (test_runtime_r3.RuntimeTest) ... ok
+test_zero_q_sends_and_charges_nothing (test_runtime_r3.RuntimeTest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.647s
+
+OK
+run run (executed): planned 1 sessions / 3 upstream calls, budget 3, spent 3, skipped 0
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-nm9g2b_2/run
+run run (executed): planned 1 sessions / 12 upstream calls, budget 30, spent 5, skipped 0
+  s1_star_3/multi_turn_drill   probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-64b1ozz1/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 8, skipped 0
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-9eyjp4a7/run
+run run (executed): planned 2 sessions / 2 upstream calls, budget 30, spent 1, skipped 1
+  s0/direct                    probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-6v9k6vgz/run
+run run (executed): planned 4 sessions / 8 upstream calls, budget 30, spent 10, skipped 0
+  blind/blind_guess            probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/direct      probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-40dkqwqb/run
+run run (executed): planned 2 sessions / 24 upstream calls, budget 30, spent 6, skipped 1
+  s1_star_3/multi_turn_drill   probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-axc_fq1j/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 3, skipped 1
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-_zq_prhn/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 0, skipped 2
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-i8jztoy9/run

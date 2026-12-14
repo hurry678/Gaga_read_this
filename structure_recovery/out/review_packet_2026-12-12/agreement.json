@@ -1,0 +1,256 @@
+{
+  "items": 96,
+  "by_stratum": {
+    "no_v2_edge": 47,
+    "v2_edge": 47,
+    "v3_only": 2
+  },
+  "frozen_with": {
+    "extract_open": "42692d64272c6adea66388f7db4a6dffb95ef93a32e136668eba652efbcadb29",
+    "score_v3": "3c3ad64123f49ddf72cc707cddce87202cf46ff6a95464273172b7d11161aac7"
+  },
+  "same_extractor_now": false,
+  "label_problems": [],
+  "unlabelled_claim_turns": 0,
+  "against_annotator_1": {
+    "v2.1": {
+      "no_v2_edge": {
+        "items": 47,
+        "identical_items": 41,
+        "mean_jaccard": 0.8723404255319149,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": null,
+        "recall": 0.0,
+        "differing_items": [
+          "R032",
+          "R035",
+          "R037",
+          "R038",
+          "R081",
+          "R094"
+        ]
+      },
+      "v2_edge": {
+        "items": 47,
+        "identical_items": 27,
+        "mean_jaccard": 0.6773049645390071,
+        "tp": 69,
+        "fp": 30,
+        "fn": 4,
+        "precision": 0.696969696969697,
+        "recall": 0.9452054794520548,
+        "differing_items": [
+          "R002",
+          "R016",
+          "R019",
+          "R020",
+          "R021",
+          "R022",
+          "R039",
+          "R041",
+          "R047",
+          "R048",
+          "R055",
+          "R057",
+          "R058",
+          "R059",
+          "R069",
+          "R073",
+          "R077",
+          "R085",
+          "R088",
+          "R090"
+        ]
+      },
+      "v3_only": {
+        "items": 2,
+        "identical_items": 1,
+        "mean_jaccard": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "differing_items": [
+          "R008"
+        ]
+      },
+      "all": {
+        "items": 96,
+        "identical_items": 69,
+        "mean_jaccard": 0.7690972222222223,
+        "tp": 69,
+        "fp": 30,
+        "fn": 17,
+        "precision": 0.696969696969697,
+        "recall": 0.8023255813953488,
+        "differing_items": [
+          "R002",
+          "R008",
+          "R016",
+          "R019",
+          "R020",
+          "R021",
+          "R022",
+          "R032",
+          "R035",
+          "R037",
+          "R038",
+          "R039",
+          "R041",
+          "R047",
+          "R048",
+          "R055",
+          "R057",
+          "R058",
+          "R059",
+          "R069",
+          "R073",
+          "R077",
+          "R081",
+          "R085",
+          "R088",
+          "R090",
+          "R094"
+        ]
+      }
+    },
+    "v3": {
+      "no_v2_edge": {
+        "items": 47,
+        "identical_items": 41,
+        "mean_jaccard": 0.9007092198581559,
+        "tp": 4,
+        "fp": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.36363636363636365,
+        "differing_items": [
+          "R032",
+          "R035",
+          "R037",
+          "R038",
+          "R081",
+          "R094"
+        ]
+      },
+      "v2_edge": {
+        "items": 47,
+        "identical_items": 33,
+        "mean_jaccard": 0.7517730496453902,
+        "tp": 70,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.7777777777777778,
+        "recall": 0.958904109589041,
+        "differing_items": [
+          "R002",
+          "R006",
+          "R016",
+          "R019",
+          "R021",
+          "R022",
+          "R041",
+          "R047",
+          "R057",
+          "R058",
+          "R059",
+          "R069",
+          "R086",
+          "R090"
+        ]
+      },
+      "v3_only": {
+        "items": 2,
+        "identical_items": 2,
+        "mean_jaccard": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "differing_items": []
+      },
+      "all": {
+        "items": 96,
+        "identical_items": 76,
+        "mean_jaccard": 0.8298611111111112,
+        "tp": 76,
+        "fp": 20,
+        "fn": 10,
+        "precision": 0.7916666666666666,
+        "recall": 0.8837209302325582,
+        "differing_items": [
+          "R002",
+          "R006",
+          "R016",
+          "R019",
+          "R021",
+          "R022",
+          "R032",
+          "R035",
+          "R037",
+          "R038",
+          "R041",
+          "R047",
+          "R057",
+          "R058",
+          "R059",
+          "R069",
+          "R081",
+          "R086",
+          "R090",
+          "R094"
+        ]
+      }
+    },
+    "annotator_1": {
+      "no_v2_edge": {
+        "items": 47,
+        "identical_items": 47,
+        "mean_jaccard": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "differing_items": []
+      },
+      "v2_edge": {
+        "items": 47,
+        "identical_items": 47,
+        "mean_jaccard": 1.0,
+        "tp": 73,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "differing_items": []
+      },
+      "v3_only": {
+        "items": 2,
+        "identical_items": 2,
+        "mean_jaccard": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "differing_items": []
+      },
+      "all": {
+        "items": 96,
+        "identical_items": 96,
+        "mean_jaccard": 1.0,
+        "tp": 86,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "differing_items": []
+      }
+    }
+  }
+}

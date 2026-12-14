@@ -1,0 +1,17 @@
+{
+  "adjudicated": [],
+  "all_required_review_complete": false,
+  "disputes": [],
+  "independent_blind_labels": false,
+  "kind": "human_adjudication",
+  "overlap_checked": false,
+  "pending": null,
+  "report": "",
+  "report_sha256": "",
+  "reported_turn_ids": [],
+  "reviewer": "",
+  "scope": "full",
+  "status": "pending",
+  "unreported_stratified": false,
+  "unreported_turn_ids": []
+}

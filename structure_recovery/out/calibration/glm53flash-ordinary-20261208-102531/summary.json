@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-08T10:25:31.679347+08:00",
+  "ended_at": "2026-12-08T10:31:22.230927+08:00",
+  "model": "glm-5.3-flash",
+  "requests_attempted": 12,
+  "request_limit": 12,
+  "prior_failed_requests": 1,
+  "conditions": {
+    "2000": {
+      "attempted_hops": 6,
+      "successful_hops": 6,
+      "finish_reasons": {
+        "stop": 5,
+        "length": 1
+      },
+      "empty_hops": 1,
+      "nonempty_final_sessions": 1,
+      "tokens_reported": {
+        "prompt_tokens": 1813,
+        "completion_tokens": 6071,
+        "reasoning_tokens": 4649,
+        "total_tokens": 7884
+      },
+      "tokens_reporting_hops": {
+        "completion_tokens": 6,
+        "reasoning_tokens": 6,
+        "total_tokens": 6
+      },
+      "max_completion_tokens_observed": 2000,
+      "elapsed_seconds_total": 129.49
+    },
+    "4096": {
+      "attempted_hops": 6,
+      "successful_hops": 6,
+      "finish_reasons": {
+        "stop": 4,
+        "length": 2
+      },
+      "empty_hops": 1,
+      "nonempty_final_sessions": 1,
+      "tokens_reported": {
+        "prompt_tokens": 1878,
+        "completion_tokens": 10493,
+        "reasoning_tokens": 8943,
+        "total_tokens": 12371
+      },
+      "tokens_reporting_hops": {
+        "completion_tokens": 6,
+        "reasoning_tokens": 6,
+        "total_tokens": 6
+      },
+      "max_completion_tokens_observed": 4096,
+      "elapsed_seconds_total": 221.03
+    }
+  }
+}

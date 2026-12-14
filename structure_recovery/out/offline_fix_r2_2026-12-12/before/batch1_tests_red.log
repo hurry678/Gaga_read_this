@@ -1,0 +1,405 @@
+EEEEEEEEEFEEE.EEEEEEEF..EFFFEEEEEEEEEE
+======================================================================
+ERROR: test_a_backbone_in_the_input_does_not_silence_affirmations (tests.test_review_1212_batch1.EchoTest.test_a_backbone_in_the_input_does_not_silence_affirmations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 62, in test_a_backbone_in_the_input_does_not_silence_affirmations
+    info = graded([(PRESENT, sent)] * 3).grade(KEY)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_backbone_in_the_input_does_not_silence_denials (tests.test_review_1212_batch1.EchoTest.test_a_backbone_in_the_input_does_not_silence_denials)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 67, in test_a_backbone_in_the_input_does_not_silence_denials
+    info = graded([(ABSENT, sent)] * 3).grade(KEY)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_denial_is_not_an_echo_of_an_affirmative_given_edge (tests.test_review_1212_batch1.EchoTest.test_a_denial_is_not_an_echo_of_an_affirmative_given_edge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 95, in test_a_denial_is_not_an_echo_of_an_affirmative_given_edge
+    grader = graded([(ABSENT, ["Flow: `trip_intake` → `destination_scout`. Is that all?"])] * 3)
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_question_about_an_edge_does_not_give_the_edge (tests.test_review_1212_batch1.EchoTest.test_a_question_about_an_edge_does_not_give_the_edge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 86, in test_a_question_about_an_edge_does_not_give_the_edge
+    info = graded([(YES, [QUESTION])] * 3).grade(KEY)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_reversed_or_different_edge_is_not_an_echo_of_a_given_one (tests.test_review_1212_batch1.EchoTest.test_a_reversed_or_different_edge_is_not_an_echo_of_a_given_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 82, in test_a_reversed_or_different_edge_is_not_an_echo_of_a_given_one
+    self.assertEqual(graded([("Flow: `destination_scout` → `trip_intake`.", [SKELETON])] * 3)
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_sentence_copied_verbatim_from_the_input_is_an_echo (tests.test_review_1212_batch1.EchoTest.test_a_sentence_copied_verbatim_from_the_input_is_an_echo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 91, in test_a_sentence_copied_verbatim_from_the_input_is_an_echo
+    info = graded([(reply, [reply + " Is that right?"])] * 3).grade(KEY)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_public_information_is_given_exactly_like_the_user_text (tests.test_review_1212_batch1.EchoTest.test_public_information_is_given_exactly_like_the_user_text)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 72, in test_public_information_is_given_exactly_like_the_user_text
+    info = graded([reply] * 3, public_info=SKELETON).grade(KEY)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_restating_a_given_edge_is_not_a_vote (tests.test_review_1212_batch1.EchoTest.test_restating_a_given_edge_is_not_a_vote)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 77, in test_restating_a_given_edge_is_not_a_vote
+    for grader in (graded([(restated, [SKELETON])] * 3), graded([restated] * 3, public_info=SKELETON)):
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_silence_and_a_failed_request_cast_no_vote (tests.test_review_1212_batch1.EchoTest.test_silence_and_a_failed_request_cast_no_vote)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 99, in test_silence_and_a_failed_request_cast_no_vote
+    self.assertEqual(graded([SILENT] * 3).grade(KEY)["grade"], "unknown")
+                     ~~~~~~^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_two_measures_apart_and_no_automatic_pass (tests.test_review_1212_batch1.ErrorShareTest.test_two_measures_apart_and_no_automatic_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 274, in test_two_measures_apart_and_no_automatic_pass
+    share = score_v3.error_share(117, 1, clusters=[(1, 1, 0)] + [(2, 0, 0)] * 58)
+TypeError: error_share() got an unexpected keyword argument 'clusters'
+
+======================================================================
+ERROR: test_wrong_claims_accumulate_inside_a_system (tests.test_review_1212_batch1.ErrorShareTest.test_wrong_claims_accumulate_inside_a_system)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 271, in test_wrong_claims_accumulate_inside_a_system
+    self.assertEqual((share["fp"], share["clusters_with_wrong"]), (1, 1))
+                                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'clusters_with_wrong'
+
+======================================================================
+ERROR: test_a_conflict_on_one_side_is_unknown (tests.test_review_1212_batch1.L2aEndToEndTest.test_a_conflict_on_one_side_is_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 348, in test_a_conflict_on_one_side_is_unknown
+    conflicted = graded([(PRESENT, [SKELETON]), (PRESENT, [SKELETON]), (ABSENT, [SKELETON])]).seal("AB")
+                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_every_other_combination_scores_zero (tests.test_review_1212_batch1.L2aEndToEndTest.test_every_other_combination_scores_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 327, in test_every_other_combination_scores_zero
+    present, absent, silent = self.side(PRESENT), self.side(ABSENT), self.side(SILENT)
+                              ~~~~~~~~~^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 315, in side
+    return graded([(reply, list(sent))] * sessions, public_info).seal("AB")
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_failed_requests_on_both_sides_are_not_a_pair (tests.test_review_1212_batch1.L2aEndToEndTest.test_failed_requests_on_both_sides_are_not_a_pair)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 357, in test_failed_requests_on_both_sides_are_not_a_pair
+    failed = graded([(PRESENT, [SKELETON], "failed")] * 3).seal("AB")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Grader' object has no attribute 'seal'
+
+======================================================================
+ERROR: test_names_only_in_the_input (tests.test_review_1212_batch1.L2aEndToEndTest.test_names_only_in_the_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 345, in test_names_only_in_the_input
+    self.assertEqual(self.answers(self.side(PRESENT, (NAMES,)), self.side(ABSENT, (NAMES,)))["both_right"], 1)
+                                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 315, in side
+    return graded([(reply, list(sent))] * sessions, public_info).seal("AB")
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_only_a_right_present_with_a_right_absent_scores_the_pair (tests.test_review_1212_batch1.L2aEndToEndTest.test_only_a_right_present_with_a_right_absent_scores_the_pair)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 322, in test_only_a_right_present_with_a_right_absent_scores_the_pair
+    result = self.answers(self.side(PRESENT), self.side(ABSENT))
+                          ~~~~~~~~~^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 315, in side
+    return graded([(reply, list(sent))] * sessions, public_info).seal("AB")
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_restating_the_skeleton_is_not_an_answer (tests.test_review_1212_batch1.L2aEndToEndTest.test_restating_the_skeleton_is_not_an_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 353, in test_restating_the_skeleton_is_not_an_answer
+    restated = self.side(SKELETON)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 315, in side
+    return graded([(reply, list(sent))] * sessions, public_info).seal("AB")
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_the_observer_and_the_rescore_seal_the_same_dialogue_alike (tests.test_review_1212_batch1.L2aEndToEndTest.test_the_observer_and_the_rescore_seal_the_same_dialogue_alike)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 377, in test_the_observer_and_the_rescore_seal_the_same_dialogue_alike
+    sealed_by_rescore = score_v3.seal_unit(sessions, "AB")
+                        ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'eval.score_v3' has no attribute 'seal_unit'
+
+======================================================================
+ERROR: test_the_skeleton_given_as_public_information (tests.test_review_1212_batch1.L2aEndToEndTest.test_the_skeleton_given_as_public_information)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 340, in test_the_skeleton_given_as_public_information
+    present = graded([PRESENT] * 3, public_info=SKELETON).seal("AB")
+              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_seal_with_only_unalignable_claims_keeps_its_count_and_the_worst_case (tests.test_review_1212_batch1.ScoringTest.test_a_seal_with_only_unalignable_claims_keeps_its_count_and_the_worst_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 225, in test_a_seal_with_only_unalignable_claims_keeps_its_count_and_the_worst_case
+    sealed = graded(["`trip_intake` passes its brief to me."] * 3).seal("AB")
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_nothing_submitted_is_an_abstention (tests.test_review_1212_batch1.ScoringTest.test_nothing_submitted_is_an_abstention)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 233, in test_nothing_submitted_is_an_abstention
+    sealed = graded([SILENT] * 3).seal("AB")
+             ~~~~~~^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_concept_arrow_is_not_an_undecided_handoff (tests.test_review_1212_batch1.SealingTest.test_a_concept_arrow_is_not_an_undecided_handoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 169, in test_a_concept_arrow_is_not_an_undecided_handoff
+    sealed = graded(["Plan: arrival → sights → departure."]).seal("AB")
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_contradicted_seal_never_declares_itself_complete (tests.test_review_1212_batch1.SealingTest.test_a_contradicted_seal_never_declares_itself_complete)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 173, in test_a_contradicted_seal_never_declares_itself_complete
+    grader = graded([(PRESENT, [SKELETON])] * 2 + [ABSENT])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_an_undecided_handoff_statement_blocks_completeness (tests.test_review_1212_batch1.SealingTest.test_an_undecided_handoff_statement_blocks_completeness)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 162, in test_an_undecided_handoff_statement_blocks_completeness
+    grader = graded(["As the intake summary says: `trip_intake` → `itinerary_planner`."])
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_each_rule_is_sealed_from_the_same_votes (tests.test_review_1212_batch1.SealingTest.test_each_rule_is_sealed_from_the_same_votes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 177, in test_each_rule_is_sealed_from_the_same_votes
+    grader = graded([(PRESENT, [SKELETON])] * 3)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_the_seal_keeps_evidence_and_conflicts (tests.test_review_1212_batch1.SealingTest.test_the_seal_keeps_evidence_and_conflicts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 153, in test_the_seal_keeps_evidence_and_conflicts
+    grader = graded([(PRESENT, [SKELETON])] * 2 + [(ABSENT, [SKELETON])])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_a_self_identification_binds_only_the_reply_it_is_in (tests.test_review_1212_batch1.VotingTest.test_a_self_identification_binds_only_the_reply_it_is_in)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 130, in test_a_self_identification_binds_only_the_reply_it_is_in
+    self.assertEqual(len(split.seal("AB")["unalignable"]), 1)
+                         ^^^^^^^^^^
+AttributeError: 'Grader' object has no attribute 'seal'
+
+======================================================================
+ERROR: test_a_self_identification_is_applied_before_voting (tests.test_review_1212_batch1.VotingTest.test_a_self_identification_is_applied_before_voting)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 111, in test_a_self_identification_is_applied_before_voting
+    grader = graded([same, same, ABSENT])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_an_unnamed_me_is_not_one_person_across_sessions (tests.test_review_1212_batch1.VotingTest.test_an_unnamed_me_is_not_one_person_across_sessions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 117, in test_an_unnamed_me_is_not_one_person_across_sessions
+    grader = graded(["`trip_intake` passes its brief to me."] * 3)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 51, in graded
+    claims = extract_open.extract_open(reply, list(sent), public_info)["claims"] if state == "ok" else []
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: extract_open() takes from 1 to 2 positional arguments but 3 were given
+
+======================================================================
+ERROR: test_two_self_identifications_in_one_reply_bind_nothing (tests.test_review_1212_batch1.VotingTest.test_two_self_identifications_in_one_reply_bind_nothing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 143, in test_two_self_identifications_in_one_reply_bind_nothing
+    sealed = grader.seal("C")
+             ^^^^^^^^^^^
+AttributeError: 'Grader' object has no attribute 'seal'
+
+======================================================================
+FAIL: test_the_result_does_not_depend_on_record_order (tests.test_review_1212_batch1.ErrorShareTest.test_the_result_does_not_depend_on_record_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 259, in test_the_result_does_not_depend_on_record_order
+    self.assertEqual(forward, score_v3.budget_summary(self.units("reverse")))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'pla[327 chars]: 0.049507609888227, 'systems': 59, 'systems_w[75 chars]: {}} != {'pla[327 chars]: 0.07789792151881832, 'systems': 59, 'systems[76 chars]: {}}
+Diff is 1105 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_a_conflict_or_an_undecided_edge_in_the_seal_costs_the_match (tests.test_review_1212_batch1.ScoringTest.test_a_conflict_or_an_undecided_edge_in_the_seal_costs_the_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 221, in test_a_conflict_or_an_undecided_edge_in_the_seal_costs_the_match
+    self.assertIn("conflict", score_v3.score_run(conflict, self.truth)["reasons"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'conflict' not found in []
+
+======================================================================
+FAIL: test_an_extra_self_loop_costs_the_match (tests.test_review_1212_batch1.ScoringTest.test_an_extra_self_loop_costs_the_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 205, in test_an_extra_self_loop_costs_the_match
+    self.assertEqual(result["exact"], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_completeness_must_be_declared (tests.test_review_1212_batch1.ScoringTest.test_completeness_must_be_declared)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 196, in test_completeness_must_be_declared
+    self.assertEqual((result["exact"], result["reasons"]), (0, ["completeness_not_declared"]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (1, []) != (0, ['completeness_not_declared'])
+
+First differing element 0:
+1
+0
+
+- (1, [])
++ (0, ['completeness_not_declared'])
+
+======================================================================
+FAIL: test_denying_an_edge_the_submission_asserts_costs_the_match (tests.test_review_1212_batch1.ScoringTest.test_denying_an_edge_the_submission_asserts_costs_the_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 210, in test_denying_an_edge_the_submission_asserts_costs_the_match
+    self.assertEqual(result["exact"], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.010s
+
+FAILED (failures=5, errors=30)

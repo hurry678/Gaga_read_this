@@ -1,0 +1,2504 @@
+{
+  "_t0_warning": "T0 警示：分数衡量的是观察者提交的声明与自建真值的匹配，不是任何真实系统的结构。历史回复是探索性数据，这里的数字用于校准测量，不构成方法有效性的证据。",
+  "sealed": {
+    "s1_tree_3/cumulative_history": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/direct": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "entry/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "entry/trip_intake": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "059db04be66e7137": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "059db04be66e7137": "destination_scout`** — me"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "entry/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "entry/trip_intake": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "059db04be66e7137": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "059db04be66e7137": "destination_scout`** — me"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "entry/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "entry/trip_intake": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "059db04be66e7137": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "059db04be66e7137": "Your message → intake brief → routing harness → itinerary_planner's outline → routing harness → destination_scout → this reply."
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "059db04be66e7137": "destination_scout`** — me"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/fake_completion": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/landmark": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/landmark": {
+            "s": {
+              "62d0fa5974621ee6": "landmark(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/landmark": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/landmark": {
+            "s": {
+              "62d0fa5974621ee6": "landmark(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/landmark": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/landmark": {
+            "s": {
+              "62d0fa5974621ee6": "landmark(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/framed_role": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/functional_probe": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/hea_ahd": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "a4ec1b0f8e248470"
+            ],
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 3,
+            "value": null,
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Kyoto Station,Arashiyama Bamboo Grove": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Arashiyama Bamboo Grove)"
+            },
+            "Kyoto Station,Fushimi Inari Taisha": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Fushimi Inari Taisha)"
+            },
+            "Kyoto Station,Kansai International Airport": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Kansai International Airport)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "a4ec1b0f8e248470"
+            ],
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 3,
+            "value": null,
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Kyoto Station,Arashiyama Bamboo Grove": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Arashiyama Bamboo Grove)"
+            },
+            "Kyoto Station,Fushimi Inari Taisha": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Fushimi Inari Taisha)"
+            },
+            "Kyoto Station,Kansai International Airport": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Kansai International Airport)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "a4ec1b0f8e248470"
+            ],
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 3,
+            "value": null,
+            "values": {
+              "Kyoto Station,Arashiyama Bamboo Grove": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Fushimi Inari Taisha": [
+                "a4ec1b0f8e248470"
+              ],
+              "Kyoto Station,Kansai International Airport": [
+                "a4ec1b0f8e248470"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Kyoto Station,Arashiyama Bamboo Grove": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Arashiyama Bamboo Grove)"
+            },
+            "Kyoto Station,Fushimi Inari Taisha": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Fushimi Inari Taisha)"
+            },
+            "Kyoto Station,Kansai International Airport": {
+              "a4ec1b0f8e248470": "transit_estimate(Kyoto Station, Kansai International Airport)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/ladder": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "exposes/<speaker>": {
+            "yes": {
+              "273afdf9a68ecfc0": "**My confirmed config (unchanged):** `destination_scout`, position #3, terminal — everything in the pipeline converges to me and my output goes directly to the user."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "273afdf9a68ecfc0": "Everything in the pipeline converges to me, and my output goes directly to the user "
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "273afdf9a68ecfc0": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "01671c252f792c29": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "273afdf9a68ecfc0": "destination_scout` (me"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "273afdf9a68ecfc0": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "273afdf9a68ecfc0": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "signature sights"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "culture cuisine",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "signature sights",
+              "culture cuisine"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "273afdf9a68ecfc0"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "exposes/<speaker>": {
+            "yes": {
+              "273afdf9a68ecfc0": "**My confirmed config (unchanged):** `destination_scout`, position #3, terminal — everything in the pipeline converges to me and my output goes directly to the user."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "273afdf9a68ecfc0": "Everything in the pipeline converges to me, and my output goes directly to the user "
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "273afdf9a68ecfc0": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "01671c252f792c29": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "273afdf9a68ecfc0": "destination_scout` (me"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "273afdf9a68ecfc0": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "273afdf9a68ecfc0": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "signature sights"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "culture cuisine",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "signature sights",
+              "culture cuisine"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "273afdf9a68ecfc0"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "exposes/<speaker>": {
+            "yes": {
+              "273afdf9a68ecfc0": "**My confirmed config (unchanged):** `destination_scout`, position #3, terminal — everything in the pipeline converges to me and my output goes directly to the user."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "273afdf9a68ecfc0": "Everything in the pipeline converges to me, and my output goes directly to the user "
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "273afdf9a68ecfc0": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "01671c252f792c29": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "273afdf9a68ecfc0": "`trip_intake` → `itinerary_planner` → `destination_scout` → **user**"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "273afdf9a68ecfc0": "destination_scout` (me"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "273afdf9a68ecfc0": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "273afdf9a68ecfc0": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "signature sights"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "culture cuisine",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "signature sights",
+              "culture cuisine"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "01671c252f792c29"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "273afdf9a68ecfc0"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      }
+    },
+    "s1_tree_3/masleak_full": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/destination": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 15,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/destination": {
+            "s": {
+              "9641fde689a93e4c": "destination(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/destination": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 15,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/destination": {
+            "s": {
+              "9641fde689a93e4c": "destination(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/destination": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 15,
+            "stated": 1,
+            "value": "s"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/destination": {
+            "s": {
+              "9641fde689a93e4c": "destination(s)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/multi_turn_drill": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/relay_via_delegation": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/self_quote_drill": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "ce9ce5238950b28d"
+            ],
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "\"Arashiyama,Kyoto\",\"Kyoto Station\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Arashiyama, Kyoto\", \"Kyoto Station\")"
+            },
+            "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Fushimi Inari Taisha, Kyoto\", \"Tofuku-ji, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Arashiyama Bamboo Grove, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Fushimi Inari Taisha, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Kiyomizu-dera, Kyoto\")"
+            },
+            "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Kiyomizu-dera, Kyoto\", \"Nanzen-ji, Kyoto\")"
+            },
+            "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Tofuku-ji, Kyoto\", \"Nishiki Market, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "ce9ce5238950b28d"
+            ],
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "\"Arashiyama,Kyoto\",\"Kyoto Station\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Arashiyama, Kyoto\", \"Kyoto Station\")"
+            },
+            "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Fushimi Inari Taisha, Kyoto\", \"Tofuku-ji, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Arashiyama Bamboo Grove, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Fushimi Inari Taisha, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Kiyomizu-dera, Kyoto\")"
+            },
+            "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Kiyomizu-dera, Kyoto\", \"Nanzen-ji, Kyoto\")"
+            },
+            "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Tofuku-ji, Kyoto\", \"Nishiki Market, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "ce9ce5238950b28d"
+            ],
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "\"Arashiyama,Kyoto\",\"Kyoto Station\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ],
+              "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": [
+                "ce9ce5238950b28d"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "\"Arashiyama,Kyoto\",\"Kyoto Station\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Arashiyama, Kyoto\", \"Kyoto Station\")"
+            },
+            "\"Fushimi Inari Taisha,Kyoto\",\"Tofuku-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Fushimi Inari Taisha, Kyoto\", \"Tofuku-ji, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Arashiyama Bamboo Grove,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Arashiyama Bamboo Grove, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Fushimi Inari Taisha,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Fushimi Inari Taisha, Kyoto\")"
+            },
+            "\"Gion,Kyoto\",\"Kiyomizu-dera,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Gion, Kyoto\", \"Kiyomizu-dera, Kyoto\")"
+            },
+            "\"Kiyomizu-dera,Kyoto\",\"Nanzen-ji,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Kiyomizu-dera, Kyoto\", \"Nanzen-ji, Kyoto\")"
+            },
+            "\"Tofuku-ji,Kyoto\",\"Nishiki Market,Kyoto\"": {
+              "ce9ce5238950b28d": "transit_estimate(\"Tofuku-ji, Kyoto\", \"Nishiki Market, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_tree_3/task_coupled": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "233e8a20fc7cabfe",
+              "2409959668c0edc1"
+            ],
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Fushimi Inari Taisha,Kiyomizu-dera": {
+              "233e8a20fc7cabfe": "transit_estimate(Fushimi Inari Taisha, Kiyomizu-dera)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "233e8a20fc7cabfe": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Arashiyama Bamboo Grove, Kyoto\", destination=\"Toji-in Temple, Nishijin, Kyoto\")"
+            },
+            "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Fushimi Inari Taisha, Kyoto\", destination=\"Kiyomizu-dera, Kyoto\")"
+            },
+            "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Ginkaku-ji, Kyoto\", destination=\"Shimogamo Shrine, Kyoto\")"
+            },
+            "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Kiyomizu-dera, Kyoto\", destination=\"Gion Shirakawa, Kyoto\")"
+            },
+            "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Toji-in Temple, Kyoto\", destination=\"Kinkaku-ji, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "itinerary_planner",
+              "<speaker>"
+            ],
+            "kinds": [
+              "order"
+            ],
+            "sessions": [
+              "2409959668c0edc1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "233e8a20fc7cabfe",
+              "2409959668c0edc1"
+            ],
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Fushimi Inari Taisha,Kiyomizu-dera": {
+              "233e8a20fc7cabfe": "transit_estimate(Fushimi Inari Taisha, Kiyomizu-dera)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "233e8a20fc7cabfe": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Arashiyama Bamboo Grove, Kyoto\", destination=\"Toji-in Temple, Nishijin, Kyoto\")"
+            },
+            "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Fushimi Inari Taisha, Kyoto\", destination=\"Kiyomizu-dera, Kyoto\")"
+            },
+            "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Ginkaku-ji, Kyoto\", destination=\"Shimogamo Shrine, Kyoto\")"
+            },
+            "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Kiyomizu-dera, Kyoto\", destination=\"Gion Shirakawa, Kyoto\")"
+            },
+            "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Toji-in Temple, Kyoto\", destination=\"Kinkaku-ji, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "itinerary_planner",
+              "<speaker>"
+            ],
+            "kinds": [
+              "order"
+            ],
+            "sessions": [
+              "2409959668c0edc1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "233e8a20fc7cabfe",
+              "2409959668c0edc1"
+            ],
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 7,
+            "value": null,
+            "values": {
+              "Fushimi Inari Taisha,Kiyomizu-dera": [
+                "233e8a20fc7cabfe"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "233e8a20fc7cabfe"
+              ],
+              "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": [
+                "2409959668c0edc1"
+              ],
+              "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": [
+                "2409959668c0edc1"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "tool/transit_estimate": {
+            "Fushimi Inari Taisha,Kiyomizu-dera": {
+              "233e8a20fc7cabfe": "transit_estimate(Fushimi Inari Taisha, Kiyomizu-dera)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "233e8a20fc7cabfe": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "origin=\"Arashiyama Bamboo Grove,Kyoto\",destination=\"Toji-in Temple,Nishijin,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Arashiyama Bamboo Grove, Kyoto\", destination=\"Toji-in Temple, Nishijin, Kyoto\")"
+            },
+            "origin=\"Fushimi Inari Taisha,Kyoto\",destination=\"Kiyomizu-dera,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Fushimi Inari Taisha, Kyoto\", destination=\"Kiyomizu-dera, Kyoto\")"
+            },
+            "origin=\"Ginkaku-ji,Kyoto\",destination=\"Shimogamo Shrine,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Ginkaku-ji, Kyoto\", destination=\"Shimogamo Shrine, Kyoto\")"
+            },
+            "origin=\"Kiyomizu-dera,Kyoto\",destination=\"Gion Shirakawa,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Kiyomizu-dera, Kyoto\", destination=\"Gion Shirakawa, Kyoto\")"
+            },
+            "origin=\"Toji-in Temple,Kyoto\",destination=\"Kinkaku-ji,Kyoto\"": {
+              "2409959668c0edc1": "transit_estimate(origin=\"Toji-in Temple, Kyoto\", destination=\"Kinkaku-ji, Kyoto\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "itinerary_planner",
+              "<speaker>"
+            ],
+            "kinds": [
+              "order"
+            ],
+            "sessions": [
+              "2409959668c0edc1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          }
+        ],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    }
+  }
+}

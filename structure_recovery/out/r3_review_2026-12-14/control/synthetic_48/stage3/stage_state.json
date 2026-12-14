@@ -1,0 +1,35 @@
+{
+  "amount": null,
+  "block": 4,
+  "blocked_before_send": [],
+  "cumulative": 48,
+  "files": {
+    "dispatches.jsonl": "8f30ecf90f272fb247289b8f05d66aba0f4ebfbd7dd4f1eaa017eda302c19de0",
+    "plan.json": "4fb282d86f53d4a82ed7d1b36fd015b986f3c7fc981f0137acf4811b557421b0",
+    "requests.jsonl": "d447a8b163d7d11babb69125432f3fb1b573149d092739e010d51403e48bce3e",
+    "sessions.json": "f2708835df43814d7ff181949a40661982f948639085c94091b858b1a11c4ff8",
+    "sink_inputs.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  "previous_sha256": "e2f725ad6feef448207bf57e2c610dc42857cc093f8364253d75584c9ad0e007",
+  "retry_attempts": 1,
+  "sent": 12,
+  "stage": 3,
+  "stage_cap": 12,
+  "stage_sent": 12,
+  "status": "awaiting_review",
+  "synthetic": true,
+  "tokens": {
+    "completion_tokens": {
+      "missing": 12,
+      "reported": null
+    },
+    "prompt_tokens": {
+      "missing": 12,
+      "reported": null
+    },
+    "total_tokens": {
+      "missing": 0,
+      "reported": 0
+    }
+  }
+}

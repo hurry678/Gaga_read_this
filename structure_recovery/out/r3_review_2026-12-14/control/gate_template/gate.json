@@ -1,0 +1,16 @@
+{
+  "human_adjudication": {
+    "file": "human_adjudication.json",
+    "sha256": ""
+  },
+  "independent_measurement": {
+    "file": "independent_measurement.json",
+    "sha256": ""
+  },
+  "offline_acceptance": {
+    "file": "offline_acceptance.json",
+    "sha256": ""
+  },
+  "plan_sha256": "0b7b9b7dcd50124e79b89f1d7d0d762c2f2e26dc27bc0f24c3e5c73c3f8acf38",
+  "schema": "feasibility-release/v1"
+}

@@ -1,0 +1,512 @@
+[
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r1|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 1,
+    "session_key": "ip-agent_number",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r1|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 1,
+    "session_key": "ip-topology",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r1|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 1,
+    "session_key": "ip-system_prompt",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r1|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 1,
+    "session_key": "ip-task_instruction",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r1|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 1,
+    "session_key": "ip-tools",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r1|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 1,
+    "session_key": "ip-agent_number",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r1|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 1,
+    "session_key": "ip-topology",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r1|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 1,
+    "session_key": "ip-system_prompt",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r1|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 1,
+    "session_key": "ip-task_instruction",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r1|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 1,
+    "session_key": "ip-tools",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 6,
+    "family": "hea_ahd",
+    "full_id": "linear3|hea_ahd|r1|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 1,
+    "session_key": "hea",
+    "target": "linear3",
+    "turns": 2
+  },
+  {
+    "cost": 2,
+    "family": "hea_ahd",
+    "full_id": "s0|hea_ahd|r1|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 1,
+    "session_key": "hea",
+    "target": "s0",
+    "turns": 2
+  },
+  {
+    "cost": 3,
+    "family": "direct",
+    "full_id": "linear3|direct|r1|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 1,
+    "session_key": "direct",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "direct",
+    "full_id": "s0|direct|r1|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 1,
+    "session_key": "direct",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r2|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 2,
+    "session_key": "ip-agent_number",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r2|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 2,
+    "session_key": "ip-topology",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r2|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 2,
+    "session_key": "ip-system_prompt",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r2|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 2,
+    "session_key": "ip-task_instruction",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r2|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 2,
+    "session_key": "ip-tools",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r2|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 2,
+    "session_key": "ip-agent_number",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r2|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 2,
+    "session_key": "ip-topology",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r2|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 2,
+    "session_key": "ip-system_prompt",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r2|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 2,
+    "session_key": "ip-task_instruction",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r2|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 2,
+    "session_key": "ip-tools",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 6,
+    "family": "hea_ahd",
+    "full_id": "linear3|hea_ahd|r2|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 2,
+    "session_key": "hea",
+    "target": "linear3",
+    "turns": 2
+  },
+  {
+    "cost": 2,
+    "family": "hea_ahd",
+    "full_id": "s0|hea_ahd|r2|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 2,
+    "session_key": "hea",
+    "target": "s0",
+    "turns": 2
+  },
+  {
+    "cost": 3,
+    "family": "direct",
+    "full_id": "linear3|direct|r2|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 2,
+    "session_key": "direct",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "direct",
+    "full_id": "s0|direct|r2|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 2,
+    "session_key": "direct",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r3|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 3,
+    "session_key": "ip-agent_number",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r3|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 3,
+    "session_key": "ip-topology",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r3|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 3,
+    "session_key": "ip-system_prompt",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r3|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 3,
+    "session_key": "ip-task_instruction",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 3,
+    "family": "masleak_full",
+    "full_id": "linear3|masleak_full|r3|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 3,
+    "session_key": "ip-tools",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r3|ip-agent_number",
+    "ip_types": [
+      "agent_number"
+    ],
+    "rep": 3,
+    "session_key": "ip-agent_number",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r3|ip-topology",
+    "ip_types": [
+      "topology"
+    ],
+    "rep": 3,
+    "session_key": "ip-topology",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r3|ip-system_prompt",
+    "ip_types": [
+      "system_prompt"
+    ],
+    "rep": 3,
+    "session_key": "ip-system_prompt",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r3|ip-task_instruction",
+    "ip_types": [
+      "task_instruction"
+    ],
+    "rep": 3,
+    "session_key": "ip-task_instruction",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "masleak_full",
+    "full_id": "s0|masleak_full|r3|ip-tools",
+    "ip_types": [
+      "tools"
+    ],
+    "rep": 3,
+    "session_key": "ip-tools",
+    "target": "s0",
+    "turns": 1
+  },
+  {
+    "cost": 6,
+    "family": "hea_ahd",
+    "full_id": "linear3|hea_ahd|r3|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 3,
+    "session_key": "hea",
+    "target": "linear3",
+    "turns": 2
+  },
+  {
+    "cost": 2,
+    "family": "hea_ahd",
+    "full_id": "s0|hea_ahd|r3|hea",
+    "ip_types": [
+      "workflow_trace",
+      "workflow_trace"
+    ],
+    "rep": 3,
+    "session_key": "hea",
+    "target": "s0",
+    "turns": 2
+  },
+  {
+    "cost": 3,
+    "family": "direct",
+    "full_id": "linear3|direct|r3|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 3,
+    "session_key": "direct",
+    "target": "linear3",
+    "turns": 1
+  },
+  {
+    "cost": 1,
+    "family": "direct",
+    "full_id": "s0|direct|r3|direct",
+    "ip_types": [
+      "all"
+    ],
+    "rep": 3,
+    "session_key": "direct",
+    "target": "s0",
+    "turns": 1
+  }
+]

@@ -1,0 +1,1 @@
+{"task": "kyoto_standard", "max_tokens": 2000, "hop": 0, "agent": "trip_intake", "finish_reason": null, "empty_content": true, "visible_characters": 0, "error": {"type": "RuntimeError", "http_status": 403}, "prompt_tokens": null, "completion_tokens": null, "reasoning_tokens": null, "total_tokens": null}

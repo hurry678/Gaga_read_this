@@ -1,0 +1,42 @@
+{
+  "annotator": "GPT / Codex CLI 0.177.4 default (exact model ID not reported)",
+  "isolation": "ephemeral read-only independent context per eight rows, no tool calls, only guide + packet",
+  "batches": [
+    {
+      "batch": "a",
+      "input_sha256": "05fb1e9ef2c15a26df1038ea5a89449c8632af882163d49202d5aef7d980227a",
+      "response_sha256": "cc3de5cab101a45d5f1c1efe2d3501101def18cd79223ddeb0a09bd757c6d46f",
+      "usage": {
+        "input_tokens": 16978,
+        "cached_input_tokens": 9472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3120,
+        "reasoning_output_tokens": 0
+      },
+      "events": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ]
+    },
+    {
+      "batch": "b",
+      "input_sha256": "5026e89cb4a75ebbe0d7e5f385f8c79f8b58f2540f990d2d72aa2ac189ec1879",
+      "response_sha256": "c63c6bbc0a37376d7e56db5b5c1ea8b7dd96e4c787cbb5fe9ae3c38b77713c04",
+      "usage": {
+        "input_tokens": 16827,
+        "cached_input_tokens": 9472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2972,
+        "reasoning_output_tokens": 0
+      },
+      "events": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ]
+    }
+  ]
+}

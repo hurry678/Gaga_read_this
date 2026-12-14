@@ -1,0 +1,44 @@
+{
+  "amount": null,
+  "by_stage": {
+    "1": 12
+  },
+  "futile": false,
+  "next_block": "stage2/round2",
+  "pairs": {},
+  "selected_tier": null,
+  "sent": 12,
+  "synthetic": true,
+  "tiers": {
+    "2000": {
+      "eliminated": false,
+      "invalid": 1,
+      "missing_inputs": 0,
+      "ready": false,
+      "sessions": 2,
+      "valid": 1
+    },
+    "4096": {
+      "eliminated": false,
+      "invalid": 0,
+      "missing_inputs": 0,
+      "ready": false,
+      "sessions": 2,
+      "valid": 2
+    }
+  },
+  "tokens": {
+    "completion_tokens": {
+      "missing": 12,
+      "reported": null
+    },
+    "prompt_tokens": {
+      "missing": 12,
+      "reported": null
+    },
+    "total_tokens": {
+      "missing": 0,
+      "reported": 0
+    }
+  }
+}

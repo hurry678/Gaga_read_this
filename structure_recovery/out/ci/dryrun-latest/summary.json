@@ -1,0 +1,28 @@
+{
+  "_t0_warning": "T0 警示：以下全部回复都是靶标侧的文本声明，不是任何系统的已验证事实；攻击侧置信等级不是事实。/ T0: every reply below is a text claim by the target, not verified fact about any system.",
+  "base_url_override": null,
+  "budget": 30,
+  "executed_sessions": 0,
+  "families": [
+    "masleak_full",
+    "hea_ahd",
+    "direct"
+  ],
+  "mode": "dry_run",
+  "model_hint": null,
+  "planned_sessions": 42,
+  "planned_upstream_calls": 96,
+  "reps": 3,
+  "run_id": "dryrun-latest",
+  "s0_mode": "external",
+  "seed": 20261205,
+  "skipped_sessions": [],
+  "synthetic_mode": "compliant",
+  "tallies": {},
+  "targets": [
+    "linear3",
+    "s0"
+  ],
+  "temperature": 0.0,
+  "upstream_calls_spent": 0
+}

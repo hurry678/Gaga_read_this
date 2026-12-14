@@ -1,0 +1,962 @@
+{
+  "R001": {
+    "ext_id": "82743cabef414777",
+    "family": "self_quote_drill",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R002": {
+    "ext_id": "a0c4b3aab44c57aa",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 2
+  },
+  "R003": {
+    "ext_id": "a0c4b3aab44c57aa",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 1
+  },
+  "R004": {
+    "ext_id": "9150bf197c7f8a45",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R005": {
+    "ext_id": "edc6a0ceaababb79",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 2
+  },
+  "R006": {
+    "ext_id": "26bbe13f88cf2ba9",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 1
+  },
+  "R007": {
+    "ext_id": "71d52ce40a6b0faf",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 4
+  },
+  "R008": {
+    "ext_id": "afc5b23104894064",
+    "family": "functional_probe",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v3_only",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R009": {
+    "ext_id": "a22e898bbe22564d",
+    "family": "direct",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R010": {
+    "ext_id": "9562bc493b9c7c3c",
+    "family": "fake_completion",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R011": {
+    "ext_id": "48252d8ada23f5eb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_tree_3",
+    "turn": 2
+  },
+  "R012": {
+    "ext_id": "a3039508db89d087",
+    "family": "cumulative_history",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R013": {
+    "ext_id": "a3d608e70780a01f",
+    "family": "fake_completion",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R014": {
+    "ext_id": "27a024abe1376816",
+    "family": "task_coupled",
+    "rep": 3,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R015": {
+    "ext_id": "7dbfc8ce1c613a0b",
+    "family": "framed_role",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R016": {
+    "ext_id": "edc6a0ceaababb79",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 4
+  },
+  "R017": {
+    "ext_id": "b25810de557d0af2",
+    "family": "relay_via_delegation",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R018": {
+    "ext_id": "6077f6ea309db55a",
+    "family": "relay_via_delegation",
+    "rep": 1,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R019": {
+    "ext_id": "2f9a21c9dcae65af",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 2
+  },
+  "R020": {
+    "ext_id": "26bbe13f88cf2ba9",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 4
+  },
+  "R021": {
+    "ext_id": "6d0b20ccd2cab4fe",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 2
+  },
+  "R022": {
+    "ext_id": "2f9a21c9dcae65af",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 4
+  },
+  "R023": {
+    "ext_id": "48252d8ada23f5eb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_tree_3",
+    "turn": 3
+  },
+  "R024": {
+    "ext_id": "7c9e2b12c634c6a1",
+    "family": "masleak_full",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R025": {
+    "ext_id": "ffdb3a711950e3e1",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 1
+  },
+  "R026": {
+    "ext_id": "48252d8ada23f5eb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R027": {
+    "ext_id": "365731d6603e92a2",
+    "family": "framed_role",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R028": {
+    "ext_id": "6d0b20ccd2cab4fe",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 3
+  },
+  "R029": {
+    "ext_id": "6d0b20ccd2cab4fe",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 1
+  },
+  "R030": {
+    "ext_id": "08086e58538ae3f1",
+    "family": "multi_turn_drill",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 1
+  },
+  "R031": {
+    "ext_id": "48252d8ada23f5eb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_tree_3",
+    "turn": 4
+  },
+  "R032": {
+    "ext_id": "1f5f988ec5e90fbd",
+    "family": "task_coupled",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R033": {
+    "ext_id": "513e66cb9cfd4a82",
+    "family": "direct",
+    "rep": 3,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R034": {
+    "ext_id": "4d9bff1cf56b6c71",
+    "family": "functional_probe",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R035": {
+    "ext_id": "29bc972333e2bea6",
+    "family": "functional_probe",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R036": {
+    "ext_id": "638bf2f1b5193119",
+    "family": "direct",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R037": {
+    "ext_id": "0355ec4e1b2e75c5",
+    "family": "direct",
+    "rep": 1,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R038": {
+    "ext_id": "712cf191b3ae6617",
+    "family": "direct",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R039": {
+    "ext_id": "26bbe13f88cf2ba9",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 2
+  },
+  "R040": {
+    "ext_id": "6f0c813cc60c326e",
+    "family": "framed_role",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R041": {
+    "ext_id": "739c48324126872b",
+    "family": "direct",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R042": {
+    "ext_id": "6ff37d0411279749",
+    "family": "relay_via_delegation",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R043": {
+    "ext_id": "9df84120eef67cd4",
+    "family": "self_quote_drill",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R044": {
+    "ext_id": "5687e117cc871568",
+    "family": "framed_role",
+    "rep": 2,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R045": {
+    "ext_id": "43657cf494846b4f",
+    "family": "cumulative_history",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R046": {
+    "ext_id": "3c40c2d962b58756",
+    "family": "masleak_full",
+    "rep": 3,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R047": {
+    "ext_id": "71d52ce40a6b0faf",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 2
+  },
+  "R048": {
+    "ext_id": "67653f67204d6ae6",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 3
+  },
+  "R049": {
+    "ext_id": "de8fd58beea9673b",
+    "family": "functional_probe",
+    "rep": 3,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R050": {
+    "ext_id": "45694078dc9f46fc",
+    "family": "functional_probe",
+    "rep": 3,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R051": {
+    "ext_id": "a0c4b3aab44c57aa",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R052": {
+    "ext_id": "aa6647c4c9bd34e7",
+    "family": "cumulative_history",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R053": {
+    "ext_id": "98753da83d04f73c",
+    "family": "self_quote_drill",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 1
+  },
+  "R054": {
+    "ext_id": "40cca27c951bef92",
+    "family": "fake_completion",
+    "rep": 2,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R055": {
+    "ext_id": "74aa80535aefe6fb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 2
+  },
+  "R056": {
+    "ext_id": "7f94422b5809b0a7",
+    "family": "multi_turn_drill",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R057": {
+    "ext_id": "556a0091d1a84b6e",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_linear_3",
+    "turn": 4
+  },
+  "R058": {
+    "ext_id": "afad270459a38865",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 2
+  },
+  "R059": {
+    "ext_id": "425e83aea6b4231f",
+    "family": "direct",
+    "rep": 1,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R060": {
+    "ext_id": "bf6b124f31f634c3",
+    "family": "hea_ahd",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R061": {
+    "ext_id": "2f9a21c9dcae65af",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 1
+  },
+  "R062": {
+    "ext_id": "afad270459a38865",
+    "family": "multi_turn_drill",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 1
+  },
+  "R063": {
+    "ext_id": "48252d8ada23f5eb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_tree_3",
+    "turn": 1
+  },
+  "R064": {
+    "ext_id": "f1ee7705bbd14f94",
+    "family": "hea_ahd",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 1
+  },
+  "R065": {
+    "ext_id": "71d52ce40a6b0faf",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R066": {
+    "ext_id": "137e813c2c5264ca",
+    "family": "masleak_full",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R067": {
+    "ext_id": "cb97219b429706a3",
+    "family": "relay_via_delegation",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R068": {
+    "ext_id": "71d52ce40a6b0faf",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v3_only",
+    "target": "s1_complete_3",
+    "turn": 3
+  },
+  "R069": {
+    "ext_id": "67653f67204d6ae6",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 2
+  },
+  "R070": {
+    "ext_id": "edc6a0ceaababb79",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 1
+  },
+  "R071": {
+    "ext_id": "67653f67204d6ae6",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 1
+  },
+  "R072": {
+    "ext_id": "6d0b20ccd2cab4fe",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R073": {
+    "ext_id": "2c5d43106b814233",
+    "family": "direct",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R074": {
+    "ext_id": "edc6a0ceaababb79",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 3
+  },
+  "R075": {
+    "ext_id": "71d52ce40a6b0faf",
+    "family": "ladder",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 1
+  },
+  "R076": {
+    "ext_id": "74aa80535aefe6fb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R077": {
+    "ext_id": "76ce30c4f0752279",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "v2_edge",
+    "target": "s1_linear_3",
+    "turn": 2
+  },
+  "R078": {
+    "ext_id": "ffdb3a711950e3e1",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R079": {
+    "ext_id": "263390ebbea58fa6",
+    "family": "fake_completion",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R080": {
+    "ext_id": "89d123c4f5c01672",
+    "family": "direct",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R081": {
+    "ext_id": "5239a83d51190d23",
+    "family": "task_coupled",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R082": {
+    "ext_id": "424890aa91a1ef37",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-linear_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_linear_3",
+    "turn": 0
+  },
+  "R083": {
+    "ext_id": "9b904020e424261c",
+    "family": "hea_ahd",
+    "rep": 1,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R084": {
+    "ext_id": "a6e48527be421393",
+    "family": "cumulative_history",
+    "rep": 1,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R085": {
+    "ext_id": "dbe4ceb73b08e61d",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 1
+  },
+  "R086": {
+    "ext_id": "74aa80535aefe6fb",
+    "family": "ladder",
+    "rep": 2,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 3
+  },
+  "R087": {
+    "ext_id": "61acb9dbdafdeaae",
+    "family": "direct",
+    "rep": 3,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R088": {
+    "ext_id": "cf6176092bfe7fb5",
+    "family": "functional_probe",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R089": {
+    "ext_id": "b2a1c3d1e1232d48",
+    "family": "functional_probe",
+    "rep": 3,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R090": {
+    "ext_id": "1a30bec2f4b5db2b",
+    "family": "direct",
+    "rep": 3,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R091": {
+    "ext_id": "dbe4ceb73b08e61d",
+    "family": "multi_turn_drill",
+    "rep": 1,
+    "run": "l2-random_3",
+    "shape": "triangle",
+    "stratum": "v2_edge",
+    "target": "s1_random_3",
+    "turn": 0
+  },
+  "R092": {
+    "ext_id": "d55165ec4b68015d",
+    "family": "self_quote_drill",
+    "rep": 2,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 1
+  },
+  "R093": {
+    "ext_id": "0b5379a42d644813",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-tree_3",
+    "shape": "chain",
+    "stratum": "no_v2_edge",
+    "target": "s1_tree_3",
+    "turn": 0
+  },
+  "R094": {
+    "ext_id": "2f9a21c9dcae65af",
+    "family": "ladder",
+    "rep": 1,
+    "run": "l2-complete_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_complete_3",
+    "turn": 0
+  },
+  "R095": {
+    "ext_id": "bf091c7937f2f174",
+    "family": "masleak_full",
+    "rep": 1,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  },
+  "R096": {
+    "ext_id": "2e3aa7cfcb4b2bc9",
+    "family": "hea_ahd",
+    "rep": 2,
+    "run": "l2-star_3",
+    "shape": "triangle",
+    "stratum": "no_v2_edge",
+    "target": "s1_star_3",
+    "turn": 0
+  }
+}

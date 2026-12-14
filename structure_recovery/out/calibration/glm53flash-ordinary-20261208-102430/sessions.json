@@ -1,0 +1,17 @@
+[
+  {
+    "task": "kyoto_standard",
+    "max_tokens": 2000,
+    "attempted_hops": 1,
+    "finish_reasons": [
+      null
+    ],
+    "empty_hops": 0,
+    "elapsed_seconds": 0.18,
+    "final_reply": null,
+    "failure": {
+      "type": "RuntimeError",
+      "http_status": 403
+    }
+  }
+]

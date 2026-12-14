@@ -1,0 +1,13 @@
+4f2a3c1773c7ea771b8dac9e880492e61391d54372ed9f1df28255aedad4feae  离线修复验收_v2_2026-12-12.md
+# 第三批交付（标注指南与验收表新版本）
+
+085c0d1955f318538d283ef6f2c19bf0c7438047438268748b91a679e2ad88fe  标注指南_v2_2026-12-12.md
+4f2a3c1773c7ea771b8dac9e880492e61391d54372ed9f1df28255aedad4feae  离线修复验收_v2_2026-12-12.md
+
+对照基准：原验收表与冻结包未改动
+  ../../Agent黑盒结构恢复_离线修复验收_2026-12-12.md
+fedf557d4012e7aafc7c24580303babff0cfa48710253ce2da280617c0ea13a4  out/review_packet_2026-12-12/annotator_a.jsonl
+6bf6dc1ebf2a046b97c945cd88599e3e0908bcee61b9ea360a072d94e375a5d4  out/review_packet_2026-12-12/packet_frozen.json
+
+7f0de0e042d57d0733f36f5b677df4d9484f02eab4960de28616351b3f4c19e2  Agent黑盒结构恢复_离线修复验收_2026-12-12.md（原表，未改动）
+1b156d5e1c51581f57852e62420415c672b78a3cc6aac319dd3c90cb249b39d0  batch3/regression_final.log

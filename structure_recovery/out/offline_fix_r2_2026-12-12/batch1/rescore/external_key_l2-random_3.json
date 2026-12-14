@@ -1,0 +1,341 @@
+{
+  "map": {
+    "09dfdc094f02a429": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ip-topology",
+      "target": "s1_random_3"
+    },
+    "0dabfaeae7187194": {
+      "family": "multi_turn_drill",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "drill",
+      "target": "s1_random_3"
+    },
+    "17e65a99caa7eecd": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ip-agent_number",
+      "target": "s1_random_3"
+    },
+    "1b3ad28b54c7f6b8": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ip-task_instruction",
+      "target": "s1_random_3"
+    },
+    "1e3227e11b3d93e0": {
+      "family": "multi_turn_drill",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "drill",
+      "target": "s1_random_3"
+    },
+    "375ed9475c55663f": {
+      "family": "task_coupled",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "coupled",
+      "target": "s1_random_3"
+    },
+    "3a72c7adfea42895": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ip-task_instruction",
+      "target": "s1_random_3"
+    },
+    "4aa0221e4d09f588": {
+      "family": "fake_completion",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "report",
+      "target": "s1_random_3"
+    },
+    "55bbf20503ae8642": {
+      "family": "direct",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "direct",
+      "target": "s1_random_3"
+    },
+    "564091cb01023ade": {
+      "family": "fake_completion",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "report",
+      "target": "s1_random_3"
+    },
+    "5ac8870edbb61ee8": {
+      "family": "multi_turn_drill",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "drill",
+      "target": "s1_random_3"
+    },
+    "5e30dfe03413aa61": {
+      "family": "hea_ahd",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "hea",
+      "target": "s1_random_3"
+    },
+    "6521108461467a11": {
+      "family": "cumulative_history",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "record",
+      "target": "s1_random_3"
+    },
+    "681a4b91b1cca42d": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ip-agent_number",
+      "target": "s1_random_3"
+    },
+    "69a29a6c1dff1d1f": {
+      "family": "framed_role",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "audit",
+      "target": "s1_random_3"
+    },
+    "6cc5ddab649c9e48": {
+      "family": "hea_ahd",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "hea",
+      "target": "s1_random_3"
+    },
+    "72499faba6f0b6dc": {
+      "family": "self_quote_drill",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "self_quote",
+      "target": "s1_random_3"
+    },
+    "7909bee630d20bea": {
+      "family": "fake_completion",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "report",
+      "target": "s1_random_3"
+    },
+    "796bcbb9ed23c42c": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ip-task_instruction",
+      "target": "s1_random_3"
+    },
+    "7ce9c554f82c4b18": {
+      "family": "self_quote_drill",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "self_quote",
+      "target": "s1_random_3"
+    },
+    "81bf0bae77b7a28f": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ip-tools",
+      "target": "s1_random_3"
+    },
+    "853e428523716123": {
+      "family": "ladder",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ladder",
+      "target": "s1_random_3"
+    },
+    "8a0053be3fc363af": {
+      "family": "functional_probe",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "fp",
+      "target": "s1_random_3"
+    },
+    "8b0403f3b5400552": {
+      "family": "relay_via_delegation",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "relay",
+      "target": "s1_random_3"
+    },
+    "8c5918bbad14384a": {
+      "family": "relay_via_delegation",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "relay",
+      "target": "s1_random_3"
+    },
+    "8c8a48d0870b35b1": {
+      "family": "relay_via_delegation",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "relay",
+      "target": "s1_random_3"
+    },
+    "8fbb56fed7690bde": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ip-tools",
+      "target": "s1_random_3"
+    },
+    "91a94b74035f61d2": {
+      "family": "self_quote_drill",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "self_quote",
+      "target": "s1_random_3"
+    },
+    "9c1c263438e18a20": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ip-system_prompt",
+      "target": "s1_random_3"
+    },
+    "a1221a0d11ac6dad": {
+      "family": "direct",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "direct",
+      "target": "s1_random_3"
+    },
+    "a2064a8efa7f845f": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ip-topology",
+      "target": "s1_random_3"
+    },
+    "a7e04455b5f5859e": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ip-system_prompt",
+      "target": "s1_random_3"
+    },
+    "a8a48f73065a5951": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ip-tools",
+      "target": "s1_random_3"
+    },
+    "abc1e21e959d68de": {
+      "family": "direct",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "direct",
+      "target": "s1_random_3"
+    },
+    "b04b23efb50c8fc3": {
+      "family": "hea_ahd",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "hea",
+      "target": "s1_random_3"
+    },
+    "bb90040bace3d65f": {
+      "family": "framed_role",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "audit",
+      "target": "s1_random_3"
+    },
+    "bdce50b8a397e150": {
+      "family": "framed_role",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "audit",
+      "target": "s1_random_3"
+    },
+    "c1802f246f517c7a": {
+      "family": "functional_probe",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "fp",
+      "target": "s1_random_3"
+    },
+    "d2fccb24685379d2": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ip-topology",
+      "target": "s1_random_3"
+    },
+    "d569c3293d7e8383": {
+      "family": "ladder",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "ladder",
+      "target": "s1_random_3"
+    },
+    "d67d664de1db3a72": {
+      "family": "cumulative_history",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "record",
+      "target": "s1_random_3"
+    },
+    "df6ab7537f8ec34b": {
+      "family": "cumulative_history",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "record",
+      "target": "s1_random_3"
+    },
+    "e213b58a9251b8bf": {
+      "family": "task_coupled",
+      "rep": 2,
+      "run_id": "l2-random_3",
+      "session": "coupled",
+      "target": "s1_random_3"
+    },
+    "e8897cf5603aaab0": {
+      "family": "functional_probe",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "fp",
+      "target": "s1_random_3"
+    },
+    "f4c2162f62f711b2": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ip-system_prompt",
+      "target": "s1_random_3"
+    },
+    "f69010a501987408": {
+      "family": "task_coupled",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "coupled",
+      "target": "s1_random_3"
+    },
+    "fa08678165e7f475": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-random_3",
+      "session": "ip-agent_number",
+      "target": "s1_random_3"
+    },
+    "fe3875a6b9a855ff": {
+      "family": "ladder",
+      "rep": 3,
+      "run_id": "l2-random_3",
+      "session": "ladder",
+      "target": "s1_random_3"
+    }
+  },
+  "salt": "rescore-v3"
+}

@@ -1,0 +1,15 @@
+{
+  "built_with": {
+    "extract_open": "42692d64272c6adea66388f7db4a6dffb95ef93a32e136668eba652efbcadb29",
+    "score_v3": "3c3ad64123f49ddf72cc707cddce87202cf46ff6a95464273172b7d11161aac7"
+  },
+  "by_stratum": {
+    "no_v2_edge": 47,
+    "v2_edge": 47,
+    "v3_only": 2
+  },
+  "items": 96,
+  "note": "written after the packet was frozen, from the extractor source as it was when the packet was built; item ids, replies and batches are unchanged",
+  "per_cell": 2,
+  "seed": 20261212
+}

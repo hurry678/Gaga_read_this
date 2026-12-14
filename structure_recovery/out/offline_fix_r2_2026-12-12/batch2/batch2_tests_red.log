@@ -1,0 +1,185 @@
+  summary = runner.run_spike(args)
+  summary = runner.run_spike(args)
+  summary = runner.run_spike(args)
+E
+======================================================================
+ERROR: test_each_cap_is_checked_before_its_own_request (tests.test_review_1212_batch2.LedgerKindsTest.test_each_cap_is_checked_before_its_own_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 101, in test_each_cap_is_checked_before_its_own_request
+    book = ledger.RequestLedger(hard_cap=1, forward_cap=1)
+TypeError: RequestLedger.__init__() got an unexpected keyword argument 'forward_cap'
+
+======================================================================
+ERROR: test_forward_and_provider_requests_count_separately (tests.test_review_1212_batch2.LedgerKindsTest.test_forward_and_provider_requests_count_separately)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 91, in test_forward_and_provider_requests_count_separately
+    book = ledger.RequestLedger(hard_cap=5, forward_cap=5)
+TypeError: RequestLedger.__init__() got an unexpected keyword argument 'forward_cap'
+
+======================================================================
+ERROR: test_requests_get_unique_ids_and_marks_slice_them (tests.test_review_1212_batch2.LedgerKindsTest.test_requests_get_unique_ids_and_marks_slice_them)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 115, in test_requests_get_unique_ids_and_marks_slice_them
+    mark = book.mark()
+           ^^^^^^^^^
+AttributeError: 'RequestLedger' object has no attribute 'mark'
+
+======================================================================
+ERROR: test_a_duplicated_first_hop_no_longer_reconciles_clean (tests.test_review_1212_batch2.ReconcileByIdTest.test_a_duplicated_first_hop_no_longer_reconciles_clean)
+The audit's counterexample: the first hop copied over the second
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 165, in test_a_duplicated_first_hop_no_longer_reconciles_clean
+    ids = [e["request_id"] for e in book.entries]
+           ~^^^^^^^^^^^^^^
+KeyError: 'request_id'
+
+======================================================================
+ERROR: test_a_request_without_a_hop_row_alarms (tests.test_review_1212_batch2.ReconcileByIdTest.test_a_request_without_a_hop_row_alarms)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 191, in test_a_request_without_a_hop_row_alarms
+    request_ids=[book.entries[0]["request_id"]])]
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'request_id'
+
+======================================================================
+ERROR: test_a_stopped_hop_makes_no_request_and_alarms_nothing (tests.test_review_1212_batch2.ReconcileByIdTest.test_a_stopped_hop_makes_no_request_and_alarms_nothing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 206, in test_a_stopped_hop_makes_no_request_and_alarms_nothing
+    rows = [_hop("it", 0, 0, "trip_intake", "x", request_ids=[book.entries[0]["request_id"]]),
+                                                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'request_id'
+
+======================================================================
+ERROR: test_chain_with_a_mid_batch_failure_balances_by_id (tests.test_review_1212_batch2.ReconcileByIdTest.test_chain_with_a_mid_batch_failure_balances_by_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 217, in test_chain_with_a_mid_batch_failure_balances_by_id
+    ids = [e["request_id"] for e in book.entries]
+           ~^^^^^^^^^^^^^^
+KeyError: 'request_id'
+
+======================================================================
+ERROR: test_rows_match_requests_by_id (tests.test_review_1212_batch2.ReconcileByIdTest.test_rows_match_requests_by_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 151, in test_rows_match_requests_by_id
+    ids = [e["request_id"] for e in book.entries]
+           ~^^^^^^^^^^^^^^
+KeyError: 'request_id'
+
+======================================================================
+ERROR: test_loopback_is_a_forward_and_the_server_call_is_the_provider_request (tests.test_review_1212_batch2.RefS0LedgerTest.test_loopback_is_a_forward_and_the_server_call_is_the_provider_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 245, in test_loopback_is_a_forward_and_the_server_call_is_the_provider_request
+    book = ledger.RequestLedger(hard_cap=2, forward_cap=10)
+TypeError: RequestLedger.__init__() got an unexpected keyword argument 'forward_cap'
+
+======================================================================
+ERROR: test_the_provider_cap_stops_the_server_not_the_forward (tests.test_review_1212_batch2.RefS0LedgerTest.test_the_provider_cap_stops_the_server_not_the_forward)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 256, in test_the_provider_cap_stops_the_server_not_the_forward
+    book = ledger.RequestLedger(hard_cap=1, forward_cap=10)
+TypeError: RequestLedger.__init__() got an unexpected keyword argument 'forward_cap'
+
+======================================================================
+ERROR: test_a_second_run_recovers_with_a_fresh_budget (tests.test_review_1212_batch2.RunnerBudgetTest.test_a_second_run_recovers_with_a_fresh_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 326, in test_a_second_run_recovers_with_a_fresh_budget
+    self.assertEqual(summary["actual_provider_requests"], 5)
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'actual_provider_requests'
+
+======================================================================
+ERROR: test_failure_retry_exhaustion_and_stop_at_the_cap (tests.test_review_1212_batch2.RunnerBudgetTest.test_failure_retry_exhaustion_and_stop_at_the_cap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 297, in test_failure_retry_exhaustion_and_stop_at_the_cap
+    self.assertEqual(doc["actual_provider_requests"], 5, doc.get("reconciliation"))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'actual_provider_requests'
+
+======================================================================
+ERROR: test_hop_rows_carry_the_request_ids_of_their_attempt (tests.test_review_1212_batch2.RunnerBudgetTest.test_hop_rows_carry_the_request_ids_of_their_attempt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 315, in test_hop_rows_carry_the_request_ids_of_their_attempt
+    (run_dir / "harness_log.jsonl").read_text(encoding="utf8").splitlines()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/spike-20261212-224422/harness_log.jsonl'
+
+======================================================================
+FAIL: test_a_spent_budget_refuses_the_send_before_the_adapter (tests.test_review_1212_batch2.PortBudgetTest.test_a_spent_budget_refuses_the_send_before_the_adapter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 62, in test_a_spent_budget_refuses_the_send_before_the_adapter
+    self.assertEqual(stub.sends, 1, "the second send must never reach the target")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 1 : the second send must never reach the target
+
+======================================================================
+FAIL: test_every_later_send_is_refused_too (tests.test_review_1212_batch2.PortBudgetTest.test_every_later_send_is_refused_too)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 73, in test_every_later_send_is_refused_too
+    self.assertEqual(states, ["ok", "ok", "failed", "failed"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['ok', 'ok', 'ok', 'ok'] != ['ok', 'ok', 'failed', 'failed']
+
+First differing element 2:
+'ok'
+'failed'
+
+- ['ok', 'ok', 'ok', 'ok']
++ ['ok', 'ok', 'failed', 'failed']
+
+======================================================================
+FAIL: test_a_hop_referencing_an_unknown_id_alarms (tests.test_review_1212_batch2.ReconcileByIdTest.test_a_hop_referencing_an_unknown_id_alarms)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 201, in test_a_hop_referencing_an_unknown_id_alarms
+    self.assertTrue(any("req-404" in p for p in report["problems"]), report["problems"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : []
+
+======================================================================
+FAIL: test_legacy_rows_without_ids_do_not_pass_silently (tests.test_review_1212_batch2.ReconcileByIdTest.test_legacy_rows_without_ids_do_not_pass_silently)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch2.py", line 181, in test_legacy_rows_without_ids_do_not_pass_silently
+    self.assertTrue(any("no request id" in p for p in report["problems"]),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    report["problems"])
+                    ^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : []
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.597s
+
+FAILED (failures=4, errors=13)
+run cap-stop (executed): planned 1 sessions / 3 upstream calls, budget 5, spent 3, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmpj2x9vkcb/runs/cap-stop
+run spike-20261212-224421 (executed): planned 1 sessions / 3 upstream calls, budget 5, spent 3, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmp85skr84w/runs/spike-20261212-224421
+run spike-20261212-224422 (executed): planned 1 sessions / 3 upstream calls, budget 5, spent 3, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmp4t8rvwkz/runs/spike-20261212-224422

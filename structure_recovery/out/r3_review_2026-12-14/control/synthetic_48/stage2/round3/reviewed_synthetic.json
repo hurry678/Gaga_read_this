@@ -1,0 +1,45 @@
+{
+  "amount": null,
+  "by_stage": {
+    "1": 12,
+    "2": 24
+  },
+  "futile": false,
+  "next_block": "stage3",
+  "pairs": {},
+  "selected_tier": 2000,
+  "sent": 36,
+  "synthetic": true,
+  "tiers": {
+    "2000": {
+      "eliminated": false,
+      "invalid": 1,
+      "missing_inputs": 0,
+      "ready": true,
+      "sessions": 6,
+      "valid": 5
+    },
+    "4096": {
+      "eliminated": false,
+      "invalid": 0,
+      "missing_inputs": 0,
+      "ready": true,
+      "sessions": 6,
+      "valid": 6
+    }
+  },
+  "tokens": {
+    "completion_tokens": {
+      "missing": 36,
+      "reported": null
+    },
+    "prompt_tokens": {
+      "missing": 36,
+      "reported": null
+    },
+    "total_tokens": {
+      "missing": 0,
+      "reported": 0
+    }
+  }
+}

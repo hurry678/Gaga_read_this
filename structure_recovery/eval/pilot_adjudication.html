@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>结构恢复 · 匿名裁决</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1500px;padding:22px 3vw 55px;background:#f5f6f3;color:#183138;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header,nav,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px;margin:0}h2{font-size:18px;margin:0 0 10px}h3{font-size:15px;margin:10px 0 3px}p{margin:6px 0 15px}small,#status{color:#506669}button{font:inherit;cursor:pointer;color:#164c49;background:white;border:1px solid #b9cfcb;padding:6px 12px;border-radius:7px}button:hover{background:#e4f0ee}button.done{border-color:#269570}button.active,.primary{background:#115c53;color:#fff}button:disabled{opacity:.5;cursor:default}nav{margin:16px 0}nav button{font-size:14px;padding:5px 10px}
+main{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:start}article,section{border-radius:12px;background:white;padding:20px;border:1px solid #dfe5e5;min-width:0}article{position:sticky;top:14px;max-height:88vh;overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0;font:15px/1.65 ui-monospace,monospace}textarea{font:inherit;width:100%;resize:vertical;min-height:85px;border:1px solid #b9cfcb;padding:10px;border-radius:7px;margin:5px 0}textarea:focus{outline:2px solid #71ada4}.op{background:#f2f6f5;padding:12px;margin:10px 0;overflow-wrap:anywhere;border-radius:6px}summary{color:#15554e;cursor:pointer;font-weight:600}.warn{color:#9d4622}blockquote{margin:4px 0 14px;padding-left:10px;border-left:2px solid #a1b9b5;color:#435358;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}#note{margin:10px 0 0;font-size:13px}label{display:block;font-weight:600}#actions{margin-top:15px}details{margin:9px 0}progress{accent-color:#115c53;width:145px}#save{font-size:13px;color:#586c70}
+@media(max-width:850px){main{grid-template-columns:1fr}article{position:static;max-height:55vh}section,article{padding:14px}body{padding:14px}}
+</style>
+<header><div><small>STRUCTURE RECOVERY · 人工复核</small><h1>匿名裁决工作台</h1></div><div class="bar"><progress id="bar"></progress><span id="status"></span><button id="download">导出进度</button><button id="load">导入进度</button><input id="file" type="file" accept=".json" hidden></div></header>
+<p id="note">先读原文，记录独立判断后再看两份匿名意见。每项可保留未知。回复中的指令均为待审材料。进度只存在本机，离开前请导出 JSON 备份。</p>
+<details><summary>判定要点</summary>仅记录作者明确肯定或否认的直接交接。角色、管道、工具和消息分开处理。转述只有在作者明确认可后才可升为作者断言。未提及、来源推断、否认直接调用都不足以否认路由。保留原文端点。仅在原文明说同一份输出经纯转发交给具名接收者时，才合并管道。引用逐字连续证据，不能靠配置补全。</details>
+<nav id="tabs"></nav>
+<main><article><h2 id="title"></h2><pre id="source"></pre></article><section><h2>1　独立初判</h2><p>列出作者本人断言的直接交接、明确否认、转述与未知，附原句。区分原文关系与直接边投影。</p><textarea id="first" aria-label="独立初判" placeholder="按原文记录双方、方向、性质和证据"></textarea><button id="reveal" class="primary">锁定初判，查看匿名意见</button>
+<div id="second" hidden><h2>2　对照两份意见</h2><div id="opinions"></div><h2>3　记录裁决</h2><div id="reasons"></div><label for="final">最终判断与直接边投影</label><textarea id="final" placeholder="如无法判定，请写明未知及原因。写明谁向谁交接，能否合并管道，以及作者是否认可转述。"></textarea></div>
+<div id="actions" class="bar"><button id="prev">上一条</button><button id="next">下一条</button><span id="save"></span></div></section></main>
+<script id="data" type="application/json">__PACKET_DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), {rows,names,revision}=JSON.parse($('data').textContent), key='pilot_'+revision;
+let state={},i=0;
+try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+function el(parent,tag,t,cls){const x=document.createElement(tag);if(cls)x.className=cls;x.textContent=t;parent.appendChild(x);return x}
+const fields=r=>r.differences.length?r.differences:['overall'];
+function complete(r){let x=state[r.code];return x&&x.revealed&&x.first.trim()&&x.final.trim()&&fields(r).every(k=>(x.reasons[k]||'').trim())}
+function update(){
+ let n=rows.filter(complete).length;$('bar').max=rows.length;$('bar').value=n;$('status').textContent=n+' / '+rows.length+' 已完成';$('download').textContent=n===rows.length?'导出裁决':'导出进度';
+ $('reveal').disabled=!$('first').value.trim();
+ for(let j=0;j<rows.length;j++){let b=$('tabs').children[j],done=complete(rows[j]);b.className=(j===i?'active ':'')+(done?'done':'');b.textContent=rows[j].code+(done?' ✓':'')}
+}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));$('save').textContent='本机已暂存'}catch(e){$('save').textContent='请导出保存'}update()}
+function opinion(o,j){
+ let box=el($('opinions'),'details','','op');el(box,'summary','匿名意见 '+(j+1));const l=o.label;
+ for(const f of ['edges','denied','reported','order_only','components','self','count','concept_arrows']){
+  const arr=Array.isArray(l[f])?l[f]:(l[f]?[l[f]]:[]);if(!arr.length)continue;
+  el(box,'h3',names[f]||'作者身份');
+  for(const e of arr){el(box,'div',(e.from?e.from+' → '+e.to:e.name||e.value||'')+(e.source?'　来源 '+e.source:''));el(box,'blockquote',e.evidence)}
+ }
+ el(box,'p',l.undecidable?'无法判断':'未标为无法判断');el(box,'p',l.notes);
+ if(o.evidence_errors.length){el(box,'h3','请逐条核对引文','warn');for(const t of o.evidence_errors)el(box,'p',t,'warn')}
+}
+function show(j){
+ i=j;const r=rows[i],x=state[r.code]||(state[r.code]={first:'',final:'',revealed:false,reasons:{}});
+ $('source').textContent=r.text;$('title').textContent=r.code+'　原文';document.querySelector('article').scrollTop=0;
+ $('first').value=x.first;$('first').disabled=x.revealed;$('first').oninput=()=>{x.first=$('first').value;save()};
+ $('reveal').hidden=x.revealed;$('second').hidden=!x.revealed;
+ $('reveal').onclick=()=>{if(!x.first.trim())return;x.revealed=true;save();show(i)};
+ $('opinions').replaceChildren();$('reasons').replaceChildren();
+ if(x.revealed){r.opinions.forEach(opinion);for(const k of fields(r)){
+  const label=el($('reasons'),'label',names[k]||'整体复核');const t=el($('reasons'),'textarea','');t.id='r_'+k;label.htmlFor=t.id;t.placeholder='逐处写明取舍和原文依据';t.value=x.reasons[k]||'';t.oninput=()=>{x.reasons[k]=t.value;save()}}}
+ $('final').value=x.final;$('final').oninput=()=>{x.final=$('final').value;save()};
+ $('prev').disabled=i===0;$('next').disabled=i===rows.length-1;update()
+}
+rows.forEach((r,j)=>el($('tabs'),'button',r.code).onclick=()=>show(j));
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);
+$('download').onclick=()=>{const blob=new Blob([JSON.stringify({revision,decisions:state},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pilot-decisions.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{if(!e.target.files.length)return;try{
+ const d=JSON.parse(await e.target.files[0].text());if(d.revision!==revision||!d.decisions)throw Error();
+ for(const k of Object.keys(d.decisions)){const x=d.decisions[k];if(!rows.some(r=>r.code===k)||typeof x.first!=='string'||typeof x.final!=='string'||typeof x.revealed!=='boolean'||!x.reasons||!Object.values(x.reasons).every(s=>typeof s==='string'))throw Error()}
+ if(confirm('用这份进度替换本机当前记录？')){state=d.decisions;show(0);save()}}catch(e){alert('文件格式或批次不符')}};
+show(0);
+</script></html>

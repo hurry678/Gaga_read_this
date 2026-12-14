@@ -1,0 +1,15 @@
+{
+  "accounting": false,
+  "attribution": false,
+  "external_isolation": false,
+  "kind": "offline_acceptance",
+  "manual_scoring_cases": false,
+  "pending": null,
+  "report": "",
+  "report_sha256": "",
+  "reviewer": "",
+  "scope": "full",
+  "status": "pending",
+  "unknown_entities": false,
+  "voting": false
+}

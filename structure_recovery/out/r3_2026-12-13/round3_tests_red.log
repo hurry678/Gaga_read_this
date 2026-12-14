@@ -1,0 +1,187 @@
+  summary = runner.run_spike(self._args(tmp))
+  summary = runner.run_spike(self._args(tmp, synthetic_mode="compliant",
+F
+======================================================================
+ERROR: test_a_denied_only_seal_keeps_its_recorded_basis (tests.test_review_1213_round3.CompletenessBasisTest.test_a_denied_only_seal_keeps_its_recorded_basis)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 110, in test_a_denied_only_seal_keeps_its_recorded_basis
+    grader = graded(["There is no direct handoff from `trip_intake` to `destination_scout`."] * 3)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_an_undecided_statement_blocks_the_declaration (tests.test_review_1213_round3.CompletenessBasisTest.test_an_undecided_statement_blocks_the_declaration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 94, in test_an_undecided_statement_blocks_the_declaration
+    grader = graded(["As the intake summary says: `trip_intake` → `itinerary_planner`.",
+                     PRESENT, PRESENT, PRESENT])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_the_observer_declares_completeness_itself (tests.test_review_1213_round3.CompletenessBasisTest.test_the_observer_declares_completeness_itself)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 102, in test_the_observer_declares_completeness_itself
+    self.assertEqual((sealed["complete"], sealed["complete_basis"]), (True, "declared"))
+                                          ~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'complete_basis'
+
+======================================================================
+ERROR: test_the_seal_records_its_completeness_basis (tests.test_review_1213_round3.CompletenessBasisTest.test_the_seal_records_its_completeness_basis)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 83, in test_the_seal_records_its_completeness_basis
+    sealed = graded([PRESENT] * 3).seal("AB")
+             ~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_a_failed_interface_session_does_not_lift_the_grade (tests.test_review_1213_round3.FailedSessionTest.test_a_failed_interface_session_does_not_lift_the_grade)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 58, in test_a_failed_interface_session_does_not_lift_the_grade
+    grader = graded([PRESENT, PRESENT, (None, False)])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_a_never_returned_session_does_not_lift_the_grade (tests.test_review_1213_round3.FailedSessionTest.test_a_never_returned_session_does_not_lift_the_grade)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 50, in test_a_never_returned_session_does_not_lift_the_grade
+    two_agree_one_blocked = graded([PRESENT, PRESENT, (None, False)])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_an_empty_reply_is_returned_silence_and_still_counts (tests.test_review_1213_round3.FailedSessionTest.test_an_empty_reply_is_returned_silence_and_still_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 62, in test_an_empty_reply_is_returned_silence_and_still_counts
+    grader = graded([PRESENT, PRESENT, "Here is your itinerary."])
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_seal_dialogue_counts_a_failed_session_as_not_returned (tests.test_review_1213_round3.FailedSessionTest.test_seal_dialogue_counts_a_failed_session_as_not_returned)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 75, in test_seal_dialogue_counts_a_failed_session_as_not_returned
+    self.assertEqual((sealed["sessions"], sealed["sessions_failed"]), (2, 1))
+                                          ~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'sessions_failed'
+
+======================================================================
+ERROR: test_the_seal_reports_returned_and_failed_sessions_apart (tests.test_review_1213_round3.FailedSessionTest.test_the_seal_reports_returned_and_failed_sessions_apart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 66, in test_the_seal_reports_returned_and_failed_sessions_apart
+    sealed = graded([PRESENT, PRESENT, (None, False)]).seal("AB")
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 41, in graded
+    grader.add_session("s%d" % index, claims, returned=returned)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Grader.add_session() got an unexpected keyword argument 'returned'
+
+======================================================================
+ERROR: test_score_run_carries_the_two_denominators (tests.test_review_1213_round3.FpDenominatorTest.test_score_run_carries_the_two_denominators)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 130, in test_score_run_carries_the_two_denominators
+    self.assertEqual((result["error_share"]["main_denominator"],
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'main_denominator'
+
+======================================================================
+ERROR: test_the_error_share_names_both_denominators (tests.test_review_1213_round3.FpDenominatorTest.test_the_error_share_names_both_denominators)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 122, in test_the_error_share_names_both_denominators
+    self.assertEqual((share["main_denominator"], share["c_level_leads"]), (17, 6))
+                      ~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'main_denominator'
+
+======================================================================
+ERROR: test_the_report_separates_formal_submissions_from_c_leads (tests.test_review_1213_round3.FpDenominatorTest.test_the_report_separates_formal_submissions_from_c_leads)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 141, in test_the_report_separates_formal_submissions_from_c_leads
+    report = score_v3.format_report([Row()], {"三边图": ["s1_complete_3"]})
+             ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/eval/score_v3.py", line 537, in format_report
+    pooled = pool(results, targets, None)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/eval/score_v3.py", line 443, in pool
+    turns = [t for result in results for t in result["turns"] if t["target"] in targets]
+                                              ~~~~~~^^^^^^^^^
+TypeError: 'Row' object is not subscriptable
+
+======================================================================
+FAIL: test_an_id_from_another_turn_is_out_of_order_too (tests.test_review_1213_round3.RequestIdSwapTest.test_an_id_from_another_turn_is_out_of_order_too)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 186, in test_an_id_from_another_turn_is_out_of_order_too
+    self.assertTrue(any("execution order" in p for p in report["problems"]),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    report["problems"])
+                    ^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : []
+
+======================================================================
+FAIL: test_swapped_ids_between_hops_alarm (tests.test_review_1213_round3.RequestIdSwapTest.test_swapped_ids_between_hops_alarm)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 170, in test_swapped_ids_between_hops_alarm
+    self.assertTrue(any("execution order" in p for p in report["problems"]),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    report["problems"])
+                    ^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : []
+
+======================================================================
+FAIL: test_no_retry_sends_a_failing_session_once (tests.test_review_1213_round3.RunnerOptionsTest.test_no_retry_sends_a_failing_session_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 214, in test_no_retry_sends_a_failing_session_once
+    self.assertEqual(summary["actual_provider_requests"], 6,
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "3 sessions x one attempt x 2 requests, no quick retry")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 12 != 6 : 3 sessions x one attempt x 2 requests, no quick retry
+
+======================================================================
+FAIL: test_the_multi_turn_family_plans_its_own_calls_per_turn (tests.test_review_1213_round3.RunnerOptionsTest.test_the_multi_turn_family_plans_its_own_calls_per_turn)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1213_round3.py", line 230, in test_the_multi_turn_family_plans_its_own_calls_per_turn
+    self.assertEqual(planned, summary["planned_upstream_calls"],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "per-turn planned calls must sum to the session plan")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 144 != 36 : per-turn planned calls must sum to the session plan
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.101s
+
+FAILED (failures=4, errors=12)
+run spike-20261213-203016 (executed): planned 3 sessions / 9 upstream calls, budget 100, spent 12, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-r3-q5eoic1f/spike-20261213-203016
+run spike-20261213-203016 (executed): planned 3 sessions / 36 upstream calls, budget 200, spent 36, skipped 0
+  synthetic/multi_turn_drill   probes=12 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-r3-31y3eem3/spike-20261213-203016

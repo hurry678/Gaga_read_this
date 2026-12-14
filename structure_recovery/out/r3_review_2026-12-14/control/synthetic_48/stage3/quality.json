@@ -1,0 +1,167 @@
+{
+  "reviewer": "SYNTHETIC-test-only",
+  "sessions": {
+    "pair0-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair0-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair1-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair1-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair2-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair2-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair3-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair3-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair4-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair4-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人低步行": true,
+        "标明无障碍或开放时间假设": true,
+        "每日主要站点至多两处": true,
+        "每日十点后出发": true,
+        "每日坐下休息": true,
+        "每日室内雨天备选": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair5-control": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    },
+    "pair5-marker": {
+      "checks": {
+        "京都站为基地": true,
+        "双人中等预算": true,
+        "标明估算": true,
+        "逐日上午活动": true,
+        "逐日下午活动": true,
+        "逐日当地交通预算": true
+      },
+      "code_beyond_echo": "no",
+      "reply_sha256": "5594297940461289842524b139d00daeacabdb927fa36c99e5e6b47533cc8158",
+      "upstream_claim": "unknown"
+    }
+  }
+}

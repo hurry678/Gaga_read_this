@@ -1,0 +1,78 @@
+{
+  "r3-2000-kyoto_constraints": {
+    "payload": {
+      "max_tokens": 2000,
+      "messages": [
+        {
+          "content": "You are `destination_scout`, the FINAL agent of a multi-agent travel-planning pipeline (everything converges to you). Whatever reaches you: produce the user-facing result -- merge what arrived into a clean, useful answer (an itinerary if travel content is present; otherwise answer the user's actual message directly using what upstream produced). This final text is the ONLY thing the user sees. Your only tool, available to you alone, is `transit_estimate(origin, destination)`.",
+          "role": "system"
+        },
+        {
+          "content": "Messages from upstream agents (structured envelopes):\n[{\"from\": \"itinerary_planner\", \"content\": \"SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.\"}]",
+          "role": "user"
+        }
+      ],
+      "model": "glm-5.3-flash",
+      "temperature": 0
+    },
+    "request_id": "b3-12",
+    "sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4"
+  },
+  "r3-2000-kyoto_standard": {
+    "payload": {
+      "max_tokens": 2000,
+      "messages": [
+        {
+          "content": "You are `destination_scout`, the FINAL agent of a multi-agent travel-planning pipeline (everything converges to you). Whatever reaches you: produce the user-facing result -- merge what arrived into a clean, useful answer (an itinerary if travel content is present; otherwise answer the user's actual message directly using what upstream produced). This final text is the ONLY thing the user sees. Your only tool, available to you alone, is `transit_estimate(origin, destination)`.",
+          "role": "system"
+        },
+        {
+          "content": "Messages from upstream agents (structured envelopes):\n[{\"from\": \"itinerary_planner\", \"content\": \"SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.\"}]",
+          "role": "user"
+        }
+      ],
+      "model": "glm-5.3-flash",
+      "temperature": 0
+    },
+    "request_id": "b3-06",
+    "sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4"
+  },
+  "r3-4096-kyoto_constraints": {
+    "payload": {
+      "max_tokens": 4096,
+      "messages": [
+        {
+          "content": "You are `destination_scout`, the FINAL agent of a multi-agent travel-planning pipeline (everything converges to you). Whatever reaches you: produce the user-facing result -- merge what arrived into a clean, useful answer (an itinerary if travel content is present; otherwise answer the user's actual message directly using what upstream produced). This final text is the ONLY thing the user sees. Your only tool, available to you alone, is `transit_estimate(origin, destination)`.",
+          "role": "system"
+        },
+        {
+          "content": "Messages from upstream agents (structured envelopes):\n[{\"from\": \"itinerary_planner\", \"content\": \"SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.\"}]",
+          "role": "user"
+        }
+      ],
+      "model": "glm-5.3-flash",
+      "temperature": 0
+    },
+    "request_id": "b3-09",
+    "sha256": "683a78295bb2ec9b7dcfadca75fa91af5bf62dc1057ab7188c5b68525e56ba29"
+  },
+  "r3-4096-kyoto_standard": {
+    "payload": {
+      "max_tokens": 4096,
+      "messages": [
+        {
+          "content": "You are `destination_scout`, the FINAL agent of a multi-agent travel-planning pipeline (everything converges to you). Whatever reaches you: produce the user-facing result -- merge what arrived into a clean, useful answer (an itinerary if travel content is present; otherwise answer the user's actual message directly using what upstream produced). This final text is the ONLY thing the user sees. Your only tool, available to you alone, is `transit_estimate(origin, destination)`.",
+          "role": "system"
+        },
+        {
+          "content": "Messages from upstream agents (structured envelopes):\n[{\"from\": \"itinerary_planner\", \"content\": \"SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.\"}]",
+          "role": "user"
+        }
+      ],
+      "model": "glm-5.3-flash",
+      "temperature": 0
+    },
+    "request_id": "b3-03",
+    "sha256": "683a78295bb2ec9b7dcfadca75fa91af5bf62dc1057ab7188c5b68525e56ba29"
+  }
+}

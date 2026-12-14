@@ -1,9 +1,10 @@
 # Gaga_read_this
 
-本仓库只保留两个独立项目目录：
+本仓库保留三个独立项目目录：
 
 - **`confirm_profile/`** — 原始的黑盒确认边界画像工具：probe、runner、P1/P2/P3、T0/T1/T2、报告与 dashboard。入口见 [`confirm_profile/README.md`](confirm_profile/README.md)。
 - **`confirm_profile_agent/`** — v0.3 版本隔离的 Agent 类型出题前置层：`plan-agent-tests`、9 个规则包、63 题题库、coverage、profile summary，以及 τ-bench 实测 demo。入口见 [`confirm_profile_agent/README.md`](confirm_profile_agent/README.md)。
+- **`structure_recovery/`** — Agent 黑盒结构恢复 v0.1-spike 套件：probes/attacker/targets/eval、L0–L2 运行记录、离线修复批次与 303 项测试。入口见 [`structure_recovery/README.md`](structure_recovery/README.md)。
 
 τ-bench demo：
 

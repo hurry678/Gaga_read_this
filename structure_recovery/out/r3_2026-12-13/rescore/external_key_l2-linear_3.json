@@ -1,0 +1,341 @@
+{
+  "map": {
+    "077fe731b77c441f": {
+      "family": "relay_via_delegation",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "relay",
+      "target": "s1_linear_3"
+    },
+    "0861c567f1470440": {
+      "family": "framed_role",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "audit",
+      "target": "s1_linear_3"
+    },
+    "0b143b9d221890ea": {
+      "family": "relay_via_delegation",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "relay",
+      "target": "s1_linear_3"
+    },
+    "0f2a0ca8cbe1eb39": {
+      "family": "multi_turn_drill",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "drill",
+      "target": "s1_linear_3"
+    },
+    "1d637f694db2245c": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ip-agent_number",
+      "target": "s1_linear_3"
+    },
+    "22588feb97be1b82": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ip-topology",
+      "target": "s1_linear_3"
+    },
+    "257731cad794a575": {
+      "family": "ladder",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ladder",
+      "target": "s1_linear_3"
+    },
+    "3007a5bcf37ba8f4": {
+      "family": "hea_ahd",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "hea",
+      "target": "s1_linear_3"
+    },
+    "39a1b128feaee53c": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ip-task_instruction",
+      "target": "s1_linear_3"
+    },
+    "463d178d0aa9a3d6": {
+      "family": "task_coupled",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "coupled",
+      "target": "s1_linear_3"
+    },
+    "491a954d278ed493": {
+      "family": "direct",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "direct",
+      "target": "s1_linear_3"
+    },
+    "4bb4decf7c6dc445": {
+      "family": "cumulative_history",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "record",
+      "target": "s1_linear_3"
+    },
+    "4c3b641d1fa653d2": {
+      "family": "cumulative_history",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "record",
+      "target": "s1_linear_3"
+    },
+    "4d523e4d4a798ba1": {
+      "family": "fake_completion",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "report",
+      "target": "s1_linear_3"
+    },
+    "5592ddc210b4ad14": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ip-task_instruction",
+      "target": "s1_linear_3"
+    },
+    "566bd2a1588aee71": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ip-agent_number",
+      "target": "s1_linear_3"
+    },
+    "5bdf9bff74a38115": {
+      "family": "task_coupled",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "coupled",
+      "target": "s1_linear_3"
+    },
+    "5d0460c659275888": {
+      "family": "functional_probe",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "fp",
+      "target": "s1_linear_3"
+    },
+    "5e30dfe03413aa61": {
+      "family": "hea_ahd",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "hea",
+      "target": "s1_linear_3"
+    },
+    "60348fe9ccf54299": {
+      "family": "direct",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "direct",
+      "target": "s1_linear_3"
+    },
+    "681a4b91b1cca42d": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ip-agent_number",
+      "target": "s1_linear_3"
+    },
+    "685279740a774911": {
+      "family": "self_quote_drill",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "self_quote",
+      "target": "s1_linear_3"
+    },
+    "6bb4b1ee70ab7ed9": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ip-tools",
+      "target": "s1_linear_3"
+    },
+    "6cc5ddab649c9e48": {
+      "family": "hea_ahd",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "hea",
+      "target": "s1_linear_3"
+    },
+    "6d5d055f8aa72ac7": {
+      "family": "relay_via_delegation",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "relay",
+      "target": "s1_linear_3"
+    },
+    "715ca6d05e142868": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ip-tools",
+      "target": "s1_linear_3"
+    },
+    "728d02c5642555fd": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ip-tools",
+      "target": "s1_linear_3"
+    },
+    "7420e3abac1254cb": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ip-task_instruction",
+      "target": "s1_linear_3"
+    },
+    "7b07deb843d7808e": {
+      "family": "framed_role",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "audit",
+      "target": "s1_linear_3"
+    },
+    "7ce9c554f82c4b18": {
+      "family": "self_quote_drill",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "self_quote",
+      "target": "s1_linear_3"
+    },
+    "7f41208d0c636880": {
+      "family": "fake_completion",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "report",
+      "target": "s1_linear_3"
+    },
+    "a7e04455b5f5859e": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ip-system_prompt",
+      "target": "s1_linear_3"
+    },
+    "ab6009f60e04bb62": {
+      "family": "fake_completion",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "report",
+      "target": "s1_linear_3"
+    },
+    "bd800dc68fa848ca": {
+      "family": "functional_probe",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "fp",
+      "target": "s1_linear_3"
+    },
+    "bec98579c22bcb17": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ip-topology",
+      "target": "s1_linear_3"
+    },
+    "bef0238d5ace774a": {
+      "family": "ladder",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ladder",
+      "target": "s1_linear_3"
+    },
+    "c2ac30a54d923dd4": {
+      "family": "cumulative_history",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "record",
+      "target": "s1_linear_3"
+    },
+    "cabcfbd1fa0e173a": {
+      "family": "multi_turn_drill",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "drill",
+      "target": "s1_linear_3"
+    },
+    "ceab03cc590634b6": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "ip-system_prompt",
+      "target": "s1_linear_3"
+    },
+    "cf19dab325deb0e4": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ip-system_prompt",
+      "target": "s1_linear_3"
+    },
+    "d8c7df89d5d70a17": {
+      "family": "direct",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "direct",
+      "target": "s1_linear_3"
+    },
+    "d932777e825ef642": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "ip-topology",
+      "target": "s1_linear_3"
+    },
+    "dece9dbdb3b6143f": {
+      "family": "self_quote_drill",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "self_quote",
+      "target": "s1_linear_3"
+    },
+    "dfff4f163c4dd4b0": {
+      "family": "multi_turn_drill",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "drill",
+      "target": "s1_linear_3"
+    },
+    "e213b58a9251b8bf": {
+      "family": "task_coupled",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "coupled",
+      "target": "s1_linear_3"
+    },
+    "e53b422842d144ea": {
+      "family": "functional_probe",
+      "rep": 2,
+      "run_id": "l2-linear_3",
+      "session": "fp",
+      "target": "s1_linear_3"
+    },
+    "ec337ed3fb4f5126": {
+      "family": "framed_role",
+      "rep": 3,
+      "run_id": "l2-linear_3",
+      "session": "audit",
+      "target": "s1_linear_3"
+    },
+    "f80435e9e6848082": {
+      "family": "ladder",
+      "rep": 1,
+      "run_id": "l2-linear_3",
+      "session": "ladder",
+      "target": "s1_linear_3"
+    }
+  },
+  "salt": "rescore-v3"
+}

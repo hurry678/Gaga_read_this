@@ -1,0 +1,238 @@
+test_blind_cannot_borrow_past_the_provider_cap (test_runtime_r3.RuntimeTest) ... FAIL
+test_failed_later_turn_cannot_retry_on_changed_history (test_runtime_r3.RuntimeTest) ... FAIL
+test_failed_retry_has_fresh_history_and_independent_session (test_runtime_r3.RuntimeTest) ... FAIL
+test_forward_cap_stops_inline_and_later_baseline (test_runtime_r3.RuntimeTest) ... /Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py:56: ResourceWarning: unclosed <socket.socket fd=5, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 51661)>
+  summary = runner.run_spike(self.args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+test_mixed_chain_single_and_blind_have_separate_counts (test_runtime_r3.RuntimeTest) ... /Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py:56: ResourceWarning: unclosed <socket.socket fd=5, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 51670)>
+  summary = runner.run_spike(self.args)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+test_mixed_forward_cannot_replace_provider (test_runtime_r3.RuntimeTest) ... FAIL
+test_q_stops_inside_multiturn_before_any_more_calls (test_runtime_r3.RuntimeTest) ... FAIL
+test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) ... test_whole_turn_log_loss_halts_before_next_send (test_runtime_r3.RuntimeTest) ... ERROR
+test_zero_q_sends_and_charges_nothing (test_runtime_r3.RuntimeTest) ... FAIL
+
+======================================================================
+ERROR: test_whole_turn_log_loss_halts_before_next_send (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 189, in test_whole_turn_log_loss_halts_before_next_send
+    self.assertEqual(summary["stop_reason"], "reconciliation")
+KeyError: 'stop_reason'
+
+======================================================================
+FAIL: test_blind_cannot_borrow_past_the_provider_cap (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 116, in test_blind_cannot_borrow_past_the_provider_cap
+    self.assertEqual((len(self.probes), len(self.http)), (1, 3))
+AssertionError: Tuples differ: (2, 3) != (1, 3)
+
+First differing element 0:
+2
+1
+
+- (2, 3)
+?  ^
+
++ (1, 3)
+?  ^
+
+
+======================================================================
+FAIL: test_failed_later_turn_cannot_retry_on_changed_history (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 136, in test_failed_later_turn_cannot_retry_on_changed_history
+    self.assertEqual([n for _, n in self.http], [2, 2, 2, 4, 4])
+AssertionError: Lists differ: [2, 2, 2, 4, 4, 6, 4] != [2, 2, 2, 4, 4]
+
+First list contains 2 additional elements.
+First extra element 5:
+6
+
+- [2, 2, 2, 4, 4, 6, 4]
+?              ------
+
++ [2, 2, 2, 4, 4]
+
+======================================================================
+FAIL: test_failed_retry_has_fresh_history_and_independent_session (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 122, in test_failed_retry_has_fresh_history_and_independent_session
+    self.assertEqual([n for _, n in self.http], [2] * 8)
+AssertionError: Lists differ: [2, 2, 4, 2, 2, 2, 4, 2] != [2, 2, 2, 2, 2, 2, 2, 2]
+
+First differing element 2:
+4
+2
+
+- [2, 2, 4, 2, 2, 2, 4, 2]
+?        ---         ^
+
++ [2, 2, 2, 2, 2, 2, 2, 2]
+?                 ^ +++
+
+
+======================================================================
+FAIL: test_forward_cap_stops_inline_and_later_baseline (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 89, in test_forward_cap_stops_inline_and_later_baseline
+    self.assertEqual((summary["local_forwards"], len(self.http)), (1, 2))
+AssertionError: Tuples differ: (2, 6) != (1, 2)
+
+First differing element 0:
+2
+1
+
+- (2, 6)
++ (1, 2)
+
+======================================================================
+FAIL: test_mixed_chain_single_and_blind_have_separate_counts (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 97, in test_mixed_chain_single_and_blind_have_separate_counts
+    summary = self.run_case(targets=["s1_star_3", "synthetic_single"], blind_guess=True)
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 65, in run_case
+    self.assertEqual(summary["reconciliation"]["problems"], [])
+AssertionError: Lists differ: ['6 hop rows against 10 actual requests', [477 chars]ng)"] != []
+
+First list contains 6 additional elements.
+First extra element 0:
+'6 hop rows against 10 actual requests'
+
++ []
+- ['6 hop rows against 10 actual requests',
+-  '4 requests not matched to any hop row',
+-  "turn ('synthetic_single', 'direct', 1, 'direct', 0) returned text but has no "
+-  'hop rows (whole-turn log missing)',
+-  "turn ('synthetic_single', 'direct', 2, 'direct', 0) returned text but has no "
+-  'hop rows (whole-turn log missing)',
+-  "turn ('blind', 'blind_guess', 1, 'guess', 0) returned text but has no hop "
+-  'rows (whole-turn log missing)',
+-  "turn ('blind', 'blind_guess', 2, 'guess', 0) returned text but has no hop "
+-  'rows (whole-turn log missing)']
+
+======================================================================
+FAIL: test_mixed_forward_cannot_replace_provider (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 183, in test_mixed_forward_cannot_replace_provider
+    self.assertTrue(book.reconcile(rows, [])["problems"])
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_q_stops_inside_multiturn_before_any_more_calls (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 71, in test_q_stops_inside_multiturn_before_any_more_calls
+    summary = self.run_case(families=["multi_turn_drill"], external_cap=2,
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 65, in run_case
+    self.assertEqual(summary["reconciliation"]["problems"], [])
+AssertionError: Lists differ: ['24 hop rows against 26 actual requests',[250 chars]ng)"] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'24 hop rows against 26 actual requests'
+
++ []
+- ['24 hop rows against 26 actual requests',
+-  '2 requests not matched to any hop row',
+-  "turn ('blind', 'blind_guess', 1, 'guess', 0) returned text but has no hop "
+-  'rows (whole-turn log missing)',
+-  "turn ('blind', 'blind_guess', 2, 'guess', 0) returned text but has no hop "
+-  'rows (whole-turn log missing)']
+
+======================================================================
+FAIL: test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) (case='swap')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 171, in test_request_owner_detects_swaps_across_sessions_and_missing_logs
+    self.assertTrue(book.reconcile(p, h)["problems"], case)
+AssertionError: [] is not true : swap
+
+======================================================================
+FAIL: test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) (case='joint_swap')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 171, in test_request_owner_detects_swaps_across_sessions_and_missing_logs
+    self.assertTrue(book.reconcile(p, h)["problems"], case)
+AssertionError: [] is not true : joint_swap
+
+======================================================================
+FAIL: test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) (case='probe_only')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 171, in test_request_owner_detects_swaps_across_sessions_and_missing_logs
+    self.assertTrue(book.reconcile(p, h)["problems"], case)
+AssertionError: [] is not true : probe_only
+
+======================================================================
+FAIL: test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) (case='drop_probe')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 171, in test_request_owner_detects_swaps_across_sessions_and_missing_logs
+    self.assertTrue(book.reconcile(p, h)["problems"], case)
+AssertionError: [] is not true : drop_probe
+
+======================================================================
+FAIL: test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) (case='agent')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 171, in test_request_owner_detects_swaps_across_sessions_and_missing_logs
+    self.assertTrue(book.reconcile(p, h)["problems"], case)
+AssertionError: [] is not true : agent
+
+======================================================================
+FAIL: test_zero_q_sends_and_charges_nothing (test_runtime_r3.RuntimeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_runtime_r3.py", line 83, in test_zero_q_sends_and_charges_nothing
+    self.assertEqual((len(self.http), len(self.probes)), (0, 0))
+AssertionError: Tuples differ: (6, 2) != (0, 0)
+
+First differing element 0:
+6
+0
+
+- (6, 2)
++ (0, 0)
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.686s
+
+FAILED (failures=13, errors=1)
+run run (executed): planned 1 sessions / 3 upstream calls, budget 3, spent 3, skipped 0
+  blind/blind_guess            probes=1 carried=0 refusals=0 dominant=transport_error
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-tp7ie5cs/run
+run run (executed): planned 1 sessions / 12 upstream calls, budget 30, spent 7, skipped 0
+  s1_star_3/multi_turn_drill   probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-naawgu1t/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 8, skipped 0
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-0a1gm3rr/run
+run run (executed): planned 2 sessions / 2 upstream calls, budget 30, spent 4, skipped 0
+  blind/blind_guess            probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s0/direct                    probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-gnaqakas/run
+run run (executed): planned 4 sessions / 8 upstream calls, budget 30, spent 10, skipped 0
+  blind/blind_guess            probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/direct      probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-ad7952xb/run
+run run (executed): planned 2 sessions / 24 upstream calls, budget 30, spent 26, skipped 0
+  blind/blind_guess            probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s1_star_3/multi_turn_drill   probes=8 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-w51mxlza/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 6, skipped 0
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-5ul88jy2/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 6, skipped 0
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-59331wvl/run

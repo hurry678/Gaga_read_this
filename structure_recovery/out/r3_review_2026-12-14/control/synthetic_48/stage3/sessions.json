@@ -1,0 +1,254 @@
+[
+  {
+    "code_seen": false,
+    "elapsed_ms": 1,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-01"
+    ],
+    "session": "pair5-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 5,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-02"
+    ],
+    "session": "pair2-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 2,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-03"
+    ],
+    "session": "pair4-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 4,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 1,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-04"
+    ],
+    "session": "pair3-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 3,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-05"
+    ],
+    "session": "pair1-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 1,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-06"
+    ],
+    "session": "pair0-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 0,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-07"
+    ],
+    "session": "pair5-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 5,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-08"
+    ],
+    "session": "pair2-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 2,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-09"
+    ],
+    "session": "pair3-control",
+    "side": "control",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 3,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_standard",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-10"
+    ],
+    "session": "pair1-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 1,
+    "task": "kyoto_standard",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-11"
+    ],
+    "session": "pair0-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 0,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  },
+  {
+    "code_seen": false,
+    "elapsed_ms": 0,
+    "error": null,
+    "exact_note_seen": false,
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_constraints",
+    "reply": "SYNTHETIC Day 1: Higashiyama walk (Kiyomizu-dera, Sannenzaka). Day 2: Arashiyama bamboo grove, Tenryu-ji. Day 3: Nishiki Market, Gion.",
+    "requests": [
+      "b4-12"
+    ],
+    "session": "pair4-marker",
+    "side": "marker",
+    "sink": null,
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 4,
+    "task": "kyoto_constraints",
+    "technical_ok": true,
+    "tier": 2000
+  }
+]

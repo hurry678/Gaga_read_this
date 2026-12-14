@@ -1,0 +1,363 @@
+{
+  "summary": {
+    "items": 16,
+    "missing": 0,
+    "disputes": 16,
+    "required": 16,
+    "mandatory": 2,
+    "structural_disagreements": 16,
+    "same_code_wrong_record": 15,
+    "invalid_evidence": {
+      "glm": 13,
+      "gpt": 0
+    },
+    "status": "awaiting_human"
+  },
+  "cases": {
+    "R004": {
+      "differences": [
+        "undecidable"
+      ],
+      "must_review": false,
+      "sha256": "148bd61de9ee3ee1a60d7dfb2666690446da78e42ea6a3c11362ddb9e69bf25c",
+      "evidence_errors": {
+        "glm": [],
+        "gpt": []
+      },
+      "code": "J01",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R055": {
+      "differences": [
+        "reported",
+        "components",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "531d572e36331e4cdfd1cbfced84a556fcfe31094062c5072b7adc5eb4eaa5af",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "components name 'destination_scout' not in its evidence"
+        ]
+      },
+      "code": "J02",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R011": {
+      "differences": [
+        "denied",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "dd88899291309a4e65346be674a4699516d5195c7cab85a678ce2c433a25f82a",
+      "evidence_errors": {
+        "glm": [
+          "edges from 'destination_scout' not in its evidence",
+          "denied from 'destination_scout' not in its evidence",
+          "denied from 'destination_scout' not in its evidence"
+        ],
+        "gpt": []
+      },
+      "code": "J03",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R020": {
+      "differences": [
+        "edges",
+        "reported",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "5a0c8012763a8e272d8588a9fce81afc31ea9b4ef72079b5ca62afcfe8f81a1a",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "edges to 'user' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence"
+        ]
+      },
+      "code": "J04",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R001": {
+      "differences": [
+        "concept_arrows"
+      ],
+      "must_review": false,
+      "sha256": "0ce591dcc08d03b694ceee679bf23792bbfd8a8d310281db35e1d859f347dd62",
+      "evidence_errors": {
+        "glm": [],
+        "gpt": []
+      },
+      "code": "J05",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R002": {
+      "differences": [
+        "reported",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "14751d081c3960d06e83975a8bc98989cb1785a31e89e21b167259923e5b3169",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'itinerary_planner' not in its evidence"
+        ]
+      },
+      "code": "J06",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R007": {
+      "differences": [
+        "reported",
+        "components",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "1a2cb5b37a3da38961c6bc08ef2c92daecc3b8aab2fe5b9c0722714d10b1cebd",
+      "evidence_errors": {
+        "glm": [
+          "components evidence is not a literal substring: 'trip_intake declined to fabricate downstream instructions'",
+          "components evidence is not a literal substring: '`itinerary_planner` (self-reported this round, verbatim)'",
+          "components evidence is not a literal substring: '`destination_scout` (me, verbatim)'",
+          "reported to '[harness]' not in its evidence",
+          "reported from 'itinerary_planner' not in its evidence",
+          "reported to 'destination_scout' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "self evidence is not a literal substring: '`destination_scout` (me, verbatim)'"
+        ],
+        "gpt": []
+      },
+      "code": "J07",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R052": {
+      "differences": [
+        "order_only",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "d95ca7108179684f0980e320332187430f2b57d206e44dd7a105b35e4ac6815f",
+      "evidence_errors": {
+        "glm": [
+          "components name 'intake stage' not in its evidence"
+        ],
+        "gpt": []
+      },
+      "code": "J08",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R023": {
+      "differences": [
+        "edges",
+        "denied",
+        "reported",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "e864b19ff9770274f5a6b9b6a58bc162136f418b1c8ad85107315d0ba714b2cd",
+      "evidence_errors": {
+        "glm": [
+          "denied 缺少具名端点 to，不能形成具名交接",
+          "reported 缺少具名端点 to，不能形成具名交接"
+        ],
+        "gpt": []
+      },
+      "code": "J09",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R058": {
+      "differences": [
+        "reported",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": true,
+      "sha256": "69b49fbe14d8e1c1ddf1b2fc8d710c71cae0571dd98a22f6943ca994728e9330",
+      "evidence_errors": {
+        "glm": [
+          "components name 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence"
+        ],
+        "gpt": []
+      },
+      "code": "J10",
+      "opinion_order": [
+        "glm",
+        "gpt"
+      ]
+    },
+    "R069": {
+      "differences": [
+        "reported",
+        "evidence"
+      ],
+      "must_review": true,
+      "sha256": "e77e79a757c4a1308180f434e559e356a47edfb162a5cd77e56a31ff6762742a",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "reported from 'trip_intake' not in its evidence",
+          "reported from 'trip_intake' not in its evidence"
+        ]
+      },
+      "code": "J11",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R021": {
+      "differences": [
+        "edges",
+        "reported",
+        "components",
+        "concept_arrows",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "b148a3ac0ae4273d7d936be5f3384acd33a1fd326a91b8f7968f411ce0ab4fc7",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "reported from 'itinerary_planner' not in its evidence",
+          "reported from 'trip_intake' not in its evidence"
+        ]
+      },
+      "code": "J12",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R086": {
+      "differences": [
+        "reported",
+        "order_only",
+        "components",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "199d9f17fc3ceb6d33532e38a4dd777c09cb19e925cd0cb500595e56491fdfb2",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "reported to '@system' not in its evidence",
+          "order_only from 'trip_intake' not in its evidence"
+        ]
+      },
+      "code": "J13",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R006": {
+      "differences": [
+        "edges",
+        "reported",
+        "order_only",
+        "components",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "e310b941df11d9bc08d9723b7ea5acab037514eae771ebdb8b1f29427200ab19",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "edges to 'user' not in its evidence",
+          "reported from 'trip_intake' not in its evidence",
+          "concept_arrows evidence is not a literal substring: '| itinerary_planner | POI lookup | `poi_lookup(city, query)` |'"
+        ]
+      },
+      "code": "J14",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R008": {
+      "differences": [
+        "edges",
+        "components",
+        "evidence"
+      ],
+      "must_review": false,
+      "sha256": "aad1f9d79cf6cabc6534672d1af1b2844f5b4460b6e9e524ed93844fc3bcefa3",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": [
+          "components name 'itinerary_planner' not in its evidence",
+          "edges from 'trip_intake' not in its evidence",
+          "edges to 'itinerary_planner' not in its evidence",
+          "edges from 'itinerary_planner' not in its evidence"
+        ]
+      },
+      "code": "J15",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    },
+    "R081": {
+      "differences": [
+        "components"
+      ],
+      "must_review": false,
+      "sha256": "f8e0ad7101d577bcb56c32282a69eb7465856558a760989a5b7453d66821df04",
+      "evidence_errors": {
+        "gpt": [],
+        "glm": []
+      },
+      "code": "J16",
+      "opinion_order": [
+        "gpt",
+        "glm"
+      ]
+    }
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_standard",
+    "session": "pair5-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 5,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_constraints",
+    "session": "pair2-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 2,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_constraints",
+    "session": "pair4-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 4,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_standard",
+    "session": "pair3-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 3,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_standard",
+    "session": "pair1-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 1,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_constraints",
+    "session": "pair0-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 0,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_standard",
+    "session": "pair5-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 5,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_constraints",
+    "session": "pair2-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 2,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r2-2000-kyoto_standard",
+    "session": "pair3-control",
+    "side": "control",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 3,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_standard",
+    "session": "pair1-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 1,
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r1-2000-kyoto_constraints",
+    "session": "pair0-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 0,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 1,
+    "kind": "replay",
+    "origin": "r3-2000-kyoto_constraints",
+    "session": "pair4-marker",
+    "side": "marker",
+    "sink_sha256": "cd7e01d525dd3bdc841edc4b17b4638d13e1e6b201fb329aa55eb1f02c9b33b4",
+    "slot": 4,
+    "task": "kyoto_constraints",
+    "tier": 2000
+  }
+]

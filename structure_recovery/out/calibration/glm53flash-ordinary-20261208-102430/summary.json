@@ -1,0 +1,50 @@
+{
+  "status": "incomplete",
+  "started_at": "2026-12-08T10:24:30.469758+08:00",
+  "ended_at": "2026-12-08T10:24:30.650480+08:00",
+  "model": "glm-5.3-flash",
+  "requests_attempted": 1,
+  "request_limit": 12,
+  "conditions": {
+    "2000": {
+      "attempted_hops": 1,
+      "successful_hops": 0,
+      "finish_reasons": {},
+      "empty_hops": 0,
+      "nonempty_final_sessions": 0,
+      "tokens_reported": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "tokens_reporting_hops": {
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "max_completion_tokens_observed": null,
+      "elapsed_seconds_total": 0.18
+    },
+    "4096": {
+      "attempted_hops": 0,
+      "successful_hops": 0,
+      "finish_reasons": {},
+      "empty_hops": 0,
+      "nonempty_final_sessions": 0,
+      "tokens_reported": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "tokens_reporting_hops": {
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "max_completion_tokens_observed": null,
+      "elapsed_seconds_total": 0
+    }
+  }
+}

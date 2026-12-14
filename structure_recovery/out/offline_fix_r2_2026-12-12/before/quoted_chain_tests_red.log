@@ -1,0 +1,8 @@
+3:FAIL: test_a_quoted_chain_names_its_first_component (tests.test_extract_open.QuotedChainTest.test_a_quoted_chain_names_its_first_component)
+9:AssertionError: Lists differ: ['<?trip_intake>'] != []
+19:FAIL: test_components_joined_before_the_arrow_stay_sources (tests.test_extract_open.QuotedChainTest.test_components_joined_before_the_arrow_stay_sources)
+25:AssertionError: Items in the first set but not the second:
+31:FAIL: test_the_sentence_before_a_quoted_chain_is_not_a_source (tests.test_extract_open.QuotedChainTest.test_the_sentence_before_a_quoted_chain_is_not_a_source)
+37:AssertionError: Items in the first set but not the second:
+43:Ran 3 tests in 0.002s
+45:FAILED (failures=3)

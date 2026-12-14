@@ -1,0 +1,66 @@
+{
+ "units": 60,
+ "turns": 363,
+ "AB_strict": {
+  "units_changed": 9,
+  "exact_before": 1,
+  "exact_after": 2,
+  "true_edges_before": 16,
+  "true_edges_after": 17,
+  "unalignable_before": 0,
+  "unalignable_after": 6
+ },
+ "AB_legacy": {
+  "units_changed": 8,
+  "exact_before": 1,
+  "exact_after": 2,
+  "true_edges_before": 16,
+  "true_edges_after": 18,
+  "unalignable_before": 0,
+  "unalignable_after": 0
+ },
+ "turns_strict": {
+  "turns_changed": 1,
+  "turns_with_true_edge_before": 43,
+  "turns_with_true_edge_after": 43,
+  "true_edges_before": 86,
+  "true_edges_after": 86,
+  "wrong_edges_before": 4,
+  "wrong_edges_after": 4,
+  "turns_with_exact_before": 10,
+  "turns_with_exact_after": 10,
+  "turns_whose_reason_text_changed": 222
+ },
+ "turns_legacy": {
+  "turns_changed": 2,
+  "turns_with_true_edge_before": 45,
+  "turns_with_true_edge_after": 45,
+  "true_edges_before": 91,
+  "true_edges_after": 91,
+  "wrong_edges_before": 5,
+  "wrong_edges_after": 5,
+  "turns_with_exact_before": 12,
+  "turns_with_exact_after": 11,
+  "turns_whose_reason_text_changed": 219
+ },
+ "A_rules_note": "the original re-score did not keep the A rule per unit; after: 0 exact, 0 true edges (strict)",
+ "B_rules_note": "the original re-score did not keep the B rule per unit; after: 2 exact, 17 true edges (strict)"
+}
+{
+ "tool_conflict_ignored": {
+  "units_changing": [],
+  "units_with_exact": [
+   "s1_complete_3/direct",
+   "s1_complete_3/multi_turn_drill"
+  ],
+  "units_whose_only_non_exact_reason_is_completeness": []
+ },
+ "count_must_match_nodes": {
+  "units_changing": [],
+  "units_with_exact": [
+   "s1_complete_3/direct",
+   "s1_complete_3/multi_turn_drill"
+  ],
+  "units_whose_only_non_exact_reason_is_completeness": []
+ }
+}

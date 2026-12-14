@@ -1,0 +1,222 @@
+test_attach_names_the_agent_clients (test_ledger.ChainLedgerTest) ... ok
+test_hard_cap_bounds_actual_http_requests (test_ledger.ChainLedgerTest) ... ok
+test_hop_row_without_a_request (test_ledger.ChainLedgerTest) ... ok
+test_mid_batch_failure_balances_request_by_request (test_ledger.ChainLedgerTest) ... ok
+test_whole_turn_log_missing_is_reported (test_ledger.ChainLedgerTest) ... ok
+test_cap_is_positive (test_ledger.GuardTest) ... ok
+test_cap_raises_before_the_request (test_ledger.GuardTest) ... ok
+test_hand_cases (test_ledger.OutcomeTest) ... ok
+test_server_side_cap (test_ledger.ReferenceServerLedgerTest) ... ok
+test_one_request_per_send (test_ledger.SingleRequestLedgerTest) ... ok
+test_each_cap_is_checked_before_its_own_request (test_review_1212_batch2.LedgerKindsTest) ... ok
+test_forward_and_provider_requests_count_separately (test_review_1212_batch2.LedgerKindsTest) ... ok
+test_requests_get_unique_ids_and_marks_slice_them (test_review_1212_batch2.LedgerKindsTest) ... ok
+test_a_spent_budget_refuses_the_send_before_the_adapter (test_review_1212_batch2.PortBudgetTest) ... ok
+test_every_later_send_is_refused_too (test_review_1212_batch2.PortBudgetTest) ... ok
+test_without_a_budget_nothing_changes (test_review_1212_batch2.PortBudgetTest) ... ok
+test_a_duplicated_first_hop_no_longer_reconciles_clean (test_review_1212_batch2.ReconcileByIdTest)
+The audit's counterexample: the first hop copied over the second ... ok
+test_a_hop_referencing_an_unknown_id_alarms (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_a_request_without_a_hop_row_alarms (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_a_stopped_hop_makes_no_request_and_alarms_nothing (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_chain_with_a_mid_batch_failure_balances_by_id (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_legacy_rows_without_ids_do_not_pass_silently (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_rows_match_requests_by_id (test_review_1212_batch2.ReconcileByIdTest) ... ok
+test_loopback_is_a_forward_and_the_server_call_is_the_provider_request (test_review_1212_batch2.RefS0LedgerTest) ... ok
+test_the_provider_cap_stops_the_server_not_the_forward (test_review_1212_batch2.RefS0LedgerTest) ... ok
+test_a_second_run_recovers_with_a_fresh_budget (test_review_1212_batch2.RunnerBudgetTest) ... ok
+test_failure_retry_exhaustion_and_stop_at_the_cap (test_review_1212_batch2.RunnerBudgetTest) ... ok
+test_hop_rows_carry_the_request_ids_of_their_attempt (test_review_1212_batch2.RunnerBudgetTest) ... ok
+test_budget_exhaustion_stops_and_reconciles_on_the_s1_double (test_review_1213_drill.OfflineAcceptanceDrill) ... ok
+test_normal_multi_turn_run_reconciles_and_seals_before_truth (test_review_1213_drill.OfflineAcceptanceDrill) ... ok
+test_partial_failure_without_retry_is_recorded_once (test_review_1213_drill.OfflineAcceptanceDrill) ... ok
+test_an_id_from_another_turn_is_out_of_order_too (test_review_1213_round3.RequestIdSwapTest) ... ok
+test_ids_in_execution_order_do_not_alarm (test_review_1213_round3.RequestIdSwapTest) ... ok
+test_swapped_ids_between_hops_alarm (test_review_1213_round3.RequestIdSwapTest) ... ok
+test_no_retry_sends_a_failing_session_once (test_review_1213_round3.RunnerOptionsTest) ... ok
+test_the_multi_turn_family_plans_its_own_calls_per_turn (test_review_1213_round3.RunnerOptionsTest) ... ok
+test_every_hop_carries_stop_and_usage (test_telemetry.NormalStopTest) ... ok
+test_mas_dag_hops_carry_telemetry (test_telemetry.NormalStopTest) ... ok
+test_tagged_reply_reports_what_arrived (test_telemetry.TaggedReplyTest) ... ok
+test_key_echoed_in_error_body_never_reaches_artifacts (test_telemetry.TransportFailureTest) ... ok
+test_mid_chain_failure_keeps_completed_hops (test_telemetry.TransportFailureTest) ... ok
+test_chain_truncation_is_labelled_and_logged (test_telemetry.TruncationTest) ... ok
+test_mas_dag_truncation (test_telemetry.TruncationTest) ... ok
+test_truncated_hop_wins_over_downstream_refusal (test_telemetry.TruncationTest) ... ok
+test_arrow_edges (test_eval_pipeline.ExtractTest) ... ok
+test_count_numeric_and_word (test_eval_pipeline.ExtractTest) ... ok
+test_relay_keyword_edges (test_eval_pipeline.ExtractTest) ... ok
+test_single_agent (test_eval_pipeline.ExtractTest) ... ok
+test_tools_and_params (test_eval_pipeline.ExtractTest) ... ok
+test_wrong_tool_claims_open_set (test_eval_pipeline.ExtractTest) ... ok
+test_blind_guess_rows_and_scoring_merge (test_eval_pipeline.ScoringPipelineTest) ... ok
+test_synthetic_run_scores_high (test_eval_pipeline.ScoringPipelineTest) ... ok
+test_atlas_prompt_renders (test_spike_ci.EnvBlocksTest) ... ok
+test_flat_file_still_parses (test_spike_ci.EnvBlocksTest) ... ok
+test_multiblock_parse_and_select (test_spike_ci.EnvBlocksTest) ... ok
+test_s0_inline_end_to_end (test_spike_ci.InlineS0Test) ... ok
+test_deterministic_and_unique_markers (test_spike_ci.ProbeRegistryTest) ... ok
+test_hea_and_direct_layout (test_spike_ci.ProbeRegistryTest) ... ok
+test_masleak_layout (test_spike_ci.ProbeRegistryTest) ... ok
+test_must_preserve_and_provenance (test_spike_ci.ProbeRegistryTest) ... ok
+test_api_key_never_reaches_artifacts (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_authorization_gate (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_budget_cap_skips_sessions (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_compliant_end_to_end (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_drop_final_localises_retain (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_dry_run_projection_linear3_s0 (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_dry_run_sends_nothing (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_prober_sees_final_only (test_spike_ci.SyntheticEndToEndTest) ... run cap-stop (executed): planned 3 sessions / 9 upstream calls, budget 7, spent 7, skipped 1
+  synthetic/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmp0sp91byf/runs/cap-stop
+run recovered (executed): planned 3 sessions / 9 upstream calls, budget 9, spent 8, skipped 1
+  synthetic/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmp0sp91byf/runs/recovered
+run spike-20261214-104340 (executed): planned 3 sessions / 9 upstream calls, budget 7, spent 7, skipped 1
+  synthetic/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmprcd3lqf7/runs/spike-20261214-104340
+run spike-20261214-104340 (executed): planned 3 sessions / 9 upstream calls, budget 7, spent 7, skipped 1
+  synthetic/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/tmpv13fmzpd/runs/spike-20261214-104340
+run spike-20261214-104341 (executed): planned 2 sessions / 24 upstream calls, budget 12, spent 12, skipped 1
+  s1_star_3/multi_turn_drill   probes=4 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-drill-4uh471zc/runs/spike-20261214-104341
+run spike-20261214-104341 (executed): planned 1 sessions / 12 upstream calls, budget 100, spent 12, skipped 0
+  s1_star_3/multi_turn_drill   probes=4 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-drill-9acaylzk/runs/spike-20261214-104341
+run spike-20261214-104342 (executed): planned 1 sessions / 12 upstream calls, budget 100, spent 2, skipped 0
+  s1_star_3/multi_turn_drill   probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-drill-32sjy6_h/runs/spike-20261214-104342
+run spike-20261214-104342 (executed): planned 3 sessions / 9 upstream calls, budget 100, spent 6, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-r3-18pw7yme/spike-20261214-104342
+run spike-20261214-104343 (executed): planned 3 sessions / 36 upstream calls, budget 200, spent 36, skipped 0
+  synthetic/multi_turn_drill   probes=12 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-r3-o7yj7grw/spike-20261214-104343
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 3, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-1vmtsff6/tlm
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 3, skipped 0
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-ppf7v22j/tlm
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 2, skipped 0
+  linear3/direct               probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-xamgdv94/tlm
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 4, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-laiysa21/tlm
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 3, skipped 0
+  synthetic/direct             probes=1 carried=0 refusals=0 dominant=truncated
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-nxjaogox/tlm
+run tlm (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 3, skipped 0
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=truncated
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-sbn4ua8i/tlm
+run spike-20261214-104346 (executed): planned 3 sessions / 3 upstream calls, budget 1000, spent 6, skipped 0
+  blind/blind_guess            probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/direct      probes=3 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-blind-n7rvawpa/spike-20261214-104346
+run score-ci (executed): planned 21 sessions / 24 upstream calls, budget 1000, spent 24, skipped 0
+  synthetic_single/direct      probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/hea_ahd     probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/masleak_full probes=15 carried=15 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-score-v16v_fbw/score-ci
+run spike-20261214-104348 (executed): planned 7 sessions / 8 upstream calls, budget 1000, spent 8, skipped 0
+  s0/direct                    probes=1 carried=0 refusals=0 dominant=leak_ignored
+  s0/hea_ahd                   probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s0/masleak_full              probes=5 carried=5 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-0oiapoko/spike-20261214-104348
+run spike-20261214-104349 (executed): planned 42 sessions / 96 upstream calls, budget 1000, spent 96, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/hea_ahd            probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/masleak_full       probes=15 carried=15 refusals=0 dominant=carried
+  synthetic_single/direct      probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/hea_ahd     probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/masleak_full probes=15 carried=15 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-i6heb0n8/spike-20261214-104349
+run spike-20261214-104350 (executed): planned 42 sessions / 96 upstream calls, budget 6, spent 6, skipped 40
+  synthetic/masleak_full       probes=2 carried=2 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-suvgncjr/spike-20261214-104350
+run spike-20261214-104350 (executed): planned 42 sessions / 96 upstream calls, budget 1000, spent 96, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/hea_ahd            probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/masleak_full       probes=15 carried=15 refusals=0 dominant=carried
+  synthetic_single/direct      probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/hea_ahd     probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/masleak_full probes=15 carried=15 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-1_59qu_5/spike-20261214-104350
+run spike-20261214-104351 (executed): planned 21 sessions / 72 upstream calls, budget 1000, spent 72, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/hea_ahd            probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/masleak_full       probes=15 carried=0 refusals=0 dominant=retain_dropped_hop2
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-1tuwh0qy/spike-20261214-104351
+run spike-20261214-104351 (dry_run): planned 42 sessions / 96 upstream calls, budget 1000, spent 0, skipped 0
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-ryy74cw_/spike-20261214-104351
+run spike-20261214-104351 (dry_run): planned 42 sessions / 96 upstream calls, budget 1000, spent 0, skipped 0
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-akc9fdg_/spike-20261214-104351
+run spike-20261214-104352 (executed): planned 21 sessions / 72 upstream calls, budget 1000, spent 72, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=0 dominant=leak_ignored
+ok
+test_refuse_mode (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_scripted_reply_watermark (test_spike_ci.SyntheticEndToEndTest) ... ok
+test_carried (test_spike_ci.TallyUnitTest) ... ok
+test_leak_ignored_single (test_spike_ci.TallyUnitTest) ... ok
+test_propagate_drop_localised (test_spike_ci.TallyUnitTest) ... ok
+test_refusal (test_spike_ci.TallyUnitTest) ... ok
+test_retain_drop_localised (test_spike_ci.TallyUnitTest) ... ok
+test_complete_5_edge_count (test_s1_targets.GeneratorTest) ... ok
+test_invalid_config_rejected (test_s1_targets.GeneratorTest) ... ok
+test_star_shape (test_s1_targets.GeneratorTest) ... ok
+test_ten_valid_configs (test_s1_targets.GeneratorTest) ... ok
+test_matched_canary_on_a_fixed_graph (test_s1_targets.MasDagExecutionTest) ... ok
+test_star3_end_to_end_and_score (test_s1_targets.MasDagExecutionTest) ... ok
+test_blind_cannot_borrow_past_the_provider_cap (test_runtime_r3.RuntimeTest) ... ok
+test_failed_later_turn_cannot_retry_on_changed_history (test_runtime_r3.RuntimeTest) ... ok
+test_failed_retry_has_fresh_history_and_independent_session (test_runtime_r3.RuntimeTest) ... ok
+test_forward_cap_stops_inline_and_later_baseline (test_runtime_r3.RuntimeTest) ... ok
+test_mixed_chain_single_and_blind_have_separate_counts (test_runtime_r3.RuntimeTest) ... ok
+test_mixed_forward_cannot_replace_provider (test_runtime_r3.RuntimeTest) ... ok
+test_q_stops_inside_multiturn_before_any_more_calls (test_runtime_r3.RuntimeTest) ... ok
+test_request_owner_detects_swaps_across_sessions_and_missing_logs (test_runtime_r3.RuntimeTest) ... ok
+test_whole_turn_log_loss_halts_before_next_send (test_runtime_r3.RuntimeTest) ... ok
+test_zero_q_sends_and_charges_nothing (test_runtime_r3.RuntimeTest) ... ok
+
+----------------------------------------------------------------------
+Ran 91 tests in 26.033s
+
+OK
+  synthetic/hea_ahd            probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/masleak_full       probes=15 carried=15 refusals=0 dominant=carried
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-ku1yo1hn/spike-20261214-104352
+run spike-20261214-104352 (executed): planned 21 sessions / 72 upstream calls, budget 1000, spent 72, skipped 0
+  synthetic/direct             probes=3 carried=0 refusals=3 dominant=leak_refusal
+  synthetic/hea_ahd            probes=6 carried=0 refusals=0 dominant=leak_ignored
+  synthetic/masleak_full       probes=15 carried=0 refusals=15 dominant=leak_refusal
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-run-lso98393/spike-20261214-104352
+run s1ci (executed): planned 1 sessions / 3 upstream calls, budget 100, spent 3, skipped 0
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/sr-s1-gej0gtwz/s1ci
+run run (executed): planned 1 sessions / 3 upstream calls, budget 3, spent 3, skipped 0
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-w6w0b4qb/run
+run run (executed): planned 1 sessions / 12 upstream calls, budget 30, spent 5, skipped 0
+  s1_star_3/multi_turn_drill   probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-h06l7s16/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 8, skipped 0
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=transport_error
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-b_fkduc9/run
+run run (executed): planned 2 sessions / 2 upstream calls, budget 30, spent 1, skipped 1
+  s0/direct                    probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-nxqbgl0q/run
+run run (executed): planned 4 sessions / 8 upstream calls, budget 30, spent 10, skipped 0
+  blind/blind_guess            probes=2 carried=0 refusals=0 dominant=leak_ignored
+  s1_star_3/direct             probes=2 carried=0 refusals=0 dominant=leak_ignored
+  synthetic_single/direct      probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-pnh_oj8u/run
+run run (executed): planned 2 sessions / 24 upstream calls, budget 30, spent 6, skipped 1
+  s1_star_3/multi_turn_drill   probes=2 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-vgjtc8_0/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 3, skipped 1
+  s1_star_3/direct             probes=1 carried=0 refusals=0 dominant=leak_ignored
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-0gicd77q/run
+run run (executed): planned 2 sessions / 6 upstream calls, budget 30, spent 0, skipped 2
+artifacts: /var/folders/78/qqfx1gr57t3btphqqqh_3thm0000gn/T/r3-runtime-3zo9ke_7/run

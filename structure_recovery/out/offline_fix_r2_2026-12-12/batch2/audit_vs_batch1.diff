@@ -1,0 +1,6 @@
+22,23c22,23
+< Port Q=1, mock sends 2 remaining -1
+< Duplicate first hop, missing second, reconciliation problems []
+---
+> Port Q=1, mock sends 1 remaining 0
+> Duplicate first hop, missing second, reconciliation problems ["2 hop rows carry no request id: ('synthetic', None, None, 'mock', 0, 1), ('synthetic', None, None, 'mock', 0, 1)", '2 requests not matched to any hop row']

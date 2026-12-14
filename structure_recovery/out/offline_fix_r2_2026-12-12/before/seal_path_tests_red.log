@@ -1,0 +1,26 @@
+..FE....
+======================================================================
+ERROR: test_a_table_without_the_record_cannot_declare_itself_complete (tests.test_review_1212_batch1.SealingTest.test_a_table_without_the_record_cannot_declare_itself_complete)
+The record is not part of the grades: a table that was copied or
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 229, in test_a_table_without_the_record_cannot_declare_itself_complete
+    self.assertEqual((sealed["sessions"], sealed["unalignable"][0]["sessions"]), (0, []))
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'sessions'
+
+======================================================================
+FAIL: test_a_seal_from_the_grade_table_is_the_graders_seal (tests.test_review_1212_batch1.SealingTest.test_a_seal_from_the_grade_table_is_the_graders_seal)
+A caller that holds the grade table of the grader, and nothing
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Agent安全/Agent-blackbox/structure_recovery/tests/test_review_1212_batch1.py", line 207, in test_a_seal_from_the_grade_table_is_the_graders_seal
+    self.assertEqual(grade.submit(grader.table(), rule), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'rul[34 chars]er': None, 'nodes': [], 'edges': [], 'denied':[891 chars]': 0} != {'rul[34 chars]er': 'destination_scout', 'nodes': [], 'edges'[1585 chars]': 4}
+Diff is 4125 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+FAILED (failures=1, errors=1)

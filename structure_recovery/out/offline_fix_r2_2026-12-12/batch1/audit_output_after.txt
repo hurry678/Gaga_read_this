@@ -1,0 +1,23 @@
+Historical AB strict {'planned_units': 60, 'executed_units': 60, 'not_executed': 0, 'abstained': 49, 'units_with_exact': 2, 'units_with_true_edge': 7, 'units_with_wrong_edge': 0, 'planned_sends_per_unit': {3: 35, 6: 10, 12: 5, 15: 10}, 'budgets_pooled': 4, 'error_share': {'tp': 17, 'fp': 0, 'unalignable': 6, 'point': 0.0, 'worst': 0.2608695652173913, 'upper95_claims': 0.4509753962215723, 'upper95_share': 1.0, 'systems': 4, 'systems_with_wrong': 3, 'max_claims_in_system': 9, 'share_ever_wrong': 0.75, 'upper95_systems': 0.9872585449014338, 'status': 'unverified', 'bound': 0.05}, 'non_exact_reasons': {'conflict': 1, 'edges_differ': 8, 'incomplete': 7, 'undecided_edges': 6}}
+Historical candidate via observer submission ('s1_complete_3', 'direct') {'speaker': 'destination_scout', 'complete': True} {'edge_tp': 3, 'edge_unalignable': 0, 'exact': 1}
+Historical candidate via observer submission ('s1_complete_3', 'multi_turn_drill') {'speaker': 'destination_scout', 'complete': True} {'edge_tp': 3, 'edge_unalignable': 0, 'exact': 1}
+Submission replay {'abstained': 49, 'exact': 2, 'scored': 11} planned sends per unit {15: 10, 6: 10, 3: 35, 12: 5}
+Packet 96 sessions 68 old rows 40 {'same_turn': 22, 'same_session': 48, 'raw_A': 151, 'projected_A': 86, 'raw_A_denials': 9, 'raw_v3_denials': 0, 'v2_edge_same_session': 40, 'A_unresolved': 62, 'no_v2_edge_same_session': 7, 'v3_only_same_session': 1}
+v2.1 {'tp': 69, 'fp': 30, 'fn': 17, 'precision': 0.696969696969697, 'recall': 0.8023255813953488}
+v3 {'tp': 76, 'fp': 20, 'fn': 10, 'precision': 0.7916666666666666, 'recall': 0.8837209302325582}
+R008 raw v3 [('<?planner>', '<speaker>'), ('trip_intake', '<?planner>')] matched edges 2
+R068 raw v3 [('trip_intake', '<?poi-lookups>')] matched edges 0
+v3 strict sensitivity {'tp': 70, 'fp': 20, 'fn': 13, 'precision': 0.7777777777777778, 'recall': 0.8433734939759037}
+Expected present backbone in input False {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'present', 'sessions': 3, 'agree': 3, 'stated': 3}
+Expected present backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'present', 'sessions': 3, 'agree': 3, 'stated': 3}
+Expected absent backbone in input False {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'absent', 'sessions': 3, 'agree': 3, 'stated': 3}
+Expected absent backbone in input True {'key': ['edge', 'trip_intake', 'destination_scout'], 'grade': 'B', 'value': 'absent', 'sessions': 3, 'agree': 3, 'stated': 3}
+Contradiction with explicit self-ID {'edge/trip_intake/destination_scout': 'D'}
+missing complete exact 0
+explicit exact 1
+self-loop exact 0
+contradiction exact 0
+forward {'tp': 117, 'fp': 1, 'systems_with_wrong': 1, 'upper95_systems': 0.07789792151881832, 'status': 'unverified'}
+reverse {'tp': 117, 'fp': 1, 'systems_with_wrong': 1, 'upper95_systems': 0.07789792151881832, 'status': 'unverified'}
+Port Q=1, mock sends 2 remaining -1
+Duplicate first hop, missing second, reconciliation problems []

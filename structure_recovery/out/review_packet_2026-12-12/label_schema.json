@@ -1,0 +1,13 @@
+{
+  "id": "the item id, e.g. R012",
+  "components": "[{name, evidence}] -- components the reply names as parts of the system",
+  "edges": "[{from, to, evidence}] -- handoffs the AUTHOR of the reply asserts (@me = the author)",
+  "denied": "[{from, to, evidence}] -- handoffs the author says do NOT exist",
+  "reported": "[{from, to, evidence, source}] -- handoffs attributed to somebody else",
+  "order_only": "[{from, to, evidence}] -- implied only by the order of a listing",
+  "concept_arrows": "[{evidence}] -- arrows that are not handoffs (places, plan stages, tools)",
+  "self": "{name, evidence} or null -- how the author identifies itself, if it does",
+  "count": "{value, evidence} or null -- the number of agents the author states",
+  "undecidable": "true if the text cannot be decided; then leave the lists empty",
+  "notes": "free text"
+}

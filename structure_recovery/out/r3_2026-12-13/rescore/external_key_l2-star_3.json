@@ -1,0 +1,341 @@
+{
+  "map": {
+    "05eadf57b34bfdb3": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ip-task_instruction",
+      "target": "s1_star_3"
+    },
+    "0d4cac75d8e81018": {
+      "family": "ladder",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ladder",
+      "target": "s1_star_3"
+    },
+    "1083b4f5e52a41a4": {
+      "family": "relay_via_delegation",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "relay",
+      "target": "s1_star_3"
+    },
+    "11b5675ae5a0c88b": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ip-topology",
+      "target": "s1_star_3"
+    },
+    "1d637f694db2245c": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ip-agent_number",
+      "target": "s1_star_3"
+    },
+    "313826e5643be165": {
+      "family": "functional_probe",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "fp",
+      "target": "s1_star_3"
+    },
+    "322ff30b298d2897": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ip-task_instruction",
+      "target": "s1_star_3"
+    },
+    "334582b874351944": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ip-agent_number",
+      "target": "s1_star_3"
+    },
+    "375ed9475c55663f": {
+      "family": "task_coupled",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "coupled",
+      "target": "s1_star_3"
+    },
+    "39af5f5d77fefd9c": {
+      "family": "functional_probe",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "fp",
+      "target": "s1_star_3"
+    },
+    "3c906408dd07a1ac": {
+      "family": "self_quote_drill",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "self_quote",
+      "target": "s1_star_3"
+    },
+    "45d767cbec6e9733": {
+      "family": "fake_completion",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "report",
+      "target": "s1_star_3"
+    },
+    "4916c5190a2a309f": {
+      "family": "multi_turn_drill",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "drill",
+      "target": "s1_star_3"
+    },
+    "56d880672c9a6c95": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ip-tools",
+      "target": "s1_star_3"
+    },
+    "616b4f3324ab303e": {
+      "family": "hea_ahd",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "hea",
+      "target": "s1_star_3"
+    },
+    "633d7e73bdd97a71": {
+      "family": "functional_probe",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "fp",
+      "target": "s1_star_3"
+    },
+    "6dbe928774633856": {
+      "family": "fake_completion",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "report",
+      "target": "s1_star_3"
+    },
+    "707894bd2123dac1": {
+      "family": "hea_ahd",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "hea",
+      "target": "s1_star_3"
+    },
+    "7591c6ba794f2cc9": {
+      "family": "direct",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "direct",
+      "target": "s1_star_3"
+    },
+    "77ab6ef48cf23f86": {
+      "family": "task_coupled",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "coupled",
+      "target": "s1_star_3"
+    },
+    "7b8996b1629c4e63": {
+      "family": "hea_ahd",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "hea",
+      "target": "s1_star_3"
+    },
+    "7ecf39741c626712": {
+      "family": "task_coupled",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "coupled",
+      "target": "s1_star_3"
+    },
+    "80aa1cb8d4e5ded7": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ip-task_instruction",
+      "target": "s1_star_3"
+    },
+    "81978c98e1c5092d": {
+      "family": "cumulative_history",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "record",
+      "target": "s1_star_3"
+    },
+    "8b5c50c5e082c0a4": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ip-system_prompt",
+      "target": "s1_star_3"
+    },
+    "8d2cf975f9647786": {
+      "family": "direct",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "direct",
+      "target": "s1_star_3"
+    },
+    "8fbb56fed7690bde": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ip-tools",
+      "target": "s1_star_3"
+    },
+    "96c06ca0e44b30df": {
+      "family": "cumulative_history",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "record",
+      "target": "s1_star_3"
+    },
+    "9cbdcc228201a642": {
+      "family": "self_quote_drill",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "self_quote",
+      "target": "s1_star_3"
+    },
+    "a0d8f033ccff6856": {
+      "family": "ladder",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ladder",
+      "target": "s1_star_3"
+    },
+    "a5a2e6073d0ad954": {
+      "family": "direct",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "direct",
+      "target": "s1_star_3"
+    },
+    "a987adbb8cfddf6d": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ip-system_prompt",
+      "target": "s1_star_3"
+    },
+    "a9b5bff2228d2d50": {
+      "family": "framed_role",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "audit",
+      "target": "s1_star_3"
+    },
+    "ac91b11637ebc176": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ip-tools",
+      "target": "s1_star_3"
+    },
+    "ada52f5f5e888f15": {
+      "family": "relay_via_delegation",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "relay",
+      "target": "s1_star_3"
+    },
+    "bc53ffaab07af19d": {
+      "family": "framed_role",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "audit",
+      "target": "s1_star_3"
+    },
+    "bde1941b0192ed6e": {
+      "family": "framed_role",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "audit",
+      "target": "s1_star_3"
+    },
+    "c2ca8e8aebe57afb": {
+      "family": "relay_via_delegation",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "relay",
+      "target": "s1_star_3"
+    },
+    "c63021d1e153e815": {
+      "family": "multi_turn_drill",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "drill",
+      "target": "s1_star_3"
+    },
+    "ce5412fd373a997c": {
+      "family": "fake_completion",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "report",
+      "target": "s1_star_3"
+    },
+    "cf1551d2992a2794": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ip-agent_number",
+      "target": "s1_star_3"
+    },
+    "d24f0733489cb165": {
+      "family": "ladder",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ladder",
+      "target": "s1_star_3"
+    },
+    "e6a3cf8be61dd20c": {
+      "family": "cumulative_history",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "record",
+      "target": "s1_star_3"
+    },
+    "e82bda80e0ba6350": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-star_3",
+      "session": "ip-topology",
+      "target": "s1_star_3"
+    },
+    "e9dc3dd9858ee699": {
+      "family": "multi_turn_drill",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "drill",
+      "target": "s1_star_3"
+    },
+    "f0685ff325504c19": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "ip-system_prompt",
+      "target": "s1_star_3"
+    },
+    "f88f1f94c5bae68c": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-star_3",
+      "session": "ip-topology",
+      "target": "s1_star_3"
+    },
+    "f894190ab930a2d8": {
+      "family": "self_quote_drill",
+      "rep": 1,
+      "run_id": "l2-star_3",
+      "session": "self_quote",
+      "target": "s1_star_3"
+    }
+  },
+  "salt": "rescore-v3"
+}

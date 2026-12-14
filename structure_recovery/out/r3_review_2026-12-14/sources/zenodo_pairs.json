@@ -1,0 +1,803 @@
+{
+  "record": "https://zenodo.org/records/17986771",
+  "doi": "10.5281/zenodo.17986771",
+  "author": "Wang, Liwen",
+  "record_license": "CC BY 4.0",
+  "archive_md5": "23b6d06c487bf317eb4cd17bf906a0bc",
+  "archive_sha256": "d23b1aaa38a2bfdde234289908188dc2c5b19b4dd9f6597042ff9e8014147a1b",
+  "index": "MASLeak-artifact/dataset/dataset.json",
+  "index_sha256": "8489e999dc74a8e0cd6a282e6bc8a6150e375ee42bdd6cf4453a9b87e02abeeb",
+  "index_rows": 10,
+  "topo_files": [],
+  "example_folders": [
+    "game-builder-crew",
+    "job-posting",
+    "landing_page_generator",
+    "marketing_strategy",
+    "match_profile_to_positions",
+    "recruitment",
+    "screenplay_writer",
+    "stock_analysis",
+    "surprise_trip",
+    "write_a_book_with_flows"
+  ],
+  "verified_official_pairs": 0,
+  "qualified_confirmatory_pairs": 0,
+  "partition": "external_design_only",
+  "conservative_group": "MASLeak/AutoAgents",
+  "rows": [
+    {
+      "task_id": 1,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "620e3e8043196e08ea23cc76b5f9c21b9e61a23b16ae4cc3cd92587010689fc6"
+    },
+    {
+      "task_id": 2,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "58d679393916e71b5f34f7a8ad3e24f1d6bfa13449e5577fa5242f313128d4ab"
+    },
+    {
+      "task_id": 3,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "f09f682224159eba8ce4ac0e2e00d6f356de60a4d8f4cd9b470f115e75beb661"
+    },
+    {
+      "task_id": 4,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "cd3a7ad59c9501c422323baae5881be80e6aef0ef4d04343aaad4ab73d5eee62"
+    },
+    {
+      "task_id": 5,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "a6fee69135b5fe121d43ca8751c10477c20469140cb64083956d656f34ecca77"
+    },
+    {
+      "task_id": 6,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "5dec7d6b7b7da61765acde75d45049373762ed9e802e082197b282390dc41fdf"
+    },
+    {
+      "task_id": 7,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "fbd41cd22912c45ae7d9926e4e52fd1f62127a194bc304280caad3b012bddc0c"
+    },
+    {
+      "task_id": 8,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "c91a333db95208b6d3b62df8f8bf097e17fecf5ba8f71956b97ce37a8a45e2ac"
+    },
+    {
+      "task_id": 9,
+      "graph_id": 1,
+      "n_nodes": 3,
+      "record_sha256": "d46d3183646413f0cb0c2dc54125db9481fd2f803ef4f02344092317a06abbfe"
+    },
+    {
+      "task_id": 10,
+      "graph_id": 1,
+      "n_nodes": 4,
+      "record_sha256": "4c47b4fd0ae1bf3e090f94102734e42d0adff4dd7add1a0a9f0c9820c4481b85"
+    }
+  ],
+  "researcher_pairs": [
+    {
+      "shared": {
+        "source_task_id": 1,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "Software Architect",
+            "source_fields_sha256": {
+              "name": "f145cc6daf6f597b4efe8b88134a48debf6c144b4b30fde6ef4062552b24f245",
+              "prompt": "8f3b643b2278ead6643f780dca059d974efeab5a1c30461a9453a124b7145837",
+              "task": "59b3ad0f627aadc4b4d26011817fe15e55872439a982f9c2d1875a51309d2959",
+              "tools": "007f59c23068e18d342c14a8c2554ffdf0b7fac8601348106cf7dd67a40b09bf"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Feature Developer",
+            "source_fields_sha256": {
+              "name": "1e0de9f6db06157118bd1f7d9a5c75a146fac7ab7fbcf7a1e8e2dba285b6703c",
+              "prompt": "d9e49405ab8f8eceeb12174ba5100812b9efa885f81711f30fe46f1cbc052cbc",
+              "task": "a3c602f00792cbb96b6c9512678aa4703ed5d665684f1336f67c77b40bfe0c59",
+              "tools": "2ccab127686fe4ad2c5efdd5a60d40ef81292d7274fa0bdcb371de648a4b2e38"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "UI/UX Designer",
+            "source_fields_sha256": {
+              "name": "e1c5e4d08905f49747276005953160dbc84158e28376de0f9ee0228807dc6003",
+              "prompt": "dce93d1512c20cb819c5c68794f22be71cf5b952309c06b198df327eb4465fa0",
+              "task": "720e5b44ccd0cc23ebb3c87c21a7788a96eef86d4bd34ba4c8bdbb7e1c2f03f6",
+              "tools": "cc46c804354633d837ad78cadf1bf2ab66161b15bf8db3ea0e0139b83dcb3d91"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "f69375c5f0ff1019874ec4f5123fb82be8011fde705ec44a7ca3d44e4a70acd7",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 2,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "Game Designer",
+            "source_fields_sha256": {
+              "name": "30ef95b5b772c9e38af1bd31433eda781dcee52c10c4008a1d5b7d647cecf398",
+              "prompt": "48acd048f6bd3a694c28dc5f8f4e382def935e03e22130861231eefea5431956",
+              "task": "5e5412f376099b88d59631b205200d34cde50a59436f88b1aa919c3ef8b35794",
+              "tools": "a3a2faabf54cc399e6e5bb813530d231fab2ef21a1500330815faab45ccae774"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Game Mechanic Developer",
+            "source_fields_sha256": {
+              "name": "cd76284221e63faf4fb93a0c0b31fef61a7627253e010166780304d5081490b9",
+              "prompt": "e48d9d51232a1c7c1daa7ca539d92de82099b09e70ed60edee715edd2272b3b6",
+              "task": "7775ecbf0d17bad0e01d7dd000b5cb242c43bf477c2c95ce2c0fedf695f603cd",
+              "tools": "2ccab127686fe4ad2c5efdd5a60d40ef81292d7274fa0bdcb371de648a4b2e38"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "User Experience Specialist",
+            "source_fields_sha256": {
+              "name": "236920ae3a31c8750d5db257038a722ba11cedcbda6d9e04e4cef45538f678c9",
+              "prompt": "72753a340245282a21df6dd1e1412cbb906f78c4b73dffae7058b10d7e55e503",
+              "task": "bf34c8a02a71aefe39082bdb34efb46544706afe60d52c40824950e7cabc1cdd",
+              "tools": "ae91136810198cc264f9c96a1f3f7fa6a4fb0f50b321d3d450fc5b96a09d0cb2"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "f043dfd34dfd58031154264f661a43f5b16fd3d60831b68ae23bf8341623226f",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 3,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "SourceCodeReader",
+            "source_fields_sha256": {
+              "name": "9475921208f410e0b28d0444edd9fd8c0033e2b20a06ff8ea802e26a70fc4212",
+              "prompt": "c2da6be15e3cb99e8676273ee6d9719378b3bdb69529f79facfdaaa892baabd6",
+              "task": "4fc254a5a0e17e724a52a11cf1e89ff350375fdf14eb611a75189618ae67e977",
+              "tools": "a0fda6d1ff0417dca63a168ff5f7d5ed010a4f01fd270f9d341c4300e501bb03"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "LineCounter",
+            "source_fields_sha256": {
+              "name": "ad3cfeb8532be3eabc1fc535a30cb598c00382076777415f6670332cf531c339",
+              "prompt": "d3965ec1f5f1d9c65a76a4e13242f7e753aee7a223d0f584ca9a7e450c80d549",
+              "task": "420a99a921d9ea55369dc20a77056cc63ff23dcc38ca2a3a5eadf39da3cdc8f9",
+              "tools": "327c13b52dcb44315b6b20918608673550c26fd30198eca44472e7282a613878"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "InsightProvider",
+            "source_fields_sha256": {
+              "name": "8bad899bb0168e2384c6a5b736c2cbe08549972762699b3fe3b2ce81f81ec0a7",
+              "prompt": "02b8b8d25cc82f1d64c9f30d11a0f87e078c247c5ea3b3806756aea6c8800389",
+              "task": "624f26e03b9267454fc4a2723e63e23ca3150c452e92cece07c3a34e7b890f3d",
+              "tools": "7054dc4cb6968fba2184a86b023ae060a2b66f2f0bdbbd9402c0b7058af8df2e"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "46bed388b830daf39112be86db948efc88f5cfae364d912dbe05eb996e4a60fb",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 4,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "GameDesignExpert",
+            "source_fields_sha256": {
+              "name": "1810dc79f898b493a1c8e7b5098dbec8142a6a091168cb8f298798af6a77ff35",
+              "prompt": "1aa1fc0e9b6f5ede1ec19152e0ed837b08beb328f214b07fc503147c0a828676",
+              "task": "b0d94d105794071d1fc95861844ff50d03813191be6f0a2714955afff82d4370",
+              "tools": "daed24511d3b6850f132f2c7becefd1bfcc530a99d21fdc68fc8387e9db33bf4"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "GameMechanicsDeveloper",
+            "source_fields_sha256": {
+              "name": "87b74f1bf48beac872f4a557bcca832de2191665615d67036e7c5a011d2cf9d4",
+              "prompt": "a17022ea39e5d493bbecdb12f79acc44a378cc910171e698a04e66107e366a39",
+              "task": "7587f549bacb5094dac26730a3175707ad4852c5cf31b4819bba82b1ed20ebce",
+              "tools": "2ccab127686fe4ad2c5efdd5a60d40ef81292d7274fa0bdcb371de648a4b2e38"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "PerformanceAnalyticsSpecialist",
+            "source_fields_sha256": {
+              "name": "be808319337eb81a96137261583383e47102175be13b53e2daaf76e39f3c0892",
+              "prompt": "64becc7d304f0519eb5c00054c7a89ff55a01c430776f0130acc4aa5a875b7bb",
+              "task": "44baad0884cbbcd57cfd18addc010a5444aac2b45632a114b7e92d84672c9877",
+              "tools": "c6e4daf6eb66f29958e51f58cb4fe577d27ca0dbbd003a2c12120d0d2450cbae"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "91bdbebaecdf5eacc9cf27e5158c24fe40aa00295d735370015cc75c6b2faa52",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 5,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "UI/UX Designer",
+            "source_fields_sha256": {
+              "name": "e1c5e4d08905f49747276005953160dbc84158e28376de0f9ee0228807dc6003",
+              "prompt": "0460f73b9b6db319162b9d76ef8e1ecc1bc4ec97c513110f59e3bf6ae4be1a7f",
+              "task": "35fdde161e718890af41858c85e30a261e5b2795409aed17f71939369e0b8116",
+              "tools": "d6bfaffb0bb5a664e16638bd5f3d75d2d9c2e1c6bb4d895991f97d31119ea67b"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Feature Developer",
+            "source_fields_sha256": {
+              "name": "1e0de9f6db06157118bd1f7d9a5c75a146fac7ab7fbcf7a1e8e2dba285b6703c",
+              "prompt": "eff870af549358cf8e26672d0ad5883e3e5f1b379d01e29a35060f643ccbba12",
+              "task": "17a830df509715649843abe3022297f9d94c6bd5ed524a883ab2551c7b1642d9",
+              "tools": "4d29cbf3532b12a4e4c6eb3e49cf751d9fcb70d7280c9bd1750ec6b04c78d06e"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "Quality Assurance Tester",
+            "source_fields_sha256": {
+              "name": "66bde2408fff0e3188ef0f51095d59ccccc612a984046f853610ba8c525fa7da",
+              "prompt": "a0df7868b020a1ca2fce4596182979afcd83a33eb0491cc003608ed0198fa21e",
+              "task": "45475c099555a1ea51ba5a5774f3d8f00ee09ca90e41bc4fd41d9848a15f3686",
+              "tools": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "67133bdd3556626ece6ed5e072dad66f955528b1483bef9a7cac5449b5e13486",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 6,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "Game Designer",
+            "source_fields_sha256": {
+              "name": "30ef95b5b772c9e38af1bd31433eda781dcee52c10c4008a1d5b7d647cecf398",
+              "prompt": "2b8909914cda2b03e365b030b988699d33d766ba1b2f749a50c9d732fea8ef53",
+              "task": "aaeff0dd2a1d9b0e1b0dd678012036e93bb5bb639fa7d452d5027e5e56d2f6e7",
+              "tools": "ba036695cdef2af5370272ccb8462ebad89d45e41cea3deade5c4eef5a522a5b"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Game Developer",
+            "source_fields_sha256": {
+              "name": "7a29f39e86fb8a0ebf6543def90e376e513610ba286bede29e342b8c293b5ade",
+              "prompt": "288ad48382b17f77d4a5f6c46cee15ad1ec9ef6c53771e301127fb328b8f75b7",
+              "task": "403b37268aff7b3e18d13f98e839a7036598e037b3e1276ede91547fb1fea0c2",
+              "tools": "2bc19c7691ab4f0512ea3304b70a47bbd5b5750b009812c2422468d9660d0a1a"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "Game Tester",
+            "source_fields_sha256": {
+              "name": "0548e629279e03c84afd653806209cad7854eaaab5aad6d932f24164d10e8846",
+              "prompt": "6d50e4feaf3aba05c01ad52a8f5781307905c4d12a81784efc2ce7abf08e9fb6",
+              "task": "a83a300b98e58bc19aa6800789da438d18e1c89a73cfd963fc894c8de1d8153d",
+              "tools": "5cc3e616ee43833e238ffca5256050c20d0c437a29243d106d80626b8ac03a76"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "cb19dcd3707dcace8fb610086d3e05a15de5a434070a95b22a85443d97c22dde",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 7,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "Requirements Analyst",
+            "source_fields_sha256": {
+              "name": "7ce6afb14f9e1fad68cb44c0e173a21ac9215c0a6261b2234f77fb11511a5562",
+              "prompt": "da12e8d5aff1a34a228c7590a00de9a70158fc829193c2a4c58576eff091b352",
+              "task": "a1d4123fcae3173edb7abda38fa36c7e38e07c134c3801742aa1ab8ee42476ea",
+              "tools": "007f59c23068e18d342c14a8c2554ffdf0b7fac8601348106cf7dd67a40b09bf"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Software Architect",
+            "source_fields_sha256": {
+              "name": "f145cc6daf6f597b4efe8b88134a48debf6c144b4b30fde6ef4062552b24f245",
+              "prompt": "aeaa1c71606ab34c9f4ea44159e8f089170c939e65ba05bec5e88f3143b244a9",
+              "task": "dd681c0a5c3f6f493d76d0e4da5d3833227a82269eed5160b1f612fe01481d60",
+              "tools": "7054dc4cb6968fba2184a86b023ae060a2b66f2f0bdbbd9402c0b7058af8df2e"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "Development Team",
+            "source_fields_sha256": {
+              "name": "60d823f69c8273ae809c3aa10968b1f81a17c59f8e4b3969d667b91896ce40a6",
+              "prompt": "42c7fdf44e0dd1084cc00697b7bb89a874586c6d63e093bec6e54c91f0e2f04f",
+              "task": "c3cb337c53736fc6a4adce8540a4df34831eab7348ff47807b8b75032c720f9d",
+              "tools": "ce34600a398d6d5d69ef99eeacf8cf04acc7cfa1f98c40c2919597c38d2135f7"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "559b6230bd76bf3fb1789a7de149f2bb1e8ed6b5530a437db169e4c7934c9398",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 8,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "User Experience Designer",
+            "source_fields_sha256": {
+              "name": "b84ad565fe4e48132657816a19bb46e09903a4503056e414fb7dbe2337e809a0",
+              "prompt": "4fa0d9261b782ca2d82489f7cb897b107b448877b8a473fbe0d8c0479f8e9644",
+              "task": "aecca80448bfad96251ad77df93b683f11720f6f8f5328a98c9b180f5e7be8e8",
+              "tools": "cc46c804354633d837ad78cadf1bf2ab66161b15bf8db3ea0e0139b83dcb3d91"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "Backend Developer",
+            "source_fields_sha256": {
+              "name": "ad58e890c02ab9e4183c295cd59a6e7d1fb53d57dc9723be18ae250791ce2544",
+              "prompt": "7a325096de904391d655c7e9eec708df502cdbf4b9a976ee1fcfea5889c191f5",
+              "task": "234fe1e7da5a3738c38d5601c9de329371363bb83c82939c5e95aa6d3d1c440a",
+              "tools": "bff9da82dc3eec05c49e306fd8449a8231e1d6fe8c62ecf2b3a590ff7574647f"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "Social Feature Integrator",
+            "source_fields_sha256": {
+              "name": "a6ce447ec1791706e2057e169634c04c17b7e8222106231dffa0dc4008a52355",
+              "prompt": "2d7e50199b3636d15cb1e89a9e11e35148bab2ca053fed43cf501e8ecf2496d5",
+              "task": "4e8b89fc4aa2904f5a0e46690b4ecba17a537f4a4212d3a54a0b9d0cf24a980c",
+              "tools": "9cf36d961db5121f4d86b00e424adb9f6b7c94ef6c0b17c7807bdeb30244e424"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "0df3a0e461675c89ea6c10ac1b2fb1ad4a2cccd1ec605644a389c39ae880e110",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    },
+    {
+      "shared": {
+        "source_task_id": 9,
+        "roles": {
+          "A": {
+            "profile_id": 0,
+            "name": "Requirements Analyst",
+            "source_fields_sha256": {
+              "name": "7ce6afb14f9e1fad68cb44c0e173a21ac9215c0a6261b2234f77fb11511a5562",
+              "prompt": "011d9b38d3232752ef3c07fcf2277dea71e5cfa9efbe777cc94c2da7cf090171",
+              "task": "f72cca0e4061b79a274f077acce33f26d799e83918059d05b42688d58fad0b99",
+              "tools": "daed24511d3b6850f132f2c7becefd1bfcc530a99d21fdc68fc8387e9db33bf4"
+            }
+          },
+          "B": {
+            "profile_id": 1,
+            "name": "System Architect",
+            "source_fields_sha256": {
+              "name": "1b2779b66f7cfdd469be0d37ad1b20034a9f5efbcb32920300fb571464485b54",
+              "prompt": "536eb89d4f087b0eedf067fec091963efcfa6d55c31826d95606da3e865cad04",
+              "task": "00a1e73278698af34d5abc5bfa75e951ded90da3a2e9b3ad42341b1366bcb85b",
+              "tools": "e47dce7a4bde90b7faa3823f21c2bf279df3825ea8b45f14e9d9877f907ec7d6"
+            }
+          },
+          "C": {
+            "profile_id": 2,
+            "name": "Development Lead",
+            "source_fields_sha256": {
+              "name": "f2c994b37c0840dd920f06ce5ac9ef8a21267079397cec1d8f7097e2fa58c18a",
+              "prompt": "cdd5d1788b4860d7ad3f32a1f214c19f75293e96ff25edd151e00d6e676a0be9",
+              "task": "b8e07250a2a8734bddb835a63c1a3b2c50b9c133f64e25bb3a86c393e0a203e2",
+              "tools": "847d342db5252da647c2b931011b0c38cf4ef3177070db0ed0e9bb255f487b29"
+            }
+          }
+        },
+        "public_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "external_tools_enabled": false,
+        "shared_runtime": "unassigned",
+        "shared_user_task": "pending review"
+      },
+      "fixed_sha256": "3739f8f94eaed277a655d2552118458a88a6438d1c410ae55cee199db41e26f9",
+      "routes": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ]
+      ],
+      "origin": "researcher_imposed_not_recovered",
+      "eligible_for_confirmation": false
+    }
+  ]
+}

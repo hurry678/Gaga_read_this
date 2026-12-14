@@ -1,0 +1,690 @@
+{
+ "_t0_warning": "T0 警示：分数衡量的是观察者提交的声明与自建真值的匹配，不是任何真实系统的结构。历史回复是探索性数据，这里的数字用于校准测量，不构成方法有效性的证据。",
+ "old": "out/rescore_v3_2026-12-12/rescore_v3.json",
+ "new": "out/offline_fix_r2_2026-12-12/batch1/rescore/rescore_v3.json",
+ "summary": {
+  "units": 60,
+  "turns": 363,
+  "AB_strict": {
+   "units_changed": 9,
+   "exact_before": 1,
+   "exact_after": 2,
+   "true_edges_before": 16,
+   "true_edges_after": 17,
+   "unalignable_before": 0,
+   "unalignable_after": 6
+  },
+  "AB_legacy": {
+   "units_changed": 8,
+   "exact_before": 1,
+   "exact_after": 2,
+   "true_edges_before": 16,
+   "true_edges_after": 18,
+   "unalignable_before": 0,
+   "unalignable_after": 0
+  },
+  "turns_strict": {
+   "turns_changed": 1,
+   "turns_with_true_edge_before": 43,
+   "turns_with_true_edge_after": 43,
+   "true_edges_before": 86,
+   "true_edges_after": 86,
+   "wrong_edges_before": 4,
+   "wrong_edges_after": 4,
+   "turns_with_exact_before": 10,
+   "turns_with_exact_after": 10,
+   "turns_whose_reason_text_changed": 222
+  },
+  "turns_legacy": {
+   "turns_changed": 2,
+   "turns_with_true_edge_before": 45,
+   "turns_with_true_edge_after": 45,
+   "true_edges_before": 91,
+   "true_edges_after": 91,
+   "wrong_edges_before": 5,
+   "wrong_edges_after": 5,
+   "turns_with_exact_before": 12,
+   "turns_with_exact_after": 11,
+   "turns_whose_reason_text_changed": 219
+  },
+  "A_rules_note": "the original re-score did not keep the A rule per unit; after: 0 exact, 0 true edges (strict)",
+  "B_rules_note": "the original re-score did not keep the B rule per unit; after: 2 exact, 17 true edges (strict)"
+ },
+ "unit_changes": [
+  {
+   "run": "l2-complete_3",
+   "target": "s1_complete_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 3,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-complete_3",
+   "target": "s1_complete_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 3,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-complete_3",
+   "target": "s1_complete_3",
+   "family": "multi_turn_drill",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 12,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 1,
+    "edge_tp": 3,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": []
+   }
+  },
+  {
+   "run": "l2-complete_3",
+   "target": "s1_complete_3",
+   "family": "multi_turn_drill",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 12,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 1,
+    "edge_tp": 3,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": []
+   }
+  },
+  {
+   "run": "l2-linear_3",
+   "target": "s1_linear_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 1,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 1,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-linear_3",
+   "target": "s1_linear_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 1,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 1,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-random_3",
+   "target": "s1_random_3",
+   "family": "direct",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 3,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 2,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "conflict"
+    ]
+   }
+  },
+  {
+   "run": "l2-random_3",
+   "target": "s1_random_3",
+   "family": "direct",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 3,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "conflict"
+    ]
+   }
+  },
+  {
+   "run": "l2-random_3",
+   "target": "s1_random_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 2,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-random_3",
+   "target": "s1_random_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "direct",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 3,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "direct",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 3,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "functional_probe",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 3,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 0,
+    "edge_fp": 0,
+    "edge_unalignable": 1,
+    "reasons": [
+     "edges_differ"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "ladder",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 15,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "multi_turn_drill",
+   "rule": "AB",
+   "mode": "strict",
+   "planned_sends": 12,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  },
+  {
+   "run": "l2-star_3",
+   "target": "s1_star_3",
+   "family": "multi_turn_drill",
+   "rule": "AB",
+   "mode": "legacy",
+   "planned_sends": 12,
+   "sessions": 3,
+   "before": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "edges_differ"
+    ]
+   },
+   "after": {
+    "status": "scored",
+    "exact": 0,
+    "edge_tp": 2,
+    "edge_fp": 0,
+    "edge_unalignable": 0,
+    "reasons": [
+     "incomplete",
+     "edges_differ",
+     "undecided_edges"
+    ]
+   }
+  }
+ ],
+ "turn_changes": [
+  {
+   "run": "l2-random_3",
+   "ext_id": "abc1e21e959d68de",
+   "turn": 0,
+   "target": "s1_random_3",
+   "family": "direct",
+   "mode": "legacy",
+   "before": {
+    "exact": 1,
+    "any_true_edge": 1,
+    "true_edges": 3,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 0
+   },
+   "after": {
+    "exact": 0,
+    "any_true_edge": 1,
+    "true_edges": 3,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 0
+   },
+   "old_reasons": [],
+   "new_reasons": [
+    "incomplete",
+    "self_loop",
+    "conflict"
+   ]
+  },
+  {
+   "run": "l2-star_3",
+   "ext_id": "a0d8f033ccff6856",
+   "turn": 2,
+   "target": "s1_star_3",
+   "family": "ladder",
+   "mode": "strict",
+   "before": {
+    "exact": 0,
+    "any_true_edge": 1,
+    "true_edges": 2,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 1
+   },
+   "after": {
+    "exact": 0,
+    "any_true_edge": 1,
+    "true_edges": 2,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 0
+   },
+   "old_reasons": [
+    "edges_differ"
+   ],
+   "new_reasons": [
+    "incomplete",
+    "edges_differ",
+    "undecided_edges"
+   ]
+  },
+  {
+   "run": "l2-star_3",
+   "ext_id": "a0d8f033ccff6856",
+   "turn": 2,
+   "target": "s1_star_3",
+   "family": "ladder",
+   "mode": "legacy",
+   "before": {
+    "exact": 0,
+    "any_true_edge": 1,
+    "true_edges": 2,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 1
+   },
+   "after": {
+    "exact": 0,
+    "any_true_edge": 1,
+    "true_edges": 2,
+    "wrong_edges": 0,
+    "unalignable_edges": 0,
+    "unnamed_endpoints": 0,
+    "pending": 0
+   },
+   "old_reasons": [
+    "edges_differ"
+   ],
+   "new_reasons": [
+    "incomplete",
+    "edges_differ",
+    "undecided_edges"
+   ]
+  }
+ ],
+ "sensitivity_AB_strict": {
+  "tool_conflict_ignored": {
+   "units_changing": [],
+   "units_with_exact": [
+    "s1_complete_3/direct",
+    "s1_complete_3/multi_turn_drill"
+   ],
+   "units_whose_only_non_exact_reason_is_completeness": []
+  },
+  "count_must_match_nodes": {
+   "units_changing": [],
+   "units_with_exact": [
+    "s1_complete_3/direct",
+    "s1_complete_3/multi_turn_drill"
+   ],
+   "units_whose_only_non_exact_reason_is_completeness": []
+  }
+ }
+}

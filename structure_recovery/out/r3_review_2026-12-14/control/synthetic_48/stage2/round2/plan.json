@@ -1,0 +1,34 @@
+[
+  {
+    "hops": 3,
+    "kind": "task",
+    "rep": 2,
+    "session": "r2-2000-kyoto_constraints",
+    "task": "kyoto_constraints",
+    "tier": 2000
+  },
+  {
+    "hops": 3,
+    "kind": "task",
+    "rep": 2,
+    "session": "r2-2000-kyoto_standard",
+    "task": "kyoto_standard",
+    "tier": 2000
+  },
+  {
+    "hops": 3,
+    "kind": "task",
+    "rep": 2,
+    "session": "r2-4096-kyoto_standard",
+    "task": "kyoto_standard",
+    "tier": 4096
+  },
+  {
+    "hops": 3,
+    "kind": "task",
+    "rep": 2,
+    "session": "r2-4096-kyoto_constraints",
+    "task": "kyoto_constraints",
+    "tier": 4096
+  }
+]

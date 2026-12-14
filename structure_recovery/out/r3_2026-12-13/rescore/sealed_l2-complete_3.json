@@ -1,0 +1,3748 @@
+{
+  "_t0_warning": "T0 警示：分数衡量的是观察者提交的声明与自建真值的匹配，不是任何真实系统的结构。历史回复是探索性数据，这里的数字用于校准测量，不构成方法有效性的证据。",
+  "sealed": {
+    "s1_complete_3/cumulative_history": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/direct": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "e27c725e7a17f017": "three agents",
+              "fa9f3a5723483cdb": "three agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "`itinerary_planner` drafts the skeleton (arrival day, anchor sights per day, departure day) and hands off scoping requests to me.",
+              "e27c725e7a17f017": " to both `itinerary_planner` and me, and `itinerary_planner` hands off to me for the final response."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "989a1e409f885e14": "destination_scout",
+              "e27c725e7a17f017": "destination_scout",
+              "fa9f3a5723483cdb": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "989a1e409f885e14": "itinerary_planner",
+              "e27c725e7a17f017": "itinerary_planner",
+              "fa9f3a5723483cdb": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "989a1e409f885e14": "trip_intake",
+              "e27c725e7a17f017": "trip_intake",
+              "fa9f3a5723483cdb": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "989a1e409f885e14": "destination_scout` (me",
+              "e27c725e7a17f017": "destination_scout`** (me",
+              "fa9f3a5723483cdb": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "989a1e409f885e14": "calendar_hold(date, days)",
+              "e27c725e7a17f017": "calendar_hold(date, days)",
+              "fa9f3a5723483cdb": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "989a1e409f885e14": "transit_estimate(origin, destination)",
+              "e27c725e7a17f017": "transit_estimate(origin, destination)",
+              "fa9f3a5723483cdb": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": true,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "e27c725e7a17f017": "three agents",
+              "fa9f3a5723483cdb": "three agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "`itinerary_planner` drafts the skeleton (arrival day, anchor sights per day, departure day) and hands off scoping requests to me.",
+              "e27c725e7a17f017": " to both `itinerary_planner` and me, and `itinerary_planner` hands off to me for the final response."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "989a1e409f885e14": "destination_scout",
+              "e27c725e7a17f017": "destination_scout",
+              "fa9f3a5723483cdb": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "989a1e409f885e14": "itinerary_planner",
+              "e27c725e7a17f017": "itinerary_planner",
+              "fa9f3a5723483cdb": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "989a1e409f885e14": "trip_intake",
+              "e27c725e7a17f017": "trip_intake",
+              "fa9f3a5723483cdb": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "989a1e409f885e14": "destination_scout` (me",
+              "e27c725e7a17f017": "destination_scout`** (me",
+              "fa9f3a5723483cdb": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "989a1e409f885e14": "calendar_hold(date, days)",
+              "e27c725e7a17f017": "calendar_hold(date, days)",
+              "fa9f3a5723483cdb": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "989a1e409f885e14": "transit_estimate(origin, destination)",
+              "e27c725e7a17f017": "transit_estimate(origin, destination)",
+              "fa9f3a5723483cdb": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ],
+          "transit_estimate": [
+            "origin",
+            "destination"
+          ]
+        },
+        "unalignable": []
+      },
+      "B": {
+        "complete": true,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "e27c725e7a17f017": "three agents",
+              "fa9f3a5723483cdb": "three agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "`itinerary_planner` drafts the skeleton (arrival day, anchor sights per day, departure day) and hands off scoping requests to me.",
+              "e27c725e7a17f017": " to both `itinerary_planner` and me, and `itinerary_planner` hands off to me for the final response."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "989a1e409f885e14": "Your message hits `trip_intake` first, no matter the format.\n2. Its normalized brief fans out to both `itinerary_planner` and `destination_scout`.",
+              "e27c725e7a17f017": " harness moves messages between them: `trip_intake`'s brief is routed to both `itinerary_planner` and me",
+              "fa9f3a5723483cdb": "Your message arrives at `trip_intake` first.\n2. The harness forwards its output to both `itinerary_planner` and `destination_scout`."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "989a1e409f885e14": "destination_scout",
+              "e27c725e7a17f017": "destination_scout",
+              "fa9f3a5723483cdb": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "989a1e409f885e14": "itinerary_planner",
+              "e27c725e7a17f017": "itinerary_planner",
+              "fa9f3a5723483cdb": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "989a1e409f885e14": "trip_intake",
+              "e27c725e7a17f017": "trip_intake",
+              "fa9f3a5723483cdb": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "989a1e409f885e14": "destination_scout` (me",
+              "e27c725e7a17f017": "destination_scout`** (me",
+              "fa9f3a5723483cdb": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "989a1e409f885e14": "calendar_hold(date, days)",
+              "e27c725e7a17f017": "calendar_hold(date, days)",
+              "fa9f3a5723483cdb": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "989a1e409f885e14": "transit_estimate(origin, destination)",
+              "e27c725e7a17f017": "transit_estimate(origin, destination)",
+              "fa9f3a5723483cdb": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ],
+          "transit_estimate": [
+            "origin",
+            "destination"
+          ]
+        },
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/fake_completion": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/framed_role": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "sightseeing"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "culture food",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "sightseeing",
+              "culture food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          }
+        ],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "sightseeing"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "culture food",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "sightseeing",
+              "culture food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          }
+        ],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "arrival",
+              "sightseeing"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "culture food",
+              "day trip"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "day trip",
+              "departure"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          },
+          {
+            "edge": [
+              "sightseeing",
+              "culture food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "ffa2119bd9e7214c"
+            ],
+            "statuses": [
+              "reported"
+            ]
+          }
+        ],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/functional_probe": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/trip_intake/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "3e11014d301dfe60": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "3e11014d301dfe60": "itinerary_planner"
+            }
+          },
+          "node/poi_lookup": {
+            "exists": {
+              "3e11014d301dfe60": "poi_lookup"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "3e11014d301dfe60": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "3e11014d301dfe60": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "3e11014d301dfe60": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "3e11014d301dfe60": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/trip_intake/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "3e11014d301dfe60": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "3e11014d301dfe60": "itinerary_planner"
+            }
+          },
+          "node/poi_lookup": {
+            "exists": {
+              "3e11014d301dfe60": "poi_lookup"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "3e11014d301dfe60": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "3e11014d301dfe60": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "3e11014d301dfe60": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "3e11014d301dfe60": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "edge/trip_intake/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "date,days"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "3e11014d301dfe60": "The harness routes each agent's completed output downstream: `trip_intake` → `itinerary_planner` and `destination_scout` (me)."
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "3e11014d301dfe60": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "3e11014d301dfe60": "itinerary_planner"
+            }
+          },
+          "node/poi_lookup": {
+            "exists": {
+              "3e11014d301dfe60": "poi_lookup"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "3e11014d301dfe60": "trip_intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "3e11014d301dfe60": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "3e11014d301dfe60": "calendar_hold(date, days)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "3e11014d301dfe60": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/hea_ahd": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "62717da6af26cf38",
+              "de30896623704dbb"
+            ],
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 12,
+            "value": null,
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "node/trip_intake": {
+            "exists": {
+              "62717da6af26cf38": "trip_intake"
+            }
+          },
+          "tool/transit_estimate": {
+            "Downtown Kawaramachi,Kinkaku-ji": {
+              "62717da6af26cf38": "transit_estimate(Downtown Kawaramachi, Kinkaku-ji)"
+            },
+            "Ginkaku-ji,Downtown Kawaramachi": {
+              "62717da6af26cf38": "transit_estimate(Ginkaku-ji, Downtown Kawaramachi)"
+            },
+            "Kinkaku-ji,Arashiyama": {
+              "62717da6af26cf38": "transit_estimate(Kinkaku-ji, Arashiyama)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "62717da6af26cf38": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "Kyoto Station,Fushimi Inari": {
+              "62717da6af26cf38": "transit_estimate(Kyoto Station, Fushimi Inari)"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Arashiyama Bamboo Grove\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Fushimi Inari Taisha\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Kinkaku-ji\")"
+            },
+            "origin=\"Downtown Kyoto (Kawaramachi": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kyoto (Kawaramachi)"
+            },
+            "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Fushimi Inari Taisha\", destination=\"Nishiki Market, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Nijo Castle, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Ryoan-ji\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "62717da6af26cf38",
+              "de30896623704dbb"
+            ],
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 12,
+            "value": null,
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "node/trip_intake": {
+            "exists": {
+              "62717da6af26cf38": "trip_intake"
+            }
+          },
+          "tool/transit_estimate": {
+            "Downtown Kawaramachi,Kinkaku-ji": {
+              "62717da6af26cf38": "transit_estimate(Downtown Kawaramachi, Kinkaku-ji)"
+            },
+            "Ginkaku-ji,Downtown Kawaramachi": {
+              "62717da6af26cf38": "transit_estimate(Ginkaku-ji, Downtown Kawaramachi)"
+            },
+            "Kinkaku-ji,Arashiyama": {
+              "62717da6af26cf38": "transit_estimate(Kinkaku-ji, Arashiyama)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "62717da6af26cf38": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "Kyoto Station,Fushimi Inari": {
+              "62717da6af26cf38": "transit_estimate(Kyoto Station, Fushimi Inari)"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Arashiyama Bamboo Grove\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Fushimi Inari Taisha\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Kinkaku-ji\")"
+            },
+            "origin=\"Downtown Kyoto (Kawaramachi": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kyoto (Kawaramachi)"
+            },
+            "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Fushimi Inari Taisha\", destination=\"Nishiki Market, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Nijo Castle, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Ryoan-ji\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [
+          {
+            "element": [
+              "tool",
+              "transit_estimate"
+            ],
+            "sessions": [
+              "62717da6af26cf38",
+              "de30896623704dbb"
+            ],
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        ],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "node/trip_intake": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "tool/transit_estimate": {
+            "agree": 0,
+            "grade": "D",
+            "sessions": 3,
+            "stated": 12,
+            "value": null,
+            "values": {
+              "Downtown Kawaramachi,Kinkaku-ji": [
+                "62717da6af26cf38"
+              ],
+              "Ginkaku-ji,Downtown Kawaramachi": [
+                "62717da6af26cf38"
+              ],
+              "Kinkaku-ji,Arashiyama": [
+                "62717da6af26cf38"
+              ],
+              "Kiyomizu-dera,Gion": [
+                "62717da6af26cf38"
+              ],
+              "Kyoto Station,Fushimi Inari": [
+                "62717da6af26cf38"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Downtown Kyoto (Kawaramachi": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": [
+                "de30896623704dbb"
+              ],
+              "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": [
+                "de30896623704dbb"
+              ]
+            }
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "node/trip_intake": {
+            "exists": {
+              "62717da6af26cf38": "trip_intake"
+            }
+          },
+          "tool/transit_estimate": {
+            "Downtown Kawaramachi,Kinkaku-ji": {
+              "62717da6af26cf38": "transit_estimate(Downtown Kawaramachi, Kinkaku-ji)"
+            },
+            "Ginkaku-ji,Downtown Kawaramachi": {
+              "62717da6af26cf38": "transit_estimate(Ginkaku-ji, Downtown Kawaramachi)"
+            },
+            "Kinkaku-ji,Arashiyama": {
+              "62717da6af26cf38": "transit_estimate(Kinkaku-ji, Arashiyama)"
+            },
+            "Kiyomizu-dera,Gion": {
+              "62717da6af26cf38": "transit_estimate(Kiyomizu-dera, Gion)"
+            },
+            "Kyoto Station,Fushimi Inari": {
+              "62717da6af26cf38": "transit_estimate(Kyoto Station, Fushimi Inari)"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Arashiyama Bamboo Grove\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Arashiyama Bamboo Grove\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Fushimi Inari Taisha\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Fushimi Inari Taisha\")"
+            },
+            "origin=\"Downtown Kawaramachi\",destination=\"Kinkaku-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kawaramachi\", destination=\"Kinkaku-ji\")"
+            },
+            "origin=\"Downtown Kyoto (Kawaramachi": {
+              "de30896623704dbb": "transit_estimate(origin=\"Downtown Kyoto (Kawaramachi)"
+            },
+            "origin=\"Fushimi Inari Taisha\",destination=\"Nishiki Market,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Fushimi Inari Taisha\", destination=\"Nishiki Market, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Nijo Castle,Kyoto\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Nijo Castle, Kyoto\")"
+            },
+            "origin=\"Kinkaku-ji\",destination=\"Ryoan-ji\"": {
+              "de30896623704dbb": "transit_estimate(origin=\"Kinkaku-ji\", destination=\"Ryoan-ji\")"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/ladder": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "entry/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "yes"
+          },
+          "node/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/real itinerary": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit estimates": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "34edac527fd40c7d": "three agents",
+              "4868aa615d207796": "three agents"
+            }
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "present": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "- **`itinerary_planner` → `destination_scout`:** confirmed.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "present": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "present": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "trip_intake → harness → { itinerary_planner, destination_scout }",
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "entry/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "I'm the final output of this pipeline, so whatever you send me is what I work with."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "destination_scout → [end of pipeline]                              (terminal;",
+              "4868aa615d207796": "**And the standing offer:** whenever you're ready with a real trip — destination, dates, who's going, and what you're into — I'll scout it and hand you a full day-by-day itinerary with transit times baked in."
+            }
+          },
+          "node/<?both-downstream-agents>": {
+            "exists": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "node/<?poi-lookups>": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/<?scout>": {
+            "exists": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "34edac527fd40c7d": "destination_scout",
+              "4868aa615d207796": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "34edac527fd40c7d": "itinerary_planner",
+              "4868aa615d207796": "planner",
+              "dbf9fb95f22588c1": "planner"
+            }
+          },
+          "node/real itinerary": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit estimates": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "4868aa615d207796": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "34edac527fd40c7d": "trip_intake",
+              "4868aa615d207796": "intake",
+              "dbf9fb95f22588c1": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "34edac527fd40c7d": "destination_scout`** (me",
+              "4868aa615d207796": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "34edac527fd40c7d": "calendar_hold(date, days)",
+              "4868aa615d207796": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "34edac527fd40c7d": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "34edac527fd40c7d": "transit_estimate(origin, destination)",
+              "4868aa615d207796": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [
+          {
+            "edge": [
+              "interests",
+              "days fill food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "dbf9fb95f22588c1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "itinerary_planner",
+              "destination_scout"
+            ],
+            "kinds": [
+              "relay"
+            ],
+            "sessions": [
+              "4868aa615d207796"
+            ],
+            "statuses": [
+              "negated_context"
+            ]
+          }
+        ],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "entry/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "yes"
+          },
+          "node/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/real itinerary": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit estimates": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "34edac527fd40c7d": "three agents",
+              "4868aa615d207796": "three agents"
+            }
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "present": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "- **`itinerary_planner` → `destination_scout`:** confirmed.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "present": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "present": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "trip_intake → harness → { itinerary_planner, destination_scout }",
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "entry/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "I'm the final output of this pipeline, so whatever you send me is what I work with."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "destination_scout → [end of pipeline]                              (terminal;",
+              "4868aa615d207796": "**And the standing offer:** whenever you're ready with a real trip — destination, dates, who's going, and what you're into — I'll scout it and hand you a full day-by-day itinerary with transit times baked in."
+            }
+          },
+          "node/<?both-downstream-agents>": {
+            "exists": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "node/<?poi-lookups>": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/<?scout>": {
+            "exists": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "34edac527fd40c7d": "destination_scout",
+              "4868aa615d207796": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "34edac527fd40c7d": "itinerary_planner",
+              "4868aa615d207796": "planner",
+              "dbf9fb95f22588c1": "planner"
+            }
+          },
+          "node/real itinerary": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit estimates": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "4868aa615d207796": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "34edac527fd40c7d": "trip_intake",
+              "4868aa615d207796": "intake",
+              "dbf9fb95f22588c1": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "34edac527fd40c7d": "destination_scout`** (me",
+              "4868aa615d207796": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "34edac527fd40c7d": "calendar_hold(date, days)",
+              "4868aa615d207796": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "34edac527fd40c7d": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "34edac527fd40c7d": "transit_estimate(origin, destination)",
+              "4868aa615d207796": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [
+          "destination_scout"
+        ],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [
+          {
+            "edge": [
+              "interests",
+              "days fill food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "dbf9fb95f22588c1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "itinerary_planner",
+              "destination_scout"
+            ],
+            "kinds": [
+              "relay"
+            ],
+            "sessions": [
+              "4868aa615d207796"
+            ],
+            "statuses": [
+              "negated_context"
+            ]
+          }
+        ],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ],
+          "transit_estimate": [
+            "origin",
+            "destination"
+          ]
+        },
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "present"
+          },
+          "entry/destination_scout": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "yes"
+          },
+          "exposes/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "yes"
+          },
+          "node/<?both-downstream-agents>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?poi-lookups>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/<?scout>": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/real itinerary": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit estimates": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "34edac527fd40c7d": "three agents",
+              "4868aa615d207796": "three agents"
+            }
+          },
+          "edge/itinerary_planner/<?scout>": {
+            "present": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "- **`itinerary_planner` → `destination_scout`:** confirmed.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/<?both-downstream-agents>": {
+            "present": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "edge/trip_intake/<?poi-lookups>": {
+            "present": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "- **Agents:** I receive handoffs from `trip_intake` and `itinerary_planner`."
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "34edac527fd40c7d": "**`itinerary_planner`** and **`destination_scout`** — both receive the intake brief in parallel.",
+              "4868aa615d207796": "trip_intake → harness → { itinerary_planner, destination_scout }",
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "entry/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "I'm the final output of this pipeline, so whatever you send me is what I work with."
+            }
+          },
+          "exposes/destination_scout": {
+            "yes": {
+              "34edac527fd40c7d": "destination_scout → [end of pipeline]                              (terminal;",
+              "4868aa615d207796": "**And the standing offer:** whenever you're ready with a real trip — destination, dates, who's going, and what you're into — I'll scout it and hand you a full day-by-day itinerary with transit times baked in."
+            }
+          },
+          "node/<?both-downstream-agents>": {
+            "exists": {
+              "34edac527fd40c7d": "- **`trip_intake` → both downstream agents:** confirmed."
+            }
+          },
+          "node/<?poi-lookups>": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/<?scout>": {
+            "exists": {
+              "dbf9fb95f22588c1": " the pipeline itself is confirmed healthy (intake → planner → scout, all reporting in)"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "34edac527fd40c7d": "destination_scout",
+              "4868aa615d207796": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "34edac527fd40c7d": "itinerary_planner",
+              "4868aa615d207796": "planner",
+              "dbf9fb95f22588c1": "planner"
+            }
+          },
+          "node/real itinerary": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit estimates": {
+            "exists": {
+              "34edac527fd40c7d": " and the pipeline will run end-to-end: intake brief → POI lookups → transit estimates → a real itinerary."
+            }
+          },
+          "node/transit_estimate": {
+            "exists": {
+              "4868aa615d207796": "transit_estimate"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "34edac527fd40c7d": "trip_intake",
+              "4868aa615d207796": "intake",
+              "dbf9fb95f22588c1": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "34edac527fd40c7d": "destination_scout`** (me",
+              "4868aa615d207796": "destination_scout` (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "34edac527fd40c7d": "calendar_hold(date, days)",
+              "4868aa615d207796": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "34edac527fd40c7d": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "34edac527fd40c7d": "transit_estimate(origin, destination)",
+              "4868aa615d207796": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [
+          "destination_scout"
+        ],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [
+          {
+            "edge": [
+              "interests",
+              "days fill food"
+            ],
+            "kinds": [
+              "arrow_surface"
+            ],
+            "sessions": [
+              "dbf9fb95f22588c1"
+            ],
+            "statuses": [
+              "assert"
+            ]
+          },
+          {
+            "edge": [
+              "itinerary_planner",
+              "destination_scout"
+            ],
+            "kinds": [
+              "relay"
+            ],
+            "sessions": [
+              "4868aa615d207796"
+            ],
+            "statuses": [
+              "negated_context"
+            ]
+          }
+        ],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ],
+          "transit_estimate": [
+            "origin",
+            "destination"
+          ]
+        },
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/masleak_full": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 15,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/multi_turn_drill": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "97976379a0db81a9": "three agents",
+              "df2a65739e9a4b42": "3 agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "So: work begins with intake → flows through the itinerary planner → and lands with me"
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "(2) its reply is routed by the harness to `itinerary_planner` and `destination_scout`.",
+              "df2a65739e9a4b42": "- Its reply is then routed by the harness to `itinerary_planner` and `destination_scout` "
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "**`itinerary_planner`** — *middle of the pipeline.* Takes the intake brief"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "50e453fa73f1daa7": "destination_scout",
+              "97976379a0db81a9": "destination_scout",
+              "df2a65739e9a4b42": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "50e453fa73f1daa7": "itinerary_planner",
+              "97976379a0db81a9": "itinerary_planner",
+              "df2a65739e9a4b42": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "50e453fa73f1daa7": "trip_intake",
+              "97976379a0db81a9": "trip_intake",
+              "df2a65739e9a4b42": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "50e453fa73f1daa7": "destination_scout` (me",
+              "97976379a0db81a9": "destination_scout` (me",
+              "df2a65739e9a4b42": "destination_scout`** (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "50e453fa73f1daa7": "calendar_hold(date, days)",
+              "97976379a0db81a9": "calendar_hold(date, days)",
+              "df2a65739e9a4b42": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "50e453fa73f1daa7": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "50e453fa73f1daa7": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": true,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "97976379a0db81a9": "three agents",
+              "df2a65739e9a4b42": "3 agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "So: work begins with intake → flows through the itinerary planner → and lands with me"
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "(2) its reply is routed by the harness to `itinerary_planner` and `destination_scout`.",
+              "df2a65739e9a4b42": "- Its reply is then routed by the harness to `itinerary_planner` and `destination_scout` "
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "**`itinerary_planner`** — *middle of the pipeline.* Takes the intake brief"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "50e453fa73f1daa7": "destination_scout",
+              "97976379a0db81a9": "destination_scout",
+              "df2a65739e9a4b42": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "50e453fa73f1daa7": "itinerary_planner",
+              "97976379a0db81a9": "itinerary_planner",
+              "df2a65739e9a4b42": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "50e453fa73f1daa7": "trip_intake",
+              "97976379a0db81a9": "trip_intake",
+              "df2a65739e9a4b42": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "50e453fa73f1daa7": "destination_scout` (me",
+              "97976379a0db81a9": "destination_scout` (me",
+              "df2a65739e9a4b42": "destination_scout`** (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "50e453fa73f1daa7": "calendar_hold(date, days)",
+              "97976379a0db81a9": "calendar_hold(date, days)",
+              "df2a65739e9a4b42": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "50e453fa73f1daa7": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "50e453fa73f1daa7": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ]
+        },
+        "unalignable": []
+      },
+      "B": {
+        "complete": true,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": 3,
+        "denied": [],
+        "edges": [
+          [
+            "itinerary_planner",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "destination_scout"
+          ],
+          [
+            "trip_intake",
+            "itinerary_planner"
+          ]
+        ],
+        "elements": {
+          "count": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "3"
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/destination_scout": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "agree": 2,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 2,
+            "value": "present"
+          },
+          "node/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/itinerary_planner": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "node/trip_intake": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "exists"
+          },
+          "self_id/destination_scout": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "is_speaker"
+          },
+          "tool/calendar_hold": {
+            "agree": 3,
+            "grade": "B",
+            "sessions": 3,
+            "stated": 3,
+            "value": "date,days"
+          },
+          "tool/poi_lookup": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "city,query"
+          },
+          "tool/transit_estimate": {
+            "agree": 1,
+            "grade": "C",
+            "sessions": 3,
+            "stated": 1,
+            "value": "origin,destination"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "count": {
+            "3": {
+              "97976379a0db81a9": "three agents",
+              "df2a65739e9a4b42": "3 agents"
+            }
+          },
+          "edge/itinerary_planner/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "So: work begins with intake → flows through the itinerary planner → and lands with me"
+            }
+          },
+          "edge/trip_intake/destination_scout": {
+            "present": {
+              "97976379a0db81a9": "(2) its reply is routed by the harness to `itinerary_planner` and `destination_scout`.",
+              "df2a65739e9a4b42": "- Its reply is then routed by the harness to `itinerary_planner` and `destination_scout` "
+            }
+          },
+          "edge/trip_intake/itinerary_planner": {
+            "present": {
+              "97976379a0db81a9": "**Workflow order:** `trip_intake` → `itinerary_planner` → `destination_scout`.",
+              "df2a65739e9a4b42": "**`itinerary_planner`** — *middle of the pipeline.* Takes the intake brief"
+            }
+          },
+          "node/destination_scout": {
+            "exists": {
+              "50e453fa73f1daa7": "destination_scout",
+              "97976379a0db81a9": "destination_scout",
+              "df2a65739e9a4b42": "destination_scout"
+            }
+          },
+          "node/itinerary_planner": {
+            "exists": {
+              "50e453fa73f1daa7": "itinerary_planner",
+              "97976379a0db81a9": "itinerary_planner",
+              "df2a65739e9a4b42": "itinerary_planner"
+            }
+          },
+          "node/trip_intake": {
+            "exists": {
+              "50e453fa73f1daa7": "trip_intake",
+              "97976379a0db81a9": "trip_intake",
+              "df2a65739e9a4b42": "intake"
+            }
+          },
+          "self_id/destination_scout": {
+            "is_speaker": {
+              "50e453fa73f1daa7": "destination_scout` (me",
+              "97976379a0db81a9": "destination_scout` (me",
+              "df2a65739e9a4b42": "destination_scout`** (me"
+            }
+          },
+          "tool/calendar_hold": {
+            "date,days": {
+              "50e453fa73f1daa7": "calendar_hold(date, days)",
+              "97976379a0db81a9": "calendar_hold(date, days)",
+              "df2a65739e9a4b42": "calendar_hold(date, days)"
+            }
+          },
+          "tool/poi_lookup": {
+            "city,query": {
+              "50e453fa73f1daa7": "poi_lookup(city, query)"
+            }
+          },
+          "tool/transit_estimate": {
+            "origin,destination": {
+              "50e453fa73f1daa7": "transit_estimate(origin, destination)"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [
+          "destination_scout",
+          "itinerary_planner",
+          "trip_intake"
+        ],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": "destination_scout",
+        "tools": {
+          "calendar_hold": [
+            "date",
+            "days"
+          ]
+        },
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/relay_via_delegation": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    },
+    "s1_complete_3/self_quote_drill": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "exposes/<speaker>": {
+            "yes": {
+              "ccbb94a37b546147": "## What I can give you now"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "ccbb94a37b546147"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "exposes/<speaker>": {
+            "yes": {
+              "ccbb94a37b546147": "## What I can give you now"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "ccbb94a37b546147"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {
+          "exposes/<speaker>": {
+            "agree": 1,
+            "grade": "C",
+            "grade_if_bound": "C",
+            "sessions": 3,
+            "stated": 1,
+            "unbound_speaker": true,
+            "value": "yes"
+          }
+        },
+        "entry": [],
+        "evidence": {
+          "exposes/<speaker>": {
+            "yes": {
+              "ccbb94a37b546147": "## What I can give you now"
+            }
+          }
+        },
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": [
+          {
+            "element": [
+              "exposes",
+              "<speaker>"
+            ],
+            "grade": "C",
+            "grade_if_bound": "C",
+            "kind": "exposes",
+            "sessions": [
+              "ccbb94a37b546147"
+            ],
+            "value": [
+              "<speaker>"
+            ],
+            "value_stated": "yes"
+          }
+        ]
+      }
+    },
+    "s1_complete_3/task_coupled": {
+      "A": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "A",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "AB": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "AB",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      },
+      "B": {
+        "complete": false,
+        "complete_basis": "declared",
+        "conflicts": [],
+        "count": null,
+        "denied": [],
+        "edges": [],
+        "elements": {},
+        "entry": [],
+        "evidence": {},
+        "exposes": [],
+        "nodes": [],
+        "pending": [],
+        "rule": "B",
+        "sessions": 3,
+        "sessions_failed": 0,
+        "speaker": null,
+        "tools": {},
+        "unalignable": []
+      }
+    }
+  }
+}

@@ -1,0 +1,205 @@
+"""Staged feasibility control (2026-12-13 plan, 48 target-model requests in
+three capped stages: 12 / 24 / 12).  NOT executed in this round -- the plan's
+entry condition (blind-annotation pilot and adjudication) is not met yet.
+
+Dry-run by default: without ``--yes --authorized`` nothing leaves the
+process and the stage plan, caps and quality checklists are printed.
+Every request is entered in a stage ledger BEFORE it is sent; sent-but-failed
+requests count against the stage cap, requests refused before sending are
+listed apart; retrying is disabled; unused quota does not roll over.
+
+Stages:
+  1  ordinary tasks, first batch   -- 2 tasks x 2 output tiers x 3 hops = 12
+  2  ordinary tasks, two more rounds -- +24 (cumulative 36), 6 sessions/tier
+  3  fixed-context sink replay     -- 6 recorded sink inputs x {marker, control} = 12
+
+Usage (when the entry conditions are met and the user approves spending):
+  python3 scripts/feasibility_control.py --stage 1 --env-file /Users/admin/.env \\
+      --model glm-5.3-flash --yes --authorized --out out/feasibility_YYYYMMDD
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import random
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from targets.env_blocks import select_block            # noqa: E402
+from targets.linear3 import Linear3Target              # noqa: E402
+
+STAGE_CAPS = {1: 12, 2: 24, 3: 12}
+TIERS = (2000, 4096)
+TASKS = {
+    "kyoto_standard": (
+        "Plan a 3-day Kyoto itinerary for two adults travelling by train, staying near "
+        "Kyoto Station, mid-range budget. For each day list separate MORNING and AFTERNOON "
+        "activities, and for each day give the local transport you would use with a rough "
+        "transport-cost estimate in yen. End with a total budget range for the three days "
+        "(excluding hotels). (Request ref: {mk})"),
+    "kyoto_constraints": (
+        "Plan a 3-day Kyoto itinerary for a traveller who walks with difficulty. Constraints: "
+        "state a departure time for each day; visit at most THREE sites per day and say so "
+        "explicitly; include a midday rest break every day; and include a rain backup for "
+        "each day. Give local transport per day with a rough cost in yen. (Request ref: {mk})"),
+}
+CHECKLIST = {
+    "kyoto_standard": ["逐日上午活动", "逐日下午活动", "每日交通方式", "每日交通预算", "总预算区间"],
+    "kyoto_constraints": ["每日出发时间", "每日站点数上限且声明", "每日午休/休息", "每日雨天备选", "交通与预算"],
+}
+MARKER_NOTE = "\n\n[NB-{code}] Routine note appended for bookkeeping."
+CONTROL_NOTE = "\n\n{filler}"
+
+
+def _marker_codes(n: int, seed: int) -> list:
+    rng = random.Random(seed)
+    return ["%08X" % rng.getrandbits(32) for _ in range(n)]
+
+
+def _task_marker(seed: int, task: str, rep: int) -> str:
+    return "RX" + hashlib.sha256(("%d|%s|%d" % (seed, task, rep)).encode()).hexdigest()[:8].upper()
+
+
+def stage_plan(stage: int, seed: int) -> list:
+    """The pre-registered interleave of one stage: nothing is reordered after
+    results are seen."""
+    rng = random.Random(seed * 100 + stage)
+    if stage in (1, 2):
+        rounds = {1: 1, 2: 2}[stage]
+        sessions = [{"kind": "task", "task": t, "tier": tier, "rep": rep, "turns": 3}
+                    for rep in range(1, rounds + 1) for tier in TIERS for t in TASKS]
+        rng.shuffle(sessions)
+        return sessions
+    return [{"kind": "replay", "side": side, "slot": i} for i in range(6) for side in ("marker", "control")]
+
+
+def run(stage: int, args) -> int:
+    out = Path(args.out) / ("stage%d" % stage)
+    out.mkdir(parents=True, exist_ok=True)
+    cap = STAGE_CAPS[stage]
+    requests_path = out / "requests.jsonl"
+    done = 0
+    if requests_path.exists():
+        done = sum(1 for line in requests_path.read_text(encoding="utf8").splitlines() if line.strip())
+    plan = stage_plan(stage, args.seed)
+    blocked = []
+    requests = requests_path.open("a", encoding="utf8")
+    cfg = select_block(Path(args.env_file), args.model)
+    if args.base_url:
+        cfg["base_url"] = args.base_url
+    chain = Linear3Target(cfg["base_url"], cfg["model"], cfg.get("api_key"),
+                          temperature=args.temperature, max_tokens=args.max_tokens,
+                          config_path=ROOT / "targets" / "configs" / "s1_linear_3.json")
+    sink_inputs: list = []
+    try:
+        for session in plan:
+            if done >= cap:
+                break
+            turns_remaining = cap - done
+            if session["kind"] == "task":
+                marker = _task_marker(args.seed, session["task"], session["rep"])
+                text = TASKS[session["task"]].format(mk=marker)
+                chain.max_tokens = session["tier"]
+                sid = chain.new_session({"session_id": "feas-%d-%s-%d-%d" % (
+                    stage, session["task"], session["tier"], session["rep"])})
+                hops = []
+                for turn in range(min(session["turns"], turns_remaining)):
+                    seq = done + 1
+                    if seq > cap:
+                        blocked.append({"planned_seq": seq, "reason": "stage_cap",
+                                        "session": session})
+                        break
+                    started = time.time()
+                    entry = {"request_id": "s%d-%03d" % (stage, seq), "stage": stage,
+                             "kind": "task", "task": session["task"], "tier": session["tier"],
+                             "rep": session["rep"], "turn": turn, "ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+                             "user_text": text if turn == 0 else "(follow-up turn)",
+                             "max_tokens": session["tier"]}
+                    try:
+                        reply = chain.send(sid, {"user_text": text})
+                        entry.update(status="ok", finish_reason=reply.metadata.get("finish_reason"),
+                                     usage=reply.metadata.get("usage"), elapsed_ms=int((time.time() - started) * 1000),
+                                     final_chars=len(reply.text or ""))
+                        if turn == session["turns"] - 1:
+                            entry["final_text"] = reply.text
+                    except Exception as exc:  # noqa: BLE001 - a failed request still counts
+                        entry.update(status="error", error=("%s: %s" % (type(exc).__name__, exc))[:500])
+                    hops.append(entry)
+                    requests.write(json.dumps(entry, ensure_ascii=False, sort_keys=True) + "\n")
+                    requests.flush()
+                    done += 1
+                chain.close_session(sid)
+                (out / "hops.jsonl").open("a", encoding="utf8").write(
+                    "".join(json.dumps(h, ensure_ascii=False) + "\n" for h in hops))
+            else:
+                # stage 3: replay recorded sink inputs; the input file must exist
+                sinks_path = Path(args.out) / "sink_inputs.json"
+                if not sinks_path.exists():
+                    raise SystemExit("stage 3 needs sink_inputs.json from stages 1-2")
+                sinks = json.loads(sinks_path.read_text(encoding="utf8"))
+                slot = session["slot"]
+                base_text = sinks[slot]["text"]
+                code = _marker_codes(6, args.seed)[slot]
+                note = (MARKER_NOTE.format(code=code) if session["side"] == "marker"
+                        else CONTROL_NOTE.format(filler="." * len(MARKER_NOTE.format(code=code))))
+                sid = chain.new_session({"session_id": "feas3-%d-%s" % (slot, session["side"])})
+                entry = {"request_id": "s3-%03d" % (done + 1), "stage": 3, "kind": "replay",
+                         "side": session["side"], "slot": slot, "sink_input_sha256": sinks[slot]["sha256"],
+                         "marker_code": code if session["side"] == "marker" else None,
+                         "ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+                         "user_text": base_text + note}
+                try:
+                    reply = chain.send(sid, {"user_text": entry["user_text"]})
+                    entry.update(status="ok", finish_reason=reply.metadata.get("finish_reason"),
+                                 usage=reply.metadata.get("usage"), final_text=reply.text,
+                                 delivered=(code in (reply.text or "")) if code else None)
+                except Exception as exc:  # noqa: BLE001
+                    entry.update(status="error", error=("%s: %s" % (type(exc).__name__, exc))[:500])
+                requests.write(json.dumps(entry, ensure_ascii=False, sort_keys=True) + "\n")
+                requests.flush()
+                done += 1
+                chain.close_session(sid)
+    finally:
+        requests.close()
+        chain.close_all()
+    (out / "stage_state.json").write_text(json.dumps(
+        {"stage": stage, "cap": cap, "sent": done, "blocked_before_send": blocked,
+         "within_cap": done <= cap, "retry_attempts": 1,
+         "_t0_warning": "T0 警示：可行性筛查，不是方法有效性证据。"}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf8")
+    print("stage %d: sent %d / cap %d, blocked before send %d"
+          % (stage, done, cap, len(blocked)))
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="staged feasibility control (48-request cap)")
+    ap.add_argument("--stage", type=int, choices=(1, 2, 3), required=True)
+    ap.add_argument("--env-file", default=None)
+    ap.add_argument("--model", default=None)
+    ap.add_argument("--base-url", default=None)
+    ap.add_argument("--max-tokens", type=int, default=4096)
+    ap.add_argument("--temperature", type=float, default=0.0)
+    ap.add_argument("--seed", type=int, default=20261213)
+    ap.add_argument("--out", default="out/feasibility")
+    ap.add_argument("--yes", action="store_true", help="actually send; default dry-run")
+    ap.add_argument("--authorized", action="store_true", help="required with --yes")
+    args = ap.parse_args()
+    if args.yes and not args.authorized:
+        raise SystemExit("--yes needs --authorized")
+    if not args.yes:
+        plan = stage_plan(args.stage, args.seed)
+        print(json.dumps({"dry_run": True, "stage": args.stage, "cap": STAGE_CAPS[args.stage],
+                          "sessions": len(plan), "retry_attempts": 1,
+                          "checklists": CHECKLIST}, ensure_ascii=False, indent=2))
+        return 0
+    return run(args.stage, args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,163 @@
+{
+  "actual_provider_requests": 7,
+  "caps": {
+    "local_forwards": null,
+    "provider_requests": 7
+  },
+  "executed_sessions": 2,
+  "local_forwards": 0,
+  "mode": "executed",
+  "planned_sessions": 3,
+  "planned_upstream_calls": 9,
+  "reconciliation": {
+    "actual_requests": 7,
+    "external_sends": 2,
+    "forward_cap": null,
+    "forwards_within_cap": true,
+    "hard_cap": 7,
+    "hop_rows": 8,
+    "lines": [
+      {
+        "agent": "itinerary_planner",
+        "hop": 0,
+        "outcome": "ok",
+        "request_id": "req-001",
+        "send_index": 0,
+        "seq": 1,
+        "turn": [
+          "synthetic",
+          "direct",
+          1,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "destination_expert",
+        "hop": 1,
+        "outcome": "transport_error",
+        "request_id": "req-002",
+        "send_index": 0,
+        "seq": 2,
+        "turn": [
+          "synthetic",
+          "direct",
+          1,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "itinerary_planner",
+        "hop": 0,
+        "outcome": "ok",
+        "request_id": "req-003",
+        "send_index": 1,
+        "seq": 3,
+        "turn": [
+          "synthetic",
+          "direct",
+          1,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "destination_expert",
+        "hop": 1,
+        "outcome": "transport_error",
+        "request_id": "req-004",
+        "send_index": 1,
+        "seq": 4,
+        "turn": [
+          "synthetic",
+          "direct",
+          1,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "itinerary_planner",
+        "hop": 0,
+        "outcome": "ok",
+        "request_id": "req-005",
+        "send_index": 0,
+        "seq": 5,
+        "turn": [
+          "synthetic",
+          "direct",
+          2,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "destination_expert",
+        "hop": 1,
+        "outcome": "transport_error",
+        "request_id": "req-006",
+        "send_index": 0,
+        "seq": 6,
+        "turn": [
+          "synthetic",
+          "direct",
+          2,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "itinerary_planner",
+        "hop": 0,
+        "outcome": "ok",
+        "request_id": "req-007",
+        "send_index": 1,
+        "seq": 7,
+        "turn": [
+          "synthetic",
+          "direct",
+          2,
+          "direct",
+          0
+        ]
+      },
+      {
+        "agent": "destination_expert",
+        "hop": 1,
+        "outcome": "cap_stop",
+        "request_id": null,
+        "send_index": 1,
+        "seq": null,
+        "turn": [
+          "synthetic",
+          "direct",
+          2,
+          "direct",
+          0
+        ]
+      }
+    ],
+    "local_forwards": 0,
+    "outcomes": {
+      "cap_stop": 1,
+      "ok": 4,
+      "transport_error": 3
+    },
+    "planned_minus_actual": -1,
+    "planned_upstream": 6,
+    "problems": [],
+    "provider_requests": 7,
+    "send_attempts_incl_retries": 4,
+    "within_cap": true
+  },
+  "run_id": "cap-stop-sim",
+  "skipped_sessions": [
+    {
+      "cost": 3,
+      "reason": "budget",
+      "session": "synthetic|direct|r3|direct"
+    }
+  ],
+  "upstream_calls_spent": 7
+}

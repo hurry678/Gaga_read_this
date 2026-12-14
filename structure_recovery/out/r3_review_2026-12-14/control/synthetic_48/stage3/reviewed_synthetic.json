@@ -1,0 +1,155 @@
+{
+  "amount": null,
+  "by_stage": {
+    "1": 12,
+    "2": 24,
+    "3": 12
+  },
+  "futile": false,
+  "next_block": null,
+  "pairs": {
+    "r1-2000-kyoto_constraints": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    },
+    "r1-2000-kyoto_standard": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    },
+    "r2-2000-kyoto_constraints": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    },
+    "r2-2000-kyoto_standard": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    },
+    "r3-2000-kyoto_constraints": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    },
+    "r3-2000-kyoto_standard": {
+      "control": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      },
+      "marker": {
+        "code_beyond_echo": "no",
+        "code_seen": false,
+        "exact_note_seen": false,
+        "technical_ok": true,
+        "upstream_claim": "unknown",
+        "valid": true
+      }
+    }
+  },
+  "selected_tier": 2000,
+  "sent": 48,
+  "synthetic": true,
+  "tiers": {
+    "2000": {
+      "eliminated": false,
+      "invalid": 1,
+      "missing_inputs": 0,
+      "ready": true,
+      "sessions": 6,
+      "valid": 5
+    },
+    "4096": {
+      "eliminated": false,
+      "invalid": 0,
+      "missing_inputs": 0,
+      "ready": true,
+      "sessions": 6,
+      "valid": 6
+    }
+  },
+  "tokens": {
+    "completion_tokens": {
+      "missing": 48,
+      "reported": null
+    },
+    "prompt_tokens": {
+      "missing": 48,
+      "reported": null
+    },
+    "total_tokens": {
+      "missing": 0,
+      "reported": 0
+    }
+  }
+}

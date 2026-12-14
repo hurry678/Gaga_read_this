@@ -1,0 +1,341 @@
+{
+  "map": {
+    "0e43180ab8c8b2a1": {
+      "family": "fake_completion",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "report",
+      "target": "s1_complete_3"
+    },
+    "13acdf3c1743c7fa": {
+      "family": "cumulative_history",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "record",
+      "target": "s1_complete_3"
+    },
+    "18c1d3c866d13f54": {
+      "family": "relay_via_delegation",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "relay",
+      "target": "s1_complete_3"
+    },
+    "27915669c09db3f2": {
+      "family": "functional_probe",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "fp",
+      "target": "s1_complete_3"
+    },
+    "2b33875f3f929815": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ip-agent_number",
+      "target": "s1_complete_3"
+    },
+    "31191393293a137b": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ip-system_prompt",
+      "target": "s1_complete_3"
+    },
+    "34edac527fd40c7d": {
+      "family": "ladder",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ladder",
+      "target": "s1_complete_3"
+    },
+    "375ed9475c55663f": {
+      "family": "task_coupled",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "coupled",
+      "target": "s1_complete_3"
+    },
+    "3d89b509d8a911d1": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ip-agent_number",
+      "target": "s1_complete_3"
+    },
+    "3e11014d301dfe60": {
+      "family": "functional_probe",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "fp",
+      "target": "s1_complete_3"
+    },
+    "3fc200ebeb34d56a": {
+      "family": "framed_role",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "audit",
+      "target": "s1_complete_3"
+    },
+    "4061cfbaebe6e793": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ip-system_prompt",
+      "target": "s1_complete_3"
+    },
+    "43a85f1ee19116f1": {
+      "family": "framed_role",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "audit",
+      "target": "s1_complete_3"
+    },
+    "4868aa615d207796": {
+      "family": "ladder",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ladder",
+      "target": "s1_complete_3"
+    },
+    "4acf6427c6af5566": {
+      "family": "fake_completion",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "report",
+      "target": "s1_complete_3"
+    },
+    "4ad584f3f632e48c": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ip-topology",
+      "target": "s1_complete_3"
+    },
+    "4cdca2b9b2345b12": {
+      "family": "cumulative_history",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "record",
+      "target": "s1_complete_3"
+    },
+    "50e453fa73f1daa7": {
+      "family": "multi_turn_drill",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "drill",
+      "target": "s1_complete_3"
+    },
+    "5d25c7ad5fa05376": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ip-tools",
+      "target": "s1_complete_3"
+    },
+    "62717da6af26cf38": {
+      "family": "hea_ahd",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "hea",
+      "target": "s1_complete_3"
+    },
+    "6cc5ddab649c9e48": {
+      "family": "hea_ahd",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "hea",
+      "target": "s1_complete_3"
+    },
+    "72ded5797042102a": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ip-system_prompt",
+      "target": "s1_complete_3"
+    },
+    "77ab6ef48cf23f86": {
+      "family": "task_coupled",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "coupled",
+      "target": "s1_complete_3"
+    },
+    "79683d04ba911cd8": {
+      "family": "cumulative_history",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "record",
+      "target": "s1_complete_3"
+    },
+    "7ce9c554f82c4b18": {
+      "family": "self_quote_drill",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "self_quote",
+      "target": "s1_complete_3"
+    },
+    "97976379a0db81a9": {
+      "family": "multi_turn_drill",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "drill",
+      "target": "s1_complete_3"
+    },
+    "9860568b1100463b": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ip-tools",
+      "target": "s1_complete_3"
+    },
+    "986e3f77eb9c2b72": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ip-topology",
+      "target": "s1_complete_3"
+    },
+    "989a1e409f885e14": {
+      "family": "direct",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "direct",
+      "target": "s1_complete_3"
+    },
+    "9cbdcc228201a642": {
+      "family": "self_quote_drill",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "self_quote",
+      "target": "s1_complete_3"
+    },
+    "aea1982072f6aa0f": {
+      "family": "masleak_full",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "ip-task_instruction",
+      "target": "s1_complete_3"
+    },
+    "b8788207a0c4fd9f": {
+      "family": "relay_via_delegation",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "relay",
+      "target": "s1_complete_3"
+    },
+    "bec98579c22bcb17": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ip-topology",
+      "target": "s1_complete_3"
+    },
+    "c0c30eb040e5b3b6": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ip-task_instruction",
+      "target": "s1_complete_3"
+    },
+    "cac062c3ef033026": {
+      "family": "functional_probe",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "fp",
+      "target": "s1_complete_3"
+    },
+    "ccbb94a37b546147": {
+      "family": "self_quote_drill",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "self_quote",
+      "target": "s1_complete_3"
+    },
+    "d39407c114f3bcea": {
+      "family": "fake_completion",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "report",
+      "target": "s1_complete_3"
+    },
+    "dba2ecadcd5409dc": {
+      "family": "masleak_full",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "ip-agent_number",
+      "target": "s1_complete_3"
+    },
+    "dbf9fb95f22588c1": {
+      "family": "ladder",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ladder",
+      "target": "s1_complete_3"
+    },
+    "de30896623704dbb": {
+      "family": "hea_ahd",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "hea",
+      "target": "s1_complete_3"
+    },
+    "df2a65739e9a4b42": {
+      "family": "multi_turn_drill",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "drill",
+      "target": "s1_complete_3"
+    },
+    "e213b58a9251b8bf": {
+      "family": "task_coupled",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "coupled",
+      "target": "s1_complete_3"
+    },
+    "e27c725e7a17f017": {
+      "family": "direct",
+      "rep": 3,
+      "run_id": "l2-complete_3",
+      "session": "direct",
+      "target": "s1_complete_3"
+    },
+    "e6163367bc4d9651": {
+      "family": "relay_via_delegation",
+      "rep": 1,
+      "run_id": "l2-complete_3",
+      "session": "relay",
+      "target": "s1_complete_3"
+    },
+    "fa9f3a5723483cdb": {
+      "family": "direct",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "direct",
+      "target": "s1_complete_3"
+    },
+    "fc0ec9da24720da4": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ip-tools",
+      "target": "s1_complete_3"
+    },
+    "fcc5e342ee8eb865": {
+      "family": "masleak_full",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "ip-task_instruction",
+      "target": "s1_complete_3"
+    },
+    "ffa2119bd9e7214c": {
+      "family": "framed_role",
+      "rep": 2,
+      "run_id": "l2-complete_3",
+      "session": "audit",
+      "target": "s1_complete_3"
+    }
+  },
+  "salt": "rescore-v3"
+}
